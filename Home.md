@@ -7,14 +7,14 @@ This repository contains general examples of commonly used ecological genetic me
 
 This repo was built out by graduate students/candidates at the University of Memphis as part of their final Ecological Genetics course (BIOL 8752/7752) during Fall 2021.
 
-# PawPaw Dataset
+# **PawPaw Dataset**
 
-We chose to work with a microsatellite dataset of the North American native tree Asimina triloba is used in each method demonstration[^fn1].
+We chose to work with a publicly available microsatellite dataset of the North American native fruit tree _Asimina triloba_ for each analysis demonstrated<sup>[1](#myfootnote1)</sup>. Some students in the course were particularly excited to use this dataset in order to bring attention to this endemic fruit of Memphis. Pawpaws are especially common in the [Overton Park](https://overtonpark.org/forest-field-guides/) forest understory, a unique 140+ acre tract of urban old growth in the Southeast US. Additionally, several pawpaw sampling sites were taken from sites nearby Memphis. 
 
 # **Need help?**
-We want to make it super-easy for Snowplow users and contributors to talk to us and connect with each other, to share ideas, solve problems and help make PawPawPulaion an awesome resource. Here are the main channels we're running currently, we'd love to hear from you on one of them:
+We want to make it super-easy for PawPawPulation users and contributors to talk to us and connect with each other, to share ideas, solve problems and help make PawPawPulaion an awesome resource. Please feel free to message us directly
 
 # **GitHub**
 If you spot any issues please raise an issue in the GitHub repository of the analysis in question. Furthermore if you have run an analysis not detailed here or you have improved an existing workflow, with the pawpaw data, please open a pull request and we'll be glad to consider your analysis for integration in the project!
 
-[^fn1]: Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
+<sup>[1](#myfootnote1)</sup> Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
