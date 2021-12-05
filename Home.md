@@ -1,7 +1,5 @@
 Welcome to the PawPawPulation wiki!
 
-![](https://gotigersgo.com/images/2020/5/19/MS2_2984.jpeg)
-
 # **Introduction**
 This repository contains general examples of commonly used ecological genetic methods, a meta-methods-review repository of sorts. Workflows and softwares commonly used in ecological genetics research are demonstrated here. The purpose in designing this directory was to establish a one-stop-shop for anyone looking to familiarize themselves with ecological genetic methods and for those considering what analyses to use in their research.
 
@@ -17,4 +15,10 @@ We want to make it super-easy for PawPawPulation users and contributors to talk 
 # **GitHub**
 If you spot any issues please raise an issue in the GitHub repository of the analysis in question. Furthermore if you have run an analysis not detailed here or you have improved an existing workflow, with the pawpaw data, please open a pull request and we'll be glad to consider your analysis for integration in the project!
 
+***
+
 <sup>[1](#myfootnote1)</sup> Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
+
+***
+
+![](https://gotigersgo.com/images/2020/5/19/MS2_2984.jpeg)
