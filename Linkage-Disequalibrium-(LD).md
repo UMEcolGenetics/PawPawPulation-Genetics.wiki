@@ -88,37 +88,65 @@ library(poppr)
 poppr_pawpaw <- poppr(dat=obj2, total = TRUE, sample = 999)	
 ```
 
-The results of this function will give you a list with multiple outputs ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure2_popprPawpaw.png). We are most interested in the results for the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
-NOTE: poppr also gives you the option to plot the data. Just as a note, the values are the same, but the histograms are different (Figure 3):
-hist_ia <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "Ia", plot = TRUE)
-hist_rbarD <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "rbarD", plot = TRUE)	# ‘sample’ is indicative of permutations; when ‘total’ is true, indices will be calculated for the pooled populations; ‘index’ indicates which result will be plotted
+The results of this function will give you a list with multiple outputs ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure2_popprPawpaw.png). 
 
-3.2 Using function ia()
+We are most interested in the results for the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
+
+**NOTE:** poppr also gives you the option to plot the data. For the image below, the values are the same, but the histograms are different (Figure 3):
+
+```
+hist_ia <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "Ia", plot = TRUE)
+
+# ‘sample’ is indicative of permutations; when ‘total’ is true, indices will be calculated for the pooled populations; ‘index’ indicates which result will be plotted
+hist_rbarD <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "rbarD", plot = TRUE)	
+```
+
+### **3.2 Using function ia()**
+
 Second, you can run the function ia() which calculates the index of association over all loci in the dataset. This command requires the data to be a genind or genclone object.
-#install.packages("poppr")	# remove '#' if you do not have these packages already installed
-#library(poppr)	# remove '#' if you have not already libraried 'poppr'
+
+```
 ia <- ia(gid = obj2, sample = 999, quiet = TRUE, valuereturn = TRUE) 
-The results of this command will give you a list with two outputs (Figure 4). The 'Index' output tells you the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
+```
+
+The results will give you a list with two outputs (Figure 4). The 'Index' output tells you the Ia value and its p-value ('Ia' and 'p.Ia') and the rbarD value and its p-value ('rbarD' and 'p.rd').
 
 # **Calculating single-locus LD using poppr**
-The poppr package is not only useful for multi-locus LD (as described above), but it can also be used to find single-locus LD. To calculate single-locus LD, you will need to use the function pair.ia() which calculates the index of association in a pairwise manner among all loci. Input should be very similar to previous poppr functions. 
-To prepare the data for pair.ia(), you will need to follow Steps 1 and 2 from “Calculating multi-locus LD using R package poppr”. In summary, the code to read in and transform the data should look similar to this:
+
+The poppr package can also be used to find single-locus LD. To calculate single-locus LD, you will need to use the function pair.ia() which calculates the index of association in a pairwise manner among all loci. 
+
+To prepare the data for pair.ia(), you will need to follow Steps 1 and 2 from “Calculating multi-locus LD using R package poppr”, reposted and condensed below?
+
+```
 pawpawFULL <- read.csv("pawpaw_LD.csv")
-#install.packages("adegenet")	# remove '#' if you do not have these packages already installed
-#install.packages("dplyr")	# remove '#' if you do not have these packages already installed
+install.packages("poppr")
+install.packages("adegenet")	# remove '#' if you do not have these packages already installed
+install.packages("dplyr")	# remove '#' if you do not have these packages already installed
 library(adegenet)
 library(dplyr)
-obj2 <- df2genind(pawpawFULL, ploidy = 2, sep = "/")	# the 'ploidy' argument is set to 2 since we know that it is a diploid species; the 'sep' argument is '"/"' since alleles are separated by a slash in each column of the dataset (Figure 1). Adjust according to your study system.
+library(poppr)
+obj2 <- df2genind(pawpawFULL, ploidy = 2, sep = "/"
+```
+
 The end result should be obj2, which should now be a genind file that can be used as input for poppr.
 Now that your data is ready, you can run pair.ia():
-#install.packages("poppr")	# remove '#' if you do not have these packages already installed
-#library(poppr)	# remove '#' if you have not already libraried 'poppr'
-res <- pair.ia(obj2, sample = 999)	# ‘sample’ is indicative of permutations
-The results of res will show the individual Ia (p.Ia) and rbard (p.rD) values given each locus (Figure 5 [left]). It will also produce a pairwise-heatmap of the rbarD results between all loci (Figure 5 [right]).
-If you want to print a pairwise-heatmap of the Ia results instead of rbarD, simply use the plot() function and indicate index as “Ia” (results not shown).
-plot(res, index = "Ia")
 
-Calculating single-locus LD using GenePop on the Web
+```
+res <- pair.ia(obj2, sample = 999)	# ‘sample’ indicates permutation number
+```
+
+The results of res show the individual Ia (p.Ia) and rbard (p.rD) values given each locus (Figure 5 [left]). 
+
+It also produces a pairwise-heatmap of the rbarD results between all loci (Figure 5 [right]).
+
+If you want a pairwise-heatmap of the Ia results instead of rbarD, simply use the plot() function and indicate index as “Ia” (results not shown).
+
+```
+plot(res, index = "Ia")
+```
+
+# **Calculating single-locus LD using GenePop on the Web**
+
 GenePop on the Web (Figure 6; https://genepop.curtin.edu.au/) is the web version of GenePop, a population genetics software package that provides many population genetic test options. The web version is very easy to use, though there are some limitations to the web version, such as lacking some additional analyses provided by GenePop and only being able to process up to 50 loci and/or 100 populations. However, it is useful for teaching purposes or if you only need to run a couple of analyses and don’t want to download a new software package on your computer.
 In this tutorial, I will demonstrate how to use GenePop on the Web to calculate single-locus LD. Even though I will only be showing single-locus LD calculations, GenePop on the Web has many more population genetic test options, so feel free to explore the different test options that this website provides.
 Step 1: Ensure correct file format before importing data
