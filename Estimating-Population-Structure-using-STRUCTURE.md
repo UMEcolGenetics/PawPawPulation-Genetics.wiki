@@ -50,6 +50,22 @@ STRUCTURE HARVESTER provides an easy way to visualize likelihood values across m
 
 Interpreting the results of STRUCTURE to identify the correct value for K is not straightforward. Simply looking for the model with the best log probability does not lead to a correct estimation of K. Instead, a statistic known as ΔK, which is based on the rate of change in log probability between successive values of K, can be used to more accurately infer the correct number of genetic groups. Using ΔK is known as the Evanno method, after the first author of the paper that originally described it (found [here](https://doi.org/10.1111/j.1365-294X.2005.02553.x)<sup>[5](#myfootnote5)</sup>).
 
+STRUCTURE HARVESTER plots ΔK, allowing us to choose the K that maximizes this values. In our example, K=2 fits the data best.
+
+![(Figure 8)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_8.png)
+
+Now that we have identified K=2 as the value that best fits our data, we can download the results pertaining to K=2 from the STRUCTURE HARVESTER webpage.
+
+![(Figure 9)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_9.png)
+
+We have provided example outputs from STRUCTURE HARVESTER for this tutorial (see **_K2.indfile_** and **_K2.popfile_** in downloadable files).
+
+# **Cluster matching using CLUMPP**
+
+Before we can visualize the genetic clustering using the best-fitting K value, there is an additional step of processing. Between different iterations of a given K value in STRUCTURE, the clusters may be labeled differently. For example, with K=2, one cluster may be labeled as Cluster 1 in the first iteration, but then be considered as Cluster 2 in the next run.
+
+CLUMPP is a program used to align multiple replicate analyses of the same data. It then assigns a membership coefficient to each individual based on the results of each replicate analysis. This membership coefficient can be interpreted as the probability of membership to a given cluster, or as the fraction of the genome with membership to a cluster. The original paper describing CLUMPP can be found [here](https://doi.org/10.1093/bioinformatics/btm233)<sup>[6](#myfootnote6)</sup>).
+
 
 <a name="myfootnote1">[1]</a>: Pritchard, J. K., Stephens, M., and Donnelly, P. 2000. Inference of population structure using multilocus genotype data. _Genetics_ 155(2): 945-959. https://doi.org/10.1093/genetics/155.2.945
 
@@ -60,3 +76,5 @@ Interpreting the results of STRUCTURE to identify the correct value for K is not
 <a name="myfootnote4">[4]</a>: Earl, D. A., and vonHoldt, B. M. 2012. STRUCTURE HARVESTER: a website and program for visualizing STRUCTURE output and implementing the Evanno method. _Conservation Genetics Resources_ 4: 359-361. https://doi.org/10.1007/s12686-011-9548-7
 
 <a name="myfootnote5">[5]</a>: Evanno, G., Regnaut, S., and Goudet, J. 2005. Detecting the number of clusters of individuals using the software STRUCTURE: a simulation study. _Molecular Ecology_ 14(8): 2611-2620. https://doi.org/10.1111/j.1365-294X.2005.02553.x
+
+<a name="myfootnote6">[6]</a>: Jakobsson, M., and Rosenberg, N. A. 2007. CLUMPP: a cluster matching and permutation program for dealing with label switching and multimodality in analysis of population structure. _Bioinformatics_ 14(8): 2611-2620. https://doi.org/10.1093/bioinformatics/btm233
