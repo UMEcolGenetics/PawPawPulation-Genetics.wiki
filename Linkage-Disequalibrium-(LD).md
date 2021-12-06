@@ -215,7 +215,7 @@ The authors did not report any measurements of LD in their paper, so we cannot c
 
 
 
-## **Notes/additional resources:**
+# **Notes/additional resources:**
 * To find out more information about the specific functions and their arguments, put a question mark before a function or package and run on the console. For example:
 `?poppr`
 * Mueller 2004 <sup>[2](#myfootnote2)</sup> and Slatkin 2008 <sup>[1](#myfootnote1)</sup> are great papers to better understand the concept of LD, the math behind calculating LD, and the different between multi-locus and single-locus LD.
