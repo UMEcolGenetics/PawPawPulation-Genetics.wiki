@@ -47,14 +47,22 @@ pawpawFULL <- read.csv("pawpaw_LD.csv")
 
 Next, poppr wants the data to be a genind or genclone object, or any fstat, structure, genetix, genpop, or genalex formatted file. In this case, I will transform the dataset (pawpawFull) into a genind object and name it 'obj2.' Two packages are required to use these commands: dplyr and adegenet.
 
-#install.packages("adegenet")	# remove '#' if you do not have these packages already installed
-#install.packages("dplyr")	# remove '#' if you do not have these packages already installed
+```
+install.packages("adegenet")
+install.packages("dplyr")
 library(adegenet)
 library(dplyr)
-obj2 <- df2genind(pawpawFULL, ploidy = 2, sep = "/")	# the 'ploidy' argument is set to 2 since we know that it is a diploid species; the 'sep' argument is '"/"' since alleles are separated by a slash in each column of the dataset (Figure 1). Adjust according to your study system.
+
+# the 'ploidy' argument is set to 2 since we know it is a diploid species
+# the 'sep' argument is '"/"' since alleles are separated by a slash in each column of the dataset (Figure 1)
+obj2 <- df2genind(pawpawFULL, ploidy = 2, sep = "/")	
+```
 
 Now, your dataset pawpawFULL should be a genind object instead of a dataframe. To check:
+
+```
 class(pawpawFULL)
+```
 
 ## **Step 3:** Calculating Ia and rbarD using poppr
 There are a couple of ways in poppr that you can get the Ia and rbarD values and their associated p-values:
