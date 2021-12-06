@@ -7,7 +7,9 @@ This repo was built out by graduate students/candidates at the University of Mem
 
 # **PawPaw Dataset**
 
-We chose to work with a publicly available microsatellite dataset of the North American native fruit tree _Asimina triloba_ for each analysis demonstrated<sup>[1](#myfootnote1)</sup>. Some students in the course were particularly excited to use this dataset in order to bring attention to this endemic fruit of Memphis. Pawpaws are especially common in the [Overton Park](https://overtonpark.org/forest-field-guides/) forest understory, a unique 140+ acre tract of urban old growth in the Southeast US. Additionally, several pawpaw sampling sites were taken from sites nearby Memphis. 
+We chose to work with a publicly available raw microsatellite dataset of the North American native fruit tree _Asimina triloba_ for each analysis demonstrated<sup>[1](#myfootnote1)</sup>. Some students in the course were particularly excited to use this dataset in order to bring attention to this endemic fruit of Memphis. Pawpaws are especially common in the [Overton Park](https://overtonpark.org/forest-field-guides/) forest understory, a unique 140+ acre tract of urban old growth in the Southeast US. Additionally, several pawpaw sampling sites were taken from sites nearby Memphis. 
+
+Microsatellite data was downloaded from Dryad<sup>[2](#myfootnote2)</sup>. The dataset includes two population types: **wild** and **anthropogenic**. There are a total of 82 populations: 20 anthropogenic and 62 wild.
 
 # **Need help?**
 We want to make it super-easy for PawPawPulation users and contributors to talk to us and connect with each other, to share ideas, solve problems and help make PawPawPulaion an awesome resource. Please feel free to message us directly
@@ -20,7 +22,7 @@ If you spot any issues please raise an issue in the GitHub repository of the ana
 ***
 
 <sup>[1](#myfootnote1)</sup> Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
-
+<sup>[2](#myfootnote2)</sup>Trapnell, D. W., Wyatt, G. E., and Hamrick, J. L. 2021. Asimina triloba genetic data. Dryad. https://doi.org/https://doi.org/10.5061/dryad.5x69p8d3g 
 ***
 
 ![](https://gotigersgo.com/images/2020/5/19/MS2_2984.jpeg)
