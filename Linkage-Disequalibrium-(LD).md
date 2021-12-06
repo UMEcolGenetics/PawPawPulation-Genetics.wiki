@@ -33,9 +33,9 @@ The poppr package is an amazing tool that can calculate:
 
 In this tutorial, we will focus on how to calculate multi-locus LD in both sexual and asexual individuals by measuring the Index of Association (Ia) and Standardized Index of Association (rbarD). Ia was originally developed by A.H.D. Brown and others to analyze the population structure of wild Barley<sup>[9](#myfootnote9)</sup>, and it has been used widely as a tool to detect clonal reproduction within populations. It is calculated based on the ratio of the variance of the raw number of differences between individuals and the sum of those variances over each locus. rbarD was later developed by Paul-Michael Agapow and Austin Burt who noticed that Ia increases steadily with the number of loci. Therefore, they developed rbarD as a way to standardize the results of Ia<sup>[10](#myfootnote10)</sup>. Both measures are expected to be zero if the alleles are randomly assorted, and greater than zero if there is association between alleles<sup>[11](#myfootnote11)</sup><sup>[12](#myfootnote12)</sup>.
 
-## **Step 1:** Ensure correct file format before importing data
+## **Step 1: Ensure correct file format before importing data**
 
-Before you can start working in R, you need to import your data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ (Figure 1). I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me.
+Before working in R, we need to import our data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ ![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure1_Excel_FileFormat.png). I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me.
 
 Once your file format is correct, you should then read in the data. I prefer to read in data frames as a ‘.csv’ file; however, you can import the data in whichever way you prefer. Below is an example of uploading the data as a ‘.csv’ script:
 
@@ -43,9 +43,11 @@ Once your file format is correct, you should then read in the data. I prefer to 
 pawpawFULL <- read.csv("pawpaw_LD.csv")
 ```
 
-## **Step 2:** Transform pawpawFULL format for poppr
+## **Step 2: Transform pawpawFULL format for _poppr_**
 
-Next, poppr wants the data to be a genind or genclone object, or any fstat, structure, genetix, genpop, or genalex formatted file. In this case, I will transform the dataset (pawpawFull) into a genind object and name it 'obj2.' Two packages are required to use these commands: dplyr and adegenet.
+Next, poppr wants the data to be a genind or genclone object, or any fstat, structure, genetix, genpop, or genalex formatted file. In this case, I will transform the dataset (pawpawFull) into a genind object named 'obj2.' 
+
+Two packages are required to use these commands: dplyr and adegenet.
 
 ```
 install.packages("adegenet")
@@ -64,7 +66,8 @@ Now, your dataset pawpawFULL should be a genind object instead of a dataframe. T
 class(pawpawFULL)
 ```
 
-## **Step 3:** Calculating Ia and rbarD using poppr
+## **Step 3: Calculating Ia and rbarD using poppr**
+
 There are a couple of ways in poppr that you can get the Ia and rbarD values and their associated p-values:
 3.1 Using function poppr()
 First, you can run the function poppr() which calculates indices of heterozygosity, evenness, and linkage. In this tutorial, we will only focus on the results of linkage, although this function automatically gives you the results for heterozygosity (e.g., H) and evenness (e.g., E.5) as well.
@@ -106,7 +109,7 @@ GenePop on the Web (Figure 6; https://genepop.curtin.edu.au/) is the web version
 In this tutorial, I will demonstrate how to use GenePop on the Web to calculate single-locus LD. Even though I will only be showing single-locus LD calculations, GenePop on the Web has many more population genetic test options, so feel free to explore the different test options that this website provides.
 Step 1: Ensure correct file format before importing data
 GenePop on the Web provides their own step-by-step tutorial on how to format your datafile as input. This link can be found under the “Additional Help Files” section on the homepage. 
-Another option to format your input file correctly is to use GenAlEx 6.5 (Peakall and Smouse 2006, 2012) in Microsoft Excel (2012) which can export your data as a GenePop file. I will not discuss how to use GenAlEx in this tutorial, but if you are familiar with GenAlEx then know this is also an option.
+Another option to format your input file correctly is to use GenAlEx 6.5<sup>[14](#myfootnote14)</sup><sup>[15](#myfootnote15)</sup> in Microsoft Excel which can export your data as a GenePop file. I will not discuss how to use GenAlEx in this tutorial, but if you are familiar with GenAlEx then know this is also an option.
 An example of the input data format can be found in Figure 7. The file used in this tutorial, named ‘pawpaw_GenePop.txt’, can be found ___.
 
 Step 2: Calculate single-locus LD
@@ -163,12 +166,9 @@ The authors did not report any measurements of LD in their paper, so we cannot c
 
 <a name="myfootnote13">[13]</a>: Bentley, K. E., and Mauricio, R. 2016. High degree of clonal reproduction and lack of large-scale geographic patterning mark the introduced range of the invasive vine, kudzu (Pueraria montana var. lobata), in North America. American Journal of Botany 103(8):1499–1507. https://doi.org/10.3732/ajb.1500434 
 
+<a name="myfootnote14">[14]</a>: Peakall, R., and Smouse, P. E. 2006. GENALEX 6: Genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes 6(1):288–295. https://doi.org/10.1111/j.1471-8286.2005.01155.x 
 
-
-
-
-Peakall, R., and Smouse, P. E. 2006. GENALEX 6: Genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes 6(1):288–295. https://doi.org/10.1111/j.1471-8286.2005.01155.x 
-Peakall, R., and Smouse, P. E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research–an update. Bioinformatics 28(19):2537.
+<a name="myfootnote15">[15]</a>:Peakall, R., and Smouse, P. E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research–an update. Bioinformatics 28(19):2537.
 
 
 
