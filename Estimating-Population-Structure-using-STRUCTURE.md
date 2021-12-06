@@ -66,6 +66,89 @@ Before we can visualize the genetic clustering using the best-fitting K value, t
 
 CLUMPP is a program used to align multiple replicate analyses of the same data. It then assigns a membership coefficient to each individual based on the results of each replicate analysis. This membership coefficient can be interpreted as the probability of membership to a given cluster, or as the fraction of the genome with membership to a cluster. The original paper describing CLUMPP can be found [here](https://doi.org/10.1093/bioinformatics/btm233)<sup>[6](#myfootnote6)</sup>).
 
+From STRUCTURE HARVESTER, you downloaded an indfile and popfile for the best-fitting K value. The indfile contains membership coefficients for each individual in each run (remember that we ran STRUCTURE five times for each value of K, so there should be five different membership coefficients for each individual throughout this file). The popfile contains membership coefficients for each population in each run. These are input files for CLUMPP.
+
+Once you have downloaded CLUMPP, you will find a paramfile and a CLUMPP.exe within the CLUMPP directory. The paramfile sets the parameters for running CLUMPP. Copy these files to the directory containing your indfile and popfile. Then, you will need to edit the copied paramfile so that the parameters align with your data. The main parameters in the paramfile are explained below:
+
+* DATATYPE (int): Type of datafile to be used. If DATATYPE = 0, CLUMPP expects to read an indfile, and if DATATYPE = 1, CLUMPP expects to read a popfile.
+* INDFILE (string): The name of the indfile (maximum length of 50 characters. The indfile is required if DATATYPE = 0.
+* POPFILE (string): The name of the popfile (maximum length of 50 characters). The popfile is required if DATATYPE = 1.
+* OUTFILE (string): The name of the output file (maximum length of 50 characters). This file contains the mean membership coefficients over all runs after the optimal permutation has been identified
+* K (int): Number of clusters. In our pawpaw example, this is 2.
+* C (int): Number of individuals/populations. This value has to refer to individuals is DATATYPE = 0, and to popualtions is DATATYPE = 1. In our pawpaw example, the number of individuals was 732 and the number of populations was 82.
+* R (int): Number of runs. In our tutorial, we used 5 runs for each K.
+
+An example paramfile has been provided for this tutorial (see **_paramfile_** in downloadable files).
+
+To run CLUMPP in Unix or MacOS, the program is executed by typing:
+```
+./CLUMPP paramfile
+```
+In Windows, you can double-click the CLUMPP.exe file to run the program. The CLUMPP.exe must be in the same folder as the paramfile, indfile, and popfile. You will need to run CLUMPP twice, first for the indfile (DATATYPE = 0), and then for the popfile (DATATYPE = 1). We have provided example output files from CLUMPP for this tutorial (see **_K2_ind.outfile_** and **_K2_pop.outfile_** in downloadable files).
+
+# **Graphical display of STRUCTURE results**
+
+After running CLUMPP, we are ready to visualize our results using DISTRUCT. The original paper describing DISTRUCT can be found [here](https://doi.org/10.1046/j.1471-8286.2003.00566.x)<sup>[7](#myfootnote7)</sup>.
+
+Once you have downloaded DISTRUCT, you will find a drawparams files and several files to run DISTRUCT on different operating systems (e.g., distructLinux1.1, distructWindows1.1.exe, etc.). The drawparams file sets the parameters for running DISTRUCT. Copt drawparams and the correct DISTRUCT file to the directory containining your CLUMPP results. Then, you will need to edit the copied drawparams file so that the parameters align with your data. The main parameters in the drawparams file are explained below:
+
+* INFILE POPQ (string): Name of population input file.
+* INFILE INDIVQ (string): Name of individual input file. This file is required if PRINT INDIVS=1.
+* INFILE LABEL ATOP (string): Name of input file for list of labels to be printed atop the figure. This file is optional, but is expected if PRINT LABEL ATOP=1.
+* INFILE LABEL BELOW (string): Name of input file for list of labels to be printed below the figure. This file is optional, but is expected if PRINT LABEL BELOW=1.
+* OUTFILE (string): Name of output file.
+* K (int): Number of clusters.
+* NUMPOPS (int): Number of populations.
+* NUMINDS (int): Number of individuals.
+* PRINT INDIVS (Boolean): 1 to plot the individuals, 0 to plot the populations.
+* PRINT LABEL ATOP (Boolean): 1 to print labels atop the figure. If INFILE LABEL ATOP cannot be found, the default is to print the population codes.
+* PRINT LABEL BELOW (Boolean): 1 to print labels below the figure. If INFILE LABEL BELOW cannot be found, the default is to print the population codes.
+* PRINT SEP (Boolean): 1 to print black vertical lines to separate the results for different populations.
+
+An example drawparams file is available for this tutorial (see **_drawparams_** in downloadable files).
+
+In this tutorial, we are interested in printing the population names above the figure. A file containing an ordered list of population names is available for this tutorial (see **_K2_pop_names.txt_** in downloadable files).
+
+There are additional parameters that can be altered to change the appearance of the resulting figure. The best values for these parameters will differ between analyses as the number of individuals and populations will differ.
+
+To run DISTRUCT in Unix or MacOS, the program is executed by typing
+```
+./distruct
+```
+In Windows, you can double-click on distructWindows1.1.exe to run DISTRUCT. The output of DISTRUCT will be a PostScript file containing the final figure showing the results of the STRUCTURE analysis. The PostScript output file may not be recognized by your cmoputer, but it is readable by some programs such as Adobe Illustrator or Photoshop. Alternatively, there are web-based tools that can convert it to other formats. You can use these tools to convert it to an .svg file, which is then readable by vector image editing software like Adobe Illustrator or Inkscape (which is free).
+
+![(Figure 10)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Figures/structure_final_result.svg)
+
+# **Combining STRUCTURE results with geographic data**
+
+For many researchers, it is not enough to produce the final STRUCTURE bar chart. It is more useful to plot this data on a map to show the geographical patterns of popualtion structure. Below, we provide a method of plotting the STRUCTURE results for the example pawpaw data onto a partial map of the United States. This method requires the program [R](https://www.r-project.org/).
+
+To plot your results on a map, you will need geographic coordinates for each population. You will also need to extract the membership coefficients for each population from your CLUMPP output. Example files are included for this tutorial (see **_Asimina_triloba_coords.csv_** and **_Asimina_triloba_admix_proportions.csv_** in downloadable files).
+
+```
+library(maps); library(usmap); library(plotrix); library(ggplot2); library(scatterpie); library(rgdal)
+
+gps<-read.csv("Asimina_triloba_coords.csv",header=TRUE) # read coordinate file
+
+gps2 <- gps[,c(3,2,1)] # rearrange latitude and longitude for usmap transformation
+
+gps_transformed<-usmap_transform(gps2) # transform coordinates file using usmap package
+
+admix<-read.csv("Asimina_triloba_admix_proportions.csv",header=TRUE) # read admixture q-matrix file
+
+gps_admix_combined <- merge(gps_transformed,admix, by="pop") # combine coordinates and admixture file
+
+# plot points on map, using only US states with sampled populations
+plot_usmap(include = c("FL", "LA", "TN", "NC", "KY", "VA", "OH", "MD", "PA", "IN", "IL", "MO", "MS", "AR", "AL", "GA", "SC", "KS", "TX", "OK")) +
+  geom_scatterpie(aes(x=lon.1, y=lat.1, group=pop), data=gps_admix_combined,
+                cols=c("K1","K2")) + coord_equal() + scale_fill_manual(values=c("#FF9C52", "#0099E6"))
+```
+
+![(Figure 11)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Figures/STRUCTURE_map.svg)
+
+We can infer from this result that pawpaw populations in the United States form two distinct genetic clusters. One cluster (blue) has a southeastern distribution, and the other (orange) occupies the remainder of the range.
+
+# **References**
 
 <a name="myfootnote1">[1]</a>: Pritchard, J. K., Stephens, M., and Donnelly, P. 2000. Inference of population structure using multilocus genotype data. _Genetics_ 155(2): 945-959. https://doi.org/10.1093/genetics/155.2.945
 
@@ -78,3 +161,5 @@ CLUMPP is a program used to align multiple replicate analyses of the same data. 
 <a name="myfootnote5">[5]</a>: Evanno, G., Regnaut, S., and Goudet, J. 2005. Detecting the number of clusters of individuals using the software STRUCTURE: a simulation study. _Molecular Ecology_ 14(8): 2611-2620. https://doi.org/10.1111/j.1365-294X.2005.02553.x
 
 <a name="myfootnote6">[6]</a>: Jakobsson, M., and Rosenberg, N. A. 2007. CLUMPP: a cluster matching and permutation program for dealing with label switching and multimodality in analysis of population structure. _Bioinformatics_ 14(8): 2611-2620. https://doi.org/10.1093/bioinformatics/btm233
+
+<a name="myfootnote7">[7]</a>: Rosenberg, N. A. 2004. DISTRUCT: a program for the graphical display of population structure. _Molecular Ecology Notes_ 4(1): 137-138. https://doi.org/10.1046/j.1471-8286.2003.00566.x
