@@ -223,13 +223,19 @@ The authors did not report any measurements of LD in their paper, so we cannot c
 * If you have clonal organisms, this site provides a tutorial on how to do clonal corrections while using _poppr_: https://grunwaldlab.github.io/Population_Genetics_in_R/Linkage_disequilibrium.html
 
 
-### **To cite _poppr_ in publications or presentations, please specify _poppr_ version (in this case v.2.9.2) and the following citations:**
+### **To cite _poppr_ in publications or presentations**
+
+_Please specify _poppr_ version (in this case v.2.9.2) and the following citations:_
+
 Kamvar, Z. N., Brooks, J. C., and Grünwald, N. J. 2015. Novel R tools for analysis of genome-wide population genetic data with emphasis on clonality. Frontiers in Genetics 6:208. https://doi.org/10.3389/fgene.2015.00208
 
 Kamvar, Z. N., Tabima, J. F., and Grünwald, N. J. 2014. _Poppr_: An R package for genetic analysis of populations with clonal, partially clonal, and/or sexual reproduction. PeerJ 2:e281. https://doi.org/10.7717/peerj.281 
 
 
-### **To cite GenePop on the Web in publications or presentations, please use the following citation:**
+### **To cite GenePop on the Web in publications or presentations**
+
+_Please use the following citation:_
+
 Raymond, M. & Rousset, F. 1995. GENEPOP (version 1.2): population genetics software for exact tests and ecumenicism. Journal of Heredity, 86:248-249.
 
 Rousset, F. 2008. Genepop'007: a complete reimplementation of the Genepop software for Windows and Linux. Molecular Ecolcology Resources 8: 103-106. https://doi.org/10.1111/j.1471-8286.2007.01931.x
