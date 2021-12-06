@@ -101,7 +101,8 @@ hist_ia <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "Ia", plot = TRU
 hist_rbarD <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "rbarD", plot = TRUE)	
 ```
 
-![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/new/Fig3.png)
+![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/new/Fig3.png)
+
 
 ### **3.2 Using function ia()**
 
@@ -111,17 +112,21 @@ Second, you can run the function ia() which calculates the index of association 
 ia <- ia(gid = obj2, sample = 999, quiet = TRUE, valuereturn = TRUE) 
 ```
 
-The results will give you a list with two outputs (Figure 4). The 'Index' output tells you the Ia value and its p-value ('Ia' and 'p.Ia') and the rbarD value and its p-value ('rbarD' and 'p.rd').
+The results will give you a list with two outputs (shown below). The 'Index' output tells you the Ia value and its p-value ('Ia' and 'p.Ia') and the rbarD value and its p-value ('rbarD' and 'p.rd').
 
-# **Calculating single-locus LD using poppr**
+![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/new/Fig4.png)
 
-The poppr package can also be used to find single-locus LD. To calculate single-locus LD, you will need to use the function pair.ia() which calculates the index of association in a pairwise manner among all loci. 
 
-To prepare the data for pair.ia(), you will need to follow Steps 1 and 2 from “Calculating multi-locus LD using R package poppr”, reposted and condensed below?
+
+# **Calculating single-locus LD using _poppr_**
+
+The _poppr_ package can also be used to find single-locus LD. To calculate single-locus LD, you will need to use the function pair.ia() which calculates the index of association in a pairwise manner among all loci. 
+
+To prepare the data for pair.ia(), you will need to follow Steps 1 and 2 from “Calculating multi-locus LD using R package poppr”, reposted and condensed below:
 
 ```
 pawpawFULL <- read.csv("pawpaw_LD.csv")
-install.packages("poppr")
+install.packages("poppr")	# remove '#' if you do not have these packages already installed
 install.packages("adegenet")	# remove '#' if you do not have these packages already installed
 install.packages("dplyr")	# remove '#' if you do not have these packages already installed
 library(adegenet)
@@ -130,16 +135,18 @@ library(poppr)
 obj2 <- df2genind(pawpawFULL, ploidy = 2, sep = "/"
 ```
 
-The end result should be obj2, which should now be a genind file that can be used as input for poppr.
+The end result should be obj2, which should now be a genind file that can be used as input for _poppr_.
 Now that your data is ready, you can run pair.ia():
 
 ```
 res <- pair.ia(obj2, sample = 999)	# ‘sample’ indicates permutation number
 ```
 
-The results of res show the individual Ia (p.Ia) and rbard (p.rD) values given each locus (Figure 5 [left]). 
+The results of res show the individual Ia (p.Ia) and rbard (p.rD) values given each locus (table on left). 
 
-It also produces a pairwise-heatmap of the rbarD results between all loci (Figure 5 [right]).
+It also produces a pairwise-heatmap of the rbarD results between all loci (heatmap on right).
+
+![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/new/Fig5.png)
 
 If you want a pairwise-heatmap of the Ia results instead of rbarD, simply use the plot() function and indicate index as “Ia” (results not shown).
 
