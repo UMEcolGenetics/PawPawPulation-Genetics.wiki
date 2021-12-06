@@ -1,4 +1,4 @@
-# Definition
+# **Definition**
 
 * Linkage disequilibrium (LD), sometimes referred to as gametic phase disequilibrium, occurs when alleles of two or more loci (or genes) have a nonrandom association in a population<sup>[1](#myfootnote1)</sup>. In other words, it is when two loci are considered linked, or their inheritance is correlated, potentially influencing the evolutionary trajectory of the other locus/loci, either from their physical proximity on the chromosome or functional association. 
 
@@ -6,28 +6,128 @@
 
 * Detecting the presence of LD in population genetics is important since it can help address questions related to natural selection and/or predict evolutionary long-term trends. For example, if alleles at two loci are in LD and affect reproductive fitness, then the response to selection on one locus might be influenced by the selection of the other. 
 
-# Calculating LD
+# **Calculating LD**
 
-There are two methods typically used to calculate LD in population genetic studies: single-locus (pairwise) and multi-locus. Calculating single-locus LD determines the presence of LD between pairs of loci, while multi-locus LD assesses the background levels of LD within the population. Single-locus LD is central to most LD calculations, however, extending the statistics from a two-locus case to multi-locus allows for a better understanding of LD across the genome and any associations across multiple loci <sup>[1](#myfootnote1)</sup><sup>[2](#myfootnote2)</sup>.
+There are two methods typically used to calculate LD in population genetic studies: single-locus (pairwise) and multi-locus. Calculating single-locus LD determines the presence of LD between pairs of loci, while multi-locus LD assesses the background levels of LD within the population. Single-locus LD is central to most LD calculations, however, extending the statistics from a two-locus case to multi-locus allows for a better understanding of LD across the genome and any associations across multiple loci<sup>[1](#myfootnote1)</sup><sup>[2](#myfootnote2)</sup>.
 
-There are valid concerns when calculating LD among populations, especially when the study system isn’t a diploid, sexual organism <sup>[1](#myfootnote1)</sup><sup>[2](#myfootnote2)</sup>, so determining when to use single-locus, multi-locus, or both LD measures can be difficult. For example, there is not a good or straightforward method to calculate LD among asexual/clonal organisms, so it has been suggested to calculate and report both single-locus and multi-locus LD <sup>[3](#myfootnote3)</sup>.
+There are valid concerns when calculating LD among populations, especially when the study system isn’t a diploid, sexual organism<sup>[1](#myfootnote1)</sup><sup>[2](#myfootnote2)</sup>, so determining when to use single-locus, multi-locus, or both LD measures can be difficult. For example, there is not a good or straightforward method to calculate LD among asexual/clonal organisms, so it has been suggested to calculate and report both single-locus and multi-locus LD<sup>[3](#myfootnote3)</sup>.
 
 In this tutorial, we will go over two methods you can use to find both multi-locus and single-locus LD:
 
-1. The first method will help you calculate multi-locus LD by utilizing multiple functions within the R package [_poppr_](https://github.com/grunwaldlab/poppr) <sup>[4](#myfootnote4)</sup><sup>[5](#myfootnote5)</sup>.
+1. The first method will help you calculate multi-locus LD by utilizing multiple functions using the R package [_poppr_](https://github.com/grunwaldlab/poppr)<sup>[4](#myfootnote4)</sup><sup>[5](#myfootnote5)</sup>. [R](https://www.r-project.org/) is a free software environment commonly used for statistical computing.
 
-2. The second method introduces [Gene Pop on the Web](https://genepop.curtin.edu.au/), this web-based GUI offers many population genetic estimates such as Hardy Weinberg Exact Tests, Population Differentiation, FST and other correlations. It includes methods to generate single-locus LD calculations <sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. There are other ways to calculate both forms of LD (e.g., Arlequin, GENETIX, DnaSP, etc. [refer to Mueller 2004 for full list]), but these two methods I am proposing are pretty straightforward and will give you instant and reliable results. 
+2. The second method introduces [Genepop on the Web](https://genepop.curtin.edu.au/), this web-based GUI offers many population genetic estimates such as Hardy Weinberg Exact Tests, Population Differentiation, FST and other correlations. It includes methods to generate single-locus LD calculations<sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. There are other ways to calculate both forms of LD (e.g., Arlequin, GENETIX, DnaSP, etc. [refer to Mueller 2004 for full list]), but the two methods I am proposing are straightforward and will give you instant and reliable results. 
 
-This tutorial will be using raw microsatellite data from Wyatt et al. (2021) downloaded from Dryad (Trapnell et al. 2021) to analyze LD among populations of pawpaws (Asimina triloba). This dataset includes two population types: wild and anthropogenic. This tutorial will be combining those population types into one massive dataset containing 82 populations composed of 20 anthropogenic and 62 wild populations. 
+This tutorial will be using raw microsatellite data<sup>[8](#myfootnote8)</sup> downloaded from Dryad<sup>[9](#myfootnote9)</sup>  to analyze LD among populations of pawpaws (Asimina triloba). This dataset includes two population types: wild and anthropogenic. This tutorial will be combining those population types into one massive dataset containing 82 populations composed of 20 anthropogenic and 62 wild populations. 
 
+All files can be found in the LD 
 
-## Calculating multi-locus LD using R package poppr
+# **Calculating multi-locus LD using R package _poppr_**
 
-The poppr package is an amazing tool to calculate genotypic diversity measures, genetic distances with bootstrap support, clone correction, etc. for population genetic analyses. In this tutorial, we will focus on how it can easily calculate multi-locus LD in both sexual and asexual individuals by measuring the Index of Association (Ia) and Standardized Index of Association (rbarD). Ia was originally developed by A.H.D. Brown and others to analyze population structure of wild Barley (Brown et al. 1980), and it has been used widely as a tool to detect clonal reproduction within populations. It is calculated based on the ratio of the variance of the raw number of differences between individuals and the sum of those variances over each locus. rbarD was later developed by Paul-Michael Agapow and Austin Burt who noticed that Ia increases steadily with the number of loci. Therefore, they developed rbarD as a way to standardize the results of Ia (Agapow and Burt 2001). Both measures are expected to be zero if the alleles are randomly assorted, and greater than zero if there is association between alleles (Lott et al. 2010, Moore et al. 2021).
+The poppr package is an amazing tool that can calculate:
 
-Step 1: Ensure correct file format before importing data
-Before you can start working in R, you need to import your data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel 2012. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ (Figure 1). I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me.
+* Genotypic diversity measures
+* Genetic distances with bootstrap support
+* Clone correction
+* And much more!
+
+In this tutorial, we will focus on how to calculate multi-locus LD in both sexual and asexual individuals by measuring the Index of Association (Ia) and Standardized Index of Association (rbarD). Ia was originally developed by A.H.D. Brown and others to analyze the population structure of wild Barley<sup>[9](#myfootnote9)</sup>, and it has been used widely as a tool to detect clonal reproduction within populations. It is calculated based on the ratio of the variance of the raw number of differences between individuals and the sum of those variances over each locus. rbarD was later developed by Paul-Michael Agapow and Austin Burt who noticed that Ia increases steadily with the number of loci. Therefore, they developed rbarD as a way to standardize the results of Ia<sup>[10](#myfootnote10)</sup>. Both measures are expected to be zero if the alleles are randomly assorted, and greater than zero if there is association between alleles<sup>[11](#myfootnote11)</sup><sup>[12](#myfootnote12)</sup>.
+
+## **Step 1:** Ensure correct file format before importing data
+
+Before you can start working in R, you need to import your data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ (Figure 1). I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me.
+
 Once your file format is correct, you should then read in the data. I prefer to read in data frames as a ‘.csv’ file; however, you can import the data in whichever way you prefer. Below is an example of uploading the data as a ‘.csv’ script:
+
+```
+pawpawFULL <- read.csv("pawpaw_LD.csv")
+```
+
+## **Step 2:** Transform pawpawFULL format for poppr
+
+Next, poppr wants the data to be a genind or genclone object, or any fstat, structure, genetix, genpop, or genalex formatted file. In this case, I will transform the dataset (pawpawFull) into a genind object and name it 'obj2.' Two packages are required to use these commands: dplyr and adegenet.
+
+#install.packages("adegenet")	# remove '#' if you do not have these packages already installed
+#install.packages("dplyr")	# remove '#' if you do not have these packages already installed
+library(adegenet)
+library(dplyr)
+obj2 <- df2genind(pawpawFULL, ploidy = 2, sep = "/")	# the 'ploidy' argument is set to 2 since we know that it is a diploid species; the 'sep' argument is '"/"' since alleles are separated by a slash in each column of the dataset (Figure 1). Adjust according to your study system.
+
+Now, your dataset pawpawFULL should be a genind object instead of a dataframe. To check:
+class(pawpawFULL)
+
+## **Step 3:** Calculating Ia and rbarD using poppr
+There are a couple of ways in poppr that you can get the Ia and rbarD values and their associated p-values:
+3.1 Using function poppr()
+First, you can run the function poppr() which calculates indices of heterozygosity, evenness, and linkage. In this tutorial, we will only focus on the results of linkage, although this function automatically gives you the results for heterozygosity (e.g., H) and evenness (e.g., E.5) as well.
+#install.packages("poppr")	# remove '#' if you do not have these packages already installed
+library(poppr)
+poppr_pawpaw <- poppr(dat=obj2, total = TRUE, sample = 999)	# ‘sample’ is indicative of permutations; when ‘total’ is true, indices will be calculated for the pooled populations
+The results of this function will give you a list with multiple outputs (Figure 2). We are most interested in the results for the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
+NOTE: poppr also gives you the option to plot the data. Just as a note, the values are the same, but the histograms are different (Figure 3):
+hist_ia <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "Ia", plot = TRUE)
+hist_rbarD <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "rbarD", plot = TRUE)	# ‘sample’ is indicative of permutations; when ‘total’ is true, indices will be calculated for the pooled populations; ‘index’ indicates which result will be plotted
+
+3.2 Using function ia()
+Second, you can run the function ia() which calculates the index of association over all loci in the dataset. This command requires the data to be a genind or genclone object.
+#install.packages("poppr")	# remove '#' if you do not have these packages already installed
+#library(poppr)	# remove '#' if you have not already libraried 'poppr'
+ia <- ia(gid = obj2, sample = 999, quiet = TRUE, valuereturn = TRUE) 
+The results of this command will give you a list with two outputs (Figure 4). The 'Index' output tells you the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
+
+# **Calculating single-locus LD using poppr**
+The poppr package is not only useful for multi-locus LD (as described above), but it can also be used to find single-locus LD. To calculate single-locus LD, you will need to use the function pair.ia() which calculates the index of association in a pairwise manner among all loci. Input should be very similar to previous poppr functions. 
+To prepare the data for pair.ia(), you will need to follow Steps 1 and 2 from “Calculating multi-locus LD using R package poppr”. In summary, the code to read in and transform the data should look similar to this:
+pawpawFULL <- read.csv("pawpaw_LD.csv")
+#install.packages("adegenet")	# remove '#' if you do not have these packages already installed
+#install.packages("dplyr")	# remove '#' if you do not have these packages already installed
+library(adegenet)
+library(dplyr)
+obj2 <- df2genind(pawpawFULL, ploidy = 2, sep = "/")	# the 'ploidy' argument is set to 2 since we know that it is a diploid species; the 'sep' argument is '"/"' since alleles are separated by a slash in each column of the dataset (Figure 1). Adjust according to your study system.
+The end result should be obj2, which should now be a genind file that can be used as input for poppr.
+Now that your data is ready, you can run pair.ia():
+#install.packages("poppr")	# remove '#' if you do not have these packages already installed
+#library(poppr)	# remove '#' if you have not already libraried 'poppr'
+res <- pair.ia(obj2, sample = 999)	# ‘sample’ is indicative of permutations
+The results of res will show the individual Ia (p.Ia) and rbard (p.rD) values given each locus (Figure 5 [left]). It will also produce a pairwise-heatmap of the rbarD results between all loci (Figure 5 [right]).
+If you want to print a pairwise-heatmap of the Ia results instead of rbarD, simply use the plot() function and indicate index as “Ia” (results not shown).
+plot(res, index = "Ia")
+
+Calculating single-locus LD using GenePop on the Web
+GenePop on the Web (Figure 6; https://genepop.curtin.edu.au/) is the web version of GenePop, a population genetics software package that provides many population genetic test options. The web version is very easy to use, though there are some limitations to the web version, such as lacking some additional analyses provided by GenePop and only being able to process up to 50 loci and/or 100 populations. However, it is useful for teaching purposes or if you only need to run a couple of analyses and don’t want to download a new software package on your computer.
+In this tutorial, I will demonstrate how to use GenePop on the Web to calculate single-locus LD. Even though I will only be showing single-locus LD calculations, GenePop on the Web has many more population genetic test options, so feel free to explore the different test options that this website provides.
+Step 1: Ensure correct file format before importing data
+GenePop on the Web provides their own step-by-step tutorial on how to format your datafile as input. This link can be found under the “Additional Help Files” section on the homepage. 
+Another option to format your input file correctly is to use GenAlEx 6.5 (Peakall and Smouse 2006, 2012) in Microsoft Excel (2012) which can export your data as a GenePop file. I will not discuss how to use GenAlEx in this tutorial, but if you are familiar with GenAlEx then know this is also an option.
+An example of the input data format can be found in Figure 7. The file used in this tutorial, named ‘pawpaw_GenePop.txt’, can be found ___.
+
+Step 2: Calculate single-locus LD
+To calculate single-locus (pairwise) LD, you should click on Option 2: Linkage Disequilibrium (Figure 6). This will take you to a new window where you can choose suboptions and parameters (Figure 8).
+We want to test for each pair of loci in each population (suboption 1) using either the ‘log likelihood ratio statistic’ or the ‘probability tests’. Choosing either option is dependent on your individual study system, so please refer to their help pages to determine which suboption works best for you. For this tutorial, I will use the ‘log likelihood ratio statistic’ option.
+Next, you will need to choose the Markov chain parameters since we are using suboption 1. They suggest you try the default options initially and change according to your own study system. The default parameters are as follows: 1,000 dememorizations, 100 batches, and 1,000 iterations per batch.
+Next, you determine how you want the output files delivered, either by email address or as a separate HTML file. For this tutorial, I will choose the HTML option.
+Finally, you input your data. You can copy and paste the data into the text box provided on the bottom right of the webpage (Figure 8), or you can upload your file. For this tutorial, I uploaded the file.
+Figure 8 shows all options that were used in this tutorial to test for single-locus LD.
+Once determined that everything was correct, I clicked ‘Submit data’.
+
+Step 3: Results from GenePop on the Web
+After clicking submit, results arrived after about ten seconds.
+The results of GenePop on the Web produces two tables. The first table contains the population, the pair of loci that were compared (Locus#1 and Locus#2), the p-value, standard error (S.E.), and the number of switches (Figure 9A). The second table (bottom of the resulted web page) provides the locus pair, a chi-square value, the degrees of freedom, and a p-value for each locus pair across all populations (Figure 9B).
+Using either table can provide information on locus pair associations within and across all populations.
+
+
+What do these results mean?
+Analyzing the results of multi-locus LD
+Looking at the results of these options, you should initially notice that results from both the Ia and rbarD values are exactly the same, so both options could be used to calculate multi-locus LD. The main differences between these functions come from the various arguments within each function. Therefore, determining which function to use will depend on your study system. 
+Another thing to notice is that both the Ia and rbarD values are above zero and are considered significant (p<0.001) when alpha is set at 0.05 (Figures 2 & 4), indicating that there is an association between alleles or linkage (LD) present among nuclear markers across all populations. 
+
+Analyzing the results of single-locus LD
+When calculating the results of single-locus LD, we can see that some markers appear to be in linkage with each other (Figures 5 & 9). The poppr results show that the Ia and rbarD values are above zero for many paired loci (~23 out of 36 sets) and are considered significant when alpha is set to 0.05 (Figure 5). GenePop on the Web found 15 paired loci to be significant (Figure 9), differing from the poppr results. This difference can potentially be explained by the different methods that poppr uses compared to GenePop on the Web when calculating single-locus LD: poppr uses its default method, the Permute Alleles method (examples of other methods available in poppr: https://grunwaldlab.github.io/poppr/reference/shufflepop.html) and GenePop on the Web uses Fisher’s method. Therefore, it would be worthwhile to try both methods when measuring single-locus LD.
+
+General
+Calculating both multi-locus and single-locus LD showed that there does appear to be linkage among and across populations of papaw. Understanding the presence of linkage could then help you better understand the history and structure of your population (i.e., whether your populations are in Hardy-Weinberg Equilibrium), and how to handle the next steps of your population genetic project.
+The authors did not report any measurements of LD in their paper, so we cannot compare our methods to theirs. However, we can feel comfort in the fact that the methods in this tutorial have been used in some recently published population genetic papers (Bentley and Mauricio 2016, Moore et al. 2021).
+
 
 <a name="myfootnote1">[1]</a>: Slatkin M. Linkage disequilibrium--understanding the evolutionary past and mapping the medical future. Nat Rev Genet. 2008 Jun;9(6):477-85. doi: 10.1038/nrg2361. PMID: 18427557; PMCID: PMC5124487.
 
@@ -43,17 +143,25 @@ Once your file format is correct, you should then read in the data. I prefer to 
 
 <a name="myfootnote7">[7]</a>: Rousset, F. 2008. GENEPOP’007: A complete re-implementation of the GENEPOP software for Windows and Linux. Molecular Ecology Resources 8:103–106. https://doi.org/10.1111/j.1471-8286.2007.01931.x 
 
-Agapow, P.-M., and Burt, A. 2001. Indices of multilocus linkage disequilibrium. Molecular Ecology Notes 1(1–2):101–102. https://doi.org/10.1046/j.1471-8278.2000.00014.x 
-Bentley, K. E., and Mauricio, R. 2016. High degree of clonal reproduction and lack of large-scale geographic patterning mark the introduced range of the invasive vine, kudzu (Pueraria montana var. lobata), in North America. American Journal of Botany 103(8):1499–1507. https://doi.org/10.3732/ajb.1500434 
-Brown, A. H. D., Feldman, M. W., and Nevo, E. 1980. Multilocus Structure of Natural Populations of Hordeum spontaneum. Genetics 96(2):523–536. https://doi.org/10.1093/genetics/96.2.523 
+<a name="myfootnote8">[8]</a>: Wyatt, G. E., Hamrick, J. L., and Trapnell, D. W. 2021. The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and Evolution 11(16):11515–11532. https://doi.org/10.1002/ece3.7944
+
+<a name="myfootnote9">[9]</a>: Brown, A. H. D., Feldman, M. W., and Nevo, E. 1980. Multilocus Structure of Natural Populations of Hordeum spontaneum. Genetics 96(2):523–536. https://doi.org/10.1093/genetics/96.2.523 
+
+<a name="myfootnote10">[10]</a>: Agapow, P.-M., and Burt, A. 2001. Indices of multilocus linkage disequilibrium. Molecular Ecology Notes 1(1–2):101–102. https://doi.org/10.1046/j.1471-8278.2000.00014.x 
+
+<a name="myfootnote11">[11]</a>: Lott, T. J., Frade, J. P., and Lockhart, S. R. 2010. Multilocus sequence type analysis reveals both clonality and recombination in populations of Candida glabrata bloodstream isolates from U.S. surveillance studies. Eukaryotic Cell 9(4):619–625. https://doi.org/10.1128/EC.00002-10 
+
+<a name="myfootnote12">[12]</a>: Moore, E. R., Siniscalchi, C. M., and Mandel, J. R. 2021. Reevaluating Genetic Diversity and Structure of Helianthus verticillatus (Asteraceae) after the Discovery of New Populations. Castanea 86(2):196–213.
+
+<a name="myfootnote13">[13]</a>: Bentley, K. E., and Mauricio, R. 2016. High degree of clonal reproduction and lack of large-scale geographic patterning mark the introduced range of the invasive vine, kudzu (Pueraria montana var. lobata), in North America. American Journal of Botany 103(8):1499–1507. https://doi.org/10.3732/ajb.1500434 
 
 
-Lott, T. J., Frade, J. P., and Lockhart, S. R. 2010. Multilocus sequence type analysis reveals both clonality and recombination in populations of Candida glabrata bloodstream isolates from U.S. surveillance studies. Eukaryotic Cell 9(4):619–625. https://doi.org/10.1128/EC.00002-10 
-Moore, E. R., Siniscalchi, C. M., and Mandel, J. R. 2021. Reevaluating Genetic Diversity and Structure of Helianthus verticillatus (Asteraceae) after the Discovery of New Populations. Castanea 86(2):196–213.
+
+
 
 Peakall, R., and Smouse, P. E. 2006. GENALEX 6: Genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes 6(1):288–295. https://doi.org/10.1111/j.1471-8286.2005.01155.x 
 Peakall, R., and Smouse, P. E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research–an update. Bioinformatics 28(19):2537.
 
 
-Trapnell, D. W., Wyatt, G. E., and Hamrick, J. L. 2021. Asimina triloba genetic data. Dryad. https://doi.org/https://doi.org/10.5061/dryad.5x69p8d3g 
-Wyatt, G. E., Hamrick, J. L., and Trapnell, D. W. 2021. The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and Evolution 11(16):11515–11532. https://doi.org/10.1002/ece3.7944 
+
+
