@@ -103,7 +103,7 @@ hist_ia <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "Ia", plot = TRU
 hist_rbarD <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "rbarD", plot = TRUE)	
 ```
 
-![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/new/Figure3_Ia_rbarDHist.png)
+![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure3_Ia_rbarDHist.png)
 
 
 ### **3.2 Using function ia()**
