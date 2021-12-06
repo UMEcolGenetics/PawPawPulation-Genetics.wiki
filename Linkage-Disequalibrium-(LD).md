@@ -35,7 +35,13 @@ In this tutorial, we will focus on how to calculate multi-locus LD in both sexua
 
 ## **Step 1: Ensure correct file format before importing data**
 
-Before working in R, we need to import our data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ ![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure1_Excel_FileFormat.png). I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me.
+R should be installed prior to starting this tutorial. We recommend using [R Studio](https://www.rstudio.com/) for a more integrated experience for image viewing.
+
+First we need to import our data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ (shown below)
+
+![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure1_Excel_FileFormat.png). 
+
+I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me.
 
 Once your file format is correct, you should then read in the data. I prefer to read in data frames as a ‘.csv’ file; however, you can import the data in whichever way you prefer. Below is an example of uploading the data as a ‘.csv’ script:
 
@@ -69,12 +75,20 @@ class(pawpawFULL)
 ## **Step 3: Calculating Ia and rbarD using poppr**
 
 There are a couple of ways in poppr that you can get the Ia and rbarD values and their associated p-values:
-3.1 Using function poppr()
-First, you can run the function poppr() which calculates indices of heterozygosity, evenness, and linkage. In this tutorial, we will only focus on the results of linkage, although this function automatically gives you the results for heterozygosity (e.g., H) and evenness (e.g., E.5) as well.
-#install.packages("poppr")	# remove '#' if you do not have these packages already installed
+
+### **3.1 Using the function poppr()**
+
+First, you can run the function poppr() which calculates indices of heterozygosity, evenness, and linkage. In this tutorial, we will only focus on the results of linkage, although this function automatically gives you the results for heterozygosity (e.g., H) and evenness (e.g., E.5).
+
+```
+install.packages("poppr")
 library(poppr)
-poppr_pawpaw <- poppr(dat=obj2, total = TRUE, sample = 999)	# ‘sample’ is indicative of permutations; when ‘total’ is true, indices will be calculated for the pooled populations
-The results of this function will give you a list with multiple outputs (Figure 2). We are most interested in the results for the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
+
+# ‘sample’ is indicative of permutations; when ‘total’ is true, indices will be calculated for the pooled populations
+poppr_pawpaw <- poppr(dat=obj2, total = TRUE, sample = 999)	
+```
+
+The results of this function will give you a list with multiple outputs ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure2_popprPawpaw.png). We are most interested in the results for the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
 NOTE: poppr also gives you the option to plot the data. Just as a note, the values are the same, but the histograms are different (Figure 3):
 hist_ia <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "Ia", plot = TRUE)
 hist_rbarD <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "rbarD", plot = TRUE)	# ‘sample’ is indicative of permutations; when ‘total’ is true, indices will be calculated for the pooled populations; ‘index’ indicates which result will be plotted
