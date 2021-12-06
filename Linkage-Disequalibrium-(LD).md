@@ -37,9 +37,9 @@ In this tutorial, we will focus on how to calculate multi-locus LD in both sexua
 
 R should be installed prior to starting this tutorial. We recommend using [R Studio](https://www.rstudio.com/) for a more integrated experience for image viewing.
 
-First we need to import our data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ (shown below)
+First we need to import our data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ (shown below).
 
-![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure1_Excel_FileFormat.png). 
+![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/new/Fig1.png)
 
 I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me.
 
@@ -51,7 +51,7 @@ pawpawFULL <- read.csv("pawpaw_LD.csv")
 
 ## **Step 2: Transform pawpawFULL format for _poppr_**
 
-Next, poppr wants the data to be a genind or genclone object, or any fstat, structure, genetix, genpop, or genalex formatted file. In this case, I will transform the dataset (pawpawFull) into a genind object named 'obj2.' 
+Next, _poppr_ wants the data to be a genind or genclone object, or any fstat, structure, genetix, genpop, or genalex formatted file. In this case, I will transform the dataset (pawpawFull) into a genind object named 'obj2.' 
 
 Two packages are required to use these commands: dplyr and adegenet.
 
@@ -72,9 +72,9 @@ Now, your dataset pawpawFULL should be a genind object instead of a dataframe. T
 class(pawpawFULL)
 ```
 
-## **Step 3: Calculating Ia and rbarD using poppr**
+## **Step 3: Calculating Ia and rbarD using _poppr_**
 
-There are a couple of ways in poppr that you can get the Ia and rbarD values and their associated p-values:
+There are a couple of ways in _poppr_ that you can get the Ia and rbarD values and their associated p-values:
 
 ### **3.1 Using the function poppr()**
 
@@ -88,11 +88,11 @@ library(poppr)
 poppr_pawpaw <- poppr(dat=obj2, total = TRUE, sample = 999)	
 ```
 
-The results of this function will give you a list with multiple outputs ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/Figure2_popprPawpaw.png). 
+The results of this function will give you a list with multiple outputs. ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/new/Fig2.png) 
 
 We are most interested in the results for the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
 
-**NOTE:** poppr also gives you the option to plot the data. For the image below, the values are the same, but the histograms are different (Figure 3):
+**NOTE:** _poppr_ also gives you the option to plot the data. Just as a note, the values are the same, but the histograms are different:
 
 ```
 hist_ia <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "Ia", plot = TRUE)
@@ -100,6 +100,8 @@ hist_ia <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "Ia", plot = TRU
 # ‘sample’ is indicative of permutations; when ‘total’ is true, indices will be calculated for the pooled populations; ‘index’ indicates which result will be plotted
 hist_rbarD <- poppr(dat=obj2, total = TRUE, sample = 1000, index = "rbarD", plot = TRUE)	
 ```
+
+![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/LD/new/Fig3.png)
 
 ### **3.2 Using function ia()**
 
