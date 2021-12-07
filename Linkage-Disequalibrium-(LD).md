@@ -16,7 +16,7 @@ In this tutorial, we will go over two methods you can use to find both multi-loc
 
 1. The first method will help you calculate multi-locus LD by utilizing multiple functions using the R package [_poppr_](https://github.com/grunwaldlab/poppr)<sup>[4](#myfootnote4)</sup><sup>[5](#myfootnote5)</sup>. [R](https://www.r-project.org/) is a free software environment commonly used for statistical computing.
 
-2. The second method introduces [Genepop on the Web](https://genepop.curtin.edu.au/), this web-based GUI offers many population genetic estimates such as Hardy Weinberg Exact Tests, Population Differentiation, FST and other correlations. It includes methods to generate single-locus LD calculations<sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. There are other ways to calculate both forms of LD (e.g., Arlequin, GENETIX, DnaSP, etc. [refer to Mueller 2004<sup>[2](#myfootnote2)</sup> for full list]), but the two methods I am proposing are straightforward and will give you instant and reliable results. 
+2. The second method introduces [Genepop on the Web](https://genepop.curtin.edu.au/), this web-based GUI offers many population genetic estimates such as Hardy Weinberg Exact Tests, Population Differentiation, F<sub>ST</sub> and other correlations. It includes methods to generate single-locus LD calculations<sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. There are other ways to calculate both forms of LD (e.g., Arlequin, GENETIX, DnaSP, etc. [refer to Mueller 2004<sup>[2](#myfootnote2)</sup> for full list]), but the two methods I am proposing are straightforward and will give you instant and reliable results. 
 
 This tutorial will be using raw microsatellite data<sup>[8](#myfootnote8)</sup> downloaded from Dryad<sup>[9](#myfootnote9)</sup>  to analyze LD among populations of pawpaws (_Asimina triloba_). This dataset includes two population types: **wild** and **anthropogenic**. This tutorial will be combining those population types into one massive dataset containing 82 populations composed of 20 anthropogenic and 62 wild populations called '[pawpaw_FullData.xlsx](https://github.com/UMEcolGenetics/PawPawPulation/tree/main/Analyses/LD)'. 
 
@@ -31,7 +31,7 @@ The _poppr_ package is an amazing tool that can calculate:
 * Clone correction
 * And much more!
 
-In this tutorial, we will focus on how to calculate multi-locus LD in both sexual and asexual individuals by measuring the Index of Association (Ia) and Standardized Index of Association (rbarD). Ia was originally developed by A.H.D. Brown and others to analyze the population structure of wild Barley<sup>[9](#myfootnote9)</sup>, and it has been used widely as a tool to detect clonal reproduction within populations. It is calculated based on the ratio of the variance of the raw number of differences between individuals and the sum of those variances over each locus. rbarD was later developed by Paul-Michael Agapow and Austin Burt who noticed that Ia increases steadily with the number of loci. Therefore, they developed rbarD as a way to standardize the results of Ia<sup>[10](#myfootnote10)</sup>. Both measures are expected to be zero if the alleles are randomly assorted, and greater than zero if there is association between alleles<sup>[11](#myfootnote11)</sup><sup>[12](#myfootnote12)</sup>.
+In this tutorial, we will focus on how to calculate multi-locus LD in both sexual and asexual individuals by measuring the Index of Association (I<sub>a</sub>) and Standardized Index of Association (rbarD). I<sub>a</sub> was originally developed by A.H.D. Brown and others to analyze the population structure of wild Barley<sup>[9](#myfootnote9)</sup>, and it has been used widely as a tool to detect clonal reproduction within populations. It is calculated based on the ratio of the variance of the raw number of differences between individuals and the sum of those variances over each locus. rbarD was later developed by Paul-Michael Agapow and Austin Burt who noticed that I<sub>a</sub> increases steadily with the number of loci. Therefore, they developed rbarD as a way to standardize the results of I<sub>a</sub><sup>[10](#myfootnote10)</sup>. Both measures are expected to be zero if the alleles are randomly assorted, and greater than zero if there is association between alleles<sup>[11](#myfootnote11)</sup><sup>[12](#myfootnote12)</sup>.
 
 ## **Step 1: Ensure correct file format before importing data**
 
@@ -72,9 +72,9 @@ Now, your dataset pawpawFULL should be a genind object instead of a dataframe. T
 class(obj2)
 ```
 
-## **Step 3: Calculating Ia and rbarD using _poppr_**
+## **Step 3: Calculating I<sub>a</sub> and rbarD using _poppr_**
 
-There are a couple of ways in _poppr_ that you can get the Ia and rbarD values and their associated p-values:
+There are a couple of ways in _poppr_ that you can get the I<sub>a</sub> and rbarD values and their associated p-values:
 
 ### **3.1 Using the function poppr()**
 
@@ -92,7 +92,7 @@ The results of this function will give you a list with multiple outputs.
 
 ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure2_poppr_Pawpaw.png) 
 
-We are most interested in the results for the Ia value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
+We are most interested in the results for the I<sub>a</sub> value and it's p-value ('Ia' and 'p.Ia', respectively), and the rbarD value and it's p-value ('rbarD' and 'p.rd', respectively).
 
 **NOTE:** _poppr_ also gives you the option to plot the data. Just as a note, the values are the same, but the histograms are different:
 
@@ -114,7 +114,7 @@ Second, you can run the function **ia()** which calculates the index of associat
 ia <- ia(gid = obj2, sample = 999, quiet = TRUE, valuereturn = TRUE) 
 ```
 
-The results will give you a list with two outputs (shown below). The 'Index' output tells you the Ia value and its p-value ('Ia' and 'p.Ia') and the rbarD value and its p-value ('rbarD' and 'p.rd').
+The results will give you a list with two outputs (shown below). The 'Index' output tells you the I<sub>a</sub> value and its p-value ('Ia' and 'p.Ia') and the rbarD value and its p-value ('rbarD' and 'p.rd').
 
 ![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure4_iaResults.png)
 
@@ -144,11 +144,11 @@ Now that your data is ready, you can run **pair.ia()**:
 res <- pair.ia(obj2, sample = 999)	# ‘sample’ indicates permutation number
 ```
 
-The results of res show the individual Ia (p.Ia) and rbard (p.rD) values given each locus (table on left). It also produces a pairwise-heatmap of the rbarD results between all loci (heatmap on right).
+The results of res show the individual I<sub>a</sub> (p.Ia) and rbard (p.rD) values given each locus (table on left). It also produces a pairwise-heatmap of the rbarD results between all loci (heatmap on right).
 
 ![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure5_resResults.png)
 
-If you want a pairwise-heatmap of the Ia results instead of rbarD, simply use the **plot()** function and indicate index as “Ia” (results not shown).
+If you want a pairwise-heatmap of the I<sub>a</sub> results instead of rbarD, simply use the **plot()** function and indicate index as “Ia” (results not shown).
 
 ```
 plot(res, index = "Ia")
@@ -201,9 +201,9 @@ Using either table can provide information on locus pair associations within and
 
 # **What do these results mean?**
 ### **Analyzing the results of multi-locus LD**
-Looking at the results of these options, you should initially notice that results from both the Ia and rbarD values are exactly the same, so both options could be used to calculate multi-locus LD. The main differences between these functions come from the various arguments within each function. Therefore, determining which function to use will depend on your study system. 
+Looking at the results of these options, you should initially notice that results from both the I<sub>a</sub> and rbarD values are exactly the same, so both options could be used to calculate multi-locus LD. The main differences between these functions come from the various arguments within each function. Therefore, determining which function to use will depend on your study system. 
 
-Another thing to notice is that both the Ia and rbarD values are above zero and are considered significant (p<0.001) when alpha is set at 0.05 (Images [2](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure2_poppr_Pawpaw.png) & [4](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure4_iaResults.png)), indicating that there is an association between alleles or linkage (LD) present among nuclear markers across all populations. 
+Another thing to notice is that both the I<sub>a</sub> and rbarD values are above zero and are considered significant (p<0.001) when alpha is set at 0.05 (Images [2](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure2_poppr_Pawpaw.png) & [4](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure4_iaResults.png)), indicating that there is an association between alleles or linkage (LD) present among nuclear markers across all populations. 
 
 ### **Analyzing the results of single-locus LD**
 When calculating the results of single-locus LD, we can see that some markers appear to be in linkage with each other (Images [5](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure5_resResults.png) & [9](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure9_Results_GenePop.png)). The _poppr_ results show that the Ia and rbarD values are above zero for many paired loci (~23 out of 36 sets) and are considered significant when alpha is set to 0.05 (Image [5](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure5_resResults.png)). GenePop on the Web found 15 paired loci to be significant (Image [9](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure9_Results_GenePop.png)), differing from the _poppr_ results. This difference can potentially be explained by the different methods that _poppr_ uses compared to GenePop on the Web when calculating single-locus LD: _poppr_ uses its default method, the Permute Alleles method (_examples of other methods available in _poppr_: https://grunwaldlab.github.io/poppr/reference/shufflepop.html_) and GenePop on the Web uses Fisher’s method. Therefore, it would be worthwhile to try both methods when measuring single-locus LD.
