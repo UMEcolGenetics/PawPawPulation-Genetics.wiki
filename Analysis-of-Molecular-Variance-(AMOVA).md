@@ -1,10 +1,10 @@
 # **Introduction to AMOVA**
 
-AMOVA (Analysis of MOlecular VAriance) is a method used to describe population differentiation using data generated via molecular markers (Excoffier, Smouse & Quattro, 1992). This tutorial will focus on microsatellite data, however a number of different marker types can be used.
+AMOVA (Analysis of MOlecular VAriance) is a method used to describe population differentiation using data generated via molecular markers <sup>[1](#myfootnote1)</sup> (Excoffier, Smouse & Quattro, 1992). This tutorial will focus on microsatellite data, however a number of different marker types can be used.
 
-AMOVA is a popular method to use for calculating F-statistics as it makes it possible to test for the presence of hierarchical population structure when your dataset has three or more populations (Excoffier, Smouse & Quattro, 1992). Population and subpopulation hierarchy must be known previously, so if populations/other strata are not known before, then a clustering analysis (e.g., STRUCTURE) must be run prior to running the AMOVA (Pritchard et al. 2000). This is not necessary if running a spatial AMOVA (Dupanloup et al. 2002), however for the analyses run in this tutorial, strata must be set before running. 
+AMOVA is a popular method to use for calculating F-statistics as it makes it possible to test for the presence of hierarchical population structure when your dataset has three or more populations <sup>[1](#myfootnote1)</sup>. Population and subpopulation hierarchy must be known previously, so if populations/other strata are not known before, then a clustering analysis (e.g., STRUCTURE) must be run prior to running the AMOVA <sup>[2](#myfootnote2)</sup>. This is not necessary if running a spatial AMOVA <sup>[3](#myfootnote3)</sup>, however for the analyses run in this tutorial, strata must be set before running. 
 
-When running an AMOVA, a matrix of squared Euclidean distances between all pairs of individuals is calculated to determine the within and between-groups sums of squares (Li 1976, Excoffier et al. 1992). For codominant markers, like the microsatellite data used for this tutorial, this is done on a locus by locus approach, where a distance matrix is generated for each locus (Michalakis and Excoffier 1996). 
+When running an AMOVA, a matrix of squared Euclidean distances between all pairs of individuals is calculated to determine the within and between-groups sums of squares <sup>[4](#myfootnote4)</sup><sup>[1](#myfootnote1)</sup>. For codominant markers, like the microsatellite data used for this tutorial, this is done on a locus by locus approach, where a distance matrix is generated for each locus <sup>[5](#myfootnote5)</sup>. 
 
 An AMOVA will compare molecular variance across the different strata (i.e., populations in this case) and look to see if the population means differ from one another. Your null hypothesis would be that the population means for all of the populations in your data set are equal, and your alternative hypothesis would be that at least one mean differs from the others. 
 
@@ -101,21 +101,16 @@ missingno(pop, type = "loci", cutoff = 0.05, quiet = FALSE, freq = FALSE)
 
 Here the cutoff is set for 5% of missing data, however this value may need adjustment based off of your study species. 
 
-
- 
-
 # **AMOVA in GenAlEx**
 
 ## **Step 1: File Formatting**
 
-AMOVA can be performed in GenAlEx via Excel (Peakall and Smouse 2006, 2012). In order to do this, your data must be properly formatted. The first line of your data frame should list (in this order) number of loci, number of individuals, number of populations, and then individual counts for each population. 
+AMOVA can be performed in GenAlEx via Excel <sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. In order to do this, your data must be properly formatted. The first line of your data frame should list (in this order) number of loci, number of individuals, number of populations, and then individual counts for each population. 
 If these measures are not correctly specified, your results will be inaccurate, so it is important to take care when formatting your file for GenAlEx. 
 
 The second line of your file should start with a title for your dataframe. After two empty spaces, you can list the population names here, however this is not necessary for this file since there is a column for Population. 
 
 Next you will create a column for Individuals, Populations, and each of your loci. Since these data were generated using codominant markers, you will leave a space between your loci names to indicate that there are two columns corresponding to each locus. 
-
- 
 
 **Note:** Any populations that only contain one individual must be removed before you can proceed with running an AMOVA in GenAlEx. 
 
@@ -130,15 +125,7 @@ Next you will have the option to select how you want your results and the number
 
 Below is the output for our analyses which shows that for these data, 70% of the molecular variance is within individuals, 19% is among populations, and 11% is among individuals. The vast majority of the molecular variance in this dataset is seen to be within individuals, which indicates that individuals are harboring diverse genetic variation. 
 
-
-
 GenAlEx also provides a summary table for the information shown in the above pie chart. Here, Df stands for degrees of freedom and SS is the sum of squared differences of each observation from the mean.
-
- 
-
-
-
-
 
 # **AMOVA in GenoDive**
 
@@ -160,26 +147,28 @@ This analysis showed that 73.2% of genetic variation is Within Individual, 7.4% 
 
 # **Interpreting Results**
 
-Generally speaking, an AMOVA is tell us whether genetic diversity within two pooled populations is significantly different from genetic diversity when each is considered alone (Mengoni & Bazzicalupo 2002). This analysis uses molecular markers to tell you how much of the genetic diversity in your dataset is due to differences between populations, between samples within populations and/or within samples. If genetic diversity is different when comparing to each population alone, then we would reject the null hypothesis. If it is not, then we fail to reject the null hypothesis.
+Generally speaking, an AMOVA is tell us whether genetic diversity within two pooled populations is significantly different from genetic diversity when each is considered alone <sup>[1](#myfootnote1)</sup>. This analysis uses molecular markers to tell you how much of the genetic diversity in your dataset is due to differences between populations, between samples within populations and/or within samples. If genetic diversity is different when comparing to each population alone, then we would reject the null hypothesis. If it is not, then we fail to reject the null hypothesis.
 
 # **References**
 
-Dupanloup I Schneider S Excoffier L 2002 A simulated annealing approach to define the genetic structure of populations Mol Ecol 11:2571–2581
+<a name="myfootnote1">[1]</a>: Excoffier L, Smouse PE, Quattro JM. Analysis of molecular variance inferred from metric distances among DNA haplotypes: application to human mitochondrial DNA restriction data. Genetics. 1992 Jun;131(2):479-91. doi: 10.1093/genetics/131.2.479. PMID: 1644282; PMCID: PMC1205020.
 
-Excoffier L Smouse PE Quattro JM 1992 Analysis of molecular variance inferred from metric distances among DNA haplotypes: application to human mitochondrial DNA restriction data Genetics 131:479–491
+<a name="myfootnote2">[2]</a>: Pritchard JK, Stephens M, Donnelly P. Inference of population structure using multilocus genotype data. Genetics. 2000 Jun;155(2):945-59. doi: 10.1093/genetics/155.2.945. PMID: 10835412; PMCID: PMC1461096.
+
+<a name="myfootnote3">[3]</a>: Dupanloup I, Schneider S, Excoffier L. A simulated annealing approach to define the genetic structure of populations. Mol Ecol. 2002 Dec;11(12):2571-81. doi: 10.1046/j.1365-294x.2002.01650.x. PMID: 12453240.
+
+<a name="myfootnote4">[4]</a>: Li C 1976 Population Genetics Pacific Grove (CA): Boxwood Press
+
+<a name="myfootnote5">[5]</a>: Michalakis Y, Excoffier L. A generic estimation of population subdivision using distances between alleles with special reference for microsatellite loci. Genetics. 1996 Mar;142(3):1061-4. doi: 10.1093/genetics/142.3.1061. PMID: 8849912; PMCID: PMC1207006.
+
+<a name="myfootnote6">[6]</a>: Peakall, R. and Smouse P.E. (2006) GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes. 6, 288-295.
+
+<a name="myfootnote7">[7]</a>: Peakall, R., & Smouse, P. E. (2012). GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research--an update. Bioinformatics (Oxford, England), 28(19), 2537–2539. https://doi.org/10.1093/bioinformatics/bts460
+
+<a name="myfootnote8">[8]</a>: Mengoni, A., & Bazzicalupo, M. (2002). The statistical treatment of data and the Analysis of MOlecular Variance (AMOVA) in molecular microbial ecology. Annals of Microbiology, 52, 95-101.
 
 Kamvar ZN, Tabima JF, Grünwald NJ. (2014) Poppr: an R package for genetic analysis of populations with clonal, partially clonal, and/or sexual reproduction. PeerJ 2:e281. doi: 10.7717/peerj.281
 
 Kamvar ZN, Brooks JC and Grünwald NJ (2015) Novel R tools for analysis of genome-wide population genetic data with emphasis on clonality. Front. Genet. 6:208. doi: 10.3389/fgene.2015.00208
 
-Li C 1976 Population Genetics Pacific Grove (CA): Boxwood Press
 
-Mengoni, A. & Bazzicalupo, M. The statistical treatment of data and the analysis of MOlecular VAriance (AMOVA) in molecular microbial ecology. Ann. Microbiol. 52, 95–101 (2002).
-
-Michalakis Y Excoffier L 1996 A generic estimation of population subdivision using distances between alleles with special reference for microsatellite loci Genetics 142:1061–1064
-
-Peakall, R. and Smouse P.E. (2012) GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research-an update. Bioinformatics 28, 2537-2539.
-
-Peakall, R. and Smouse P.E. (2006) GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes. 6, 288-295.
-
-Pritchard JK Stephens M Donnelly P 2000 Inference of population structure using multilocus genotype data Genetics 155:945–959
