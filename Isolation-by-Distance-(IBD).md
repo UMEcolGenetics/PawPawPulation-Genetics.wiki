@@ -13,21 +13,21 @@ We will be using R and the following packages:
 
 ## **Population Genetic Differentiation**
 
-Genetic differentiation between populations can be evaluated using fixation indices. Commonly used in studies of population genetics and genetic structure, fixation indices arose as an effort to quantify the inbreeding effect of population subdivision <sup>[2](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>. 
+Genetic differentiation between populations can be evaluated using fixation indices. Commonly used in studies of population genetics and genetic structure, fixation indices arose as an effort to quantify the inbreeding effect of population subdivision<sup>[2](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>. 
 
 Wright’s original FST index assessed differentiation at a single genetic locus, based on the formula (HT – HS)/HT, where HT is the average heterozygosity across the whole population of interest and HS is the average heterozygosity within the subpopulation of interest. 
-Fixation index values range from 0, indicating groups have no genetic divergence, to 1, indicating that groups are completely dissimilar, with fixed alternative alleles in either subpopulation <sup>[4](#myfootnote4)</sup>. Though meaningful interpretation of FST values vary by taxa, values between 0-0.05 may be interpreted indicating as non-negligible but little differentiation, values between 0.05-0.15 may indicate moderate genetic differentiation, 0.15-0.25 great genetic differentiation, and values above 0.25 very great differentiation <sup>[5](#myfootnote5)</sup>. Negative FST values would then arise if average heterozygosity within a subpopulation is higher than within the population as a whole, which are generally advised to be treated as 0 values <sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7).  
+Fixation index values range from 0, indicating groups have no genetic divergence, to 1, indicating that groups are completely dissimilar, with fixed alternative alleles in either subpopulation<sup>[4](#myfootnote4)</sup>. Though meaningful interpretation of FST values vary by taxa, values between 0-0.05 may be interpreted indicating as non-negligible but little differentiation, values between 0.05-0.15 may indicate moderate genetic differentiation, 0.15-0.25 great genetic differentiation, and values above 0.25 very great differentiation<sup>[5](#myfootnote5)</sup>. Negative FST values would then arise if average heterozygosity within a subpopulation is higher than within the population as a whole, which are generally advised to be treated as 0 values<sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>.  
 Nei’s analog, referred to as either Nei’s 1973<sup>[8](#myfootnote8)</sup> FST or GST, or Nei’s genetic distance, d, extended Wright’s single-locus index to an analysis across multiple loci by using the weighted average diversity of all loci under consideration. As such, Nei’s genetic distance measures the proportion of genetic diversity across a population that can be found within subpopulations. Later modifications in Nei’s 1987<sup>[9](#myfootnote9)</sup> pairwise FST also allowed for comparisons between subpopulations within a larger population.  
  
 ## **Isolation by Distance (IBD)**
 
 As first proposed by Wright in 1943<sup>[10](#myfootnote10)</sup>, isolation by distance (or IBD) is a pattern of genetic subdivision that results from limited dispersal across a landscape without selection. Under IBD, the allele frequencies of individuals genotyped at neutral alleles will vary across space, effectively creating population genetic subdivision. However, the differences will be spatially autocorrelated, i.e. the pattern created by IBD is a continuous gradient of genetic difference directly correlated to geographical distance.
 
-IBD is often used as a null hypothesis in studies of population genetic structure and landscape genetics when interested in the ecological causes of genetic subdivision <sup>[11](#myfootnote11)</sup>. Genetic structure patterned by IBD is the result of neutral processes across both the genome and the landscape, which is in contrast to genetic differences among groups caused by adaptation or discrete landscape barriers <sup>[12](#myfootnote12)</sup>. However, both IBD and non-neutral processes can produce population genetic structure simultaneously. In cases when population genetic structure and IBD are both detected, additional data are required to interpret whether neutral or adaptive mechanisms are driving differentiation among groups. 
+IBD is often used as a null hypothesis in studies of population genetic structure and landscape genetics when interested in the ecological causes of genetic subdivision<sup>[11](#myfootnote11)</sup>. Genetic structure patterned by IBD is the result of neutral processes across both the genome and the landscape, which is in contrast to genetic differences among groups caused by adaptation or discrete landscape barriers<sup>[12](#myfootnote12)</sup>. However, both IBD and non-neutral processes can produce population genetic structure simultaneously. In cases when population genetic structure and IBD are both detected, additional data are required to interpret whether neutral or adaptive mechanisms are driving differentiation among groups. 
 
 # **Mantel Tests**
 
-We will evaluate the populations’ genetic data and sampling locations for patterns of isolation by distance using a Mantel test. Mantel tests analyze paired distance matrices for correlation and then use permutations to assess significance <sup>[13](#myfootnote13)</sup>.  
+We will evaluate the populations’ genetic data and sampling locations for patterns of isolation by distance using a Mantel test. Mantel tests analyze paired distance matrices for correlation and then use permutations to assess significance<sup>[13](#myfootnote13)</sup>.  
 
 # **Running the Analysis**
 
@@ -126,7 +126,7 @@ This should display output for the test we just ran. I’ve copied my output bel
 	Permutation: free
 	Number of permutations: 9999
 
-# Interpretation & alternatives
+# Interpretation & Alternatives
 
 The Mantel statistic r is 0.08549 and the significance is 0.0651. This means that we do not have significant IBD based on this test. An interesting test of the skills introduced here would be to run the test again, separating out the anthropogenic and wild populations to run separately.
 
