@@ -1,4 +1,4 @@
-# **Definition**
+# **What is LD?**
 
 * Linkage disequilibrium (LD), sometimes referred to as gametic phase disequilibrium, occurs when alleles of two or more loci (or genes) have a nonrandom association in a population<sup>[1](#myfootnote1)</sup>. In other words, it is when two loci are considered linked, or their inheritance is correlated, potentially influencing the evolutionary trajectory of the other locus/loci, either from their physical proximity on the chromosome or functional association. 
 
