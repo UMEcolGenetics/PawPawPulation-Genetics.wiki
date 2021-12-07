@@ -2,12 +2,12 @@
 
 So, you want to know if a population exhibits isolation by distance (IBD)?  
 
-In this tutorial, we show how to use a Mantel test to see if there is a significant relationship between population genetic distances and the geographic distances between sampling sites based using the pawpaw example data from Wyatt, et al., 2021. You will learn about several concepts: fixation indices and their use in assessing population genetic differentiation; isolation by distance (IBD) and how to use it as a null hypothesis; and, Mantel tests
+In this tutorial, we show how to use a Mantel test to see if there is a significant relationship between population genetic distances and the geographic distances between sampling sites based using the pawpaw example data<sup>[1](#myfootnote1)</sup>. You will learn about several concepts: fixation indices and their use in assessing population genetic differentiation; isolation by distance (IBD) and how to use it as a null hypothesis; and, Mantel tests
 
 We will be using R and the following packages:
-* geosphere 
-* hierfstat 
-* vegan 
+* [_geosphere_](https://cran.r-project.org/web/packages/geosphere/index.html)
+* [_hierfstat_](https://cran.r-project.org/web/packages/hierfstat/index.html)
+* [_vegan_](https://cran.r-project.org/web/packages/vegan/index.html)
 
 ### **Format Data For:**
 * Multi-locus genotype data representing various populations 
@@ -16,7 +16,6 @@ We will be using R and the following packages:
 * Generating geographic distance matrices
 * Assessing correlation between distance matrices using a Mantel test 
 * Interpretation & alternatives
- 
 
 # **Background information:**
 
@@ -156,6 +155,8 @@ Interpretation & alternatives
 
 	Another method to test for IBD was demonstrated in the paper, where the authors estimated IBD using a linear regression analysis of GST / (1 − GST) against the log geographic distance (Rousset, 1997). In this case, the authors used a Mantel test as a test of significance.
 	
+# **References** 
+[[1]](#myfootnote1) Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
 
 
 Hartl, D. L., & Clark, A. G. (2007). Principles of Population Genetics (Sinauer, Sunderland, MA).
@@ -167,7 +168,7 @@ Nei, M. (1973). Analysis of gene diversity in subdivided populations. Proceeding
 Nei, M. (1987). Molecular evolutionary genetics. Columbia university press.
 Rousset, F. (1997). Genetic differentiation and estimation of gene flow from F-statistics under 	isolation by distance. Genetics, 145, 1219– 1228. 
 Storfer, A., Murphy, M. A., Evans, J. S., Goldberg, C. S., Robinson, S., Spear, S. F., Dezzani, R., Delmelle, E., Vierling, L., & Waits, L. P. (2007). Putting the ‘landscape’in landscape genetics. Heredity, 98(3), 128-142.
-Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). Ecological niche modelling and 		phylogeography reveal range shifts of pawpaw, a North American understorey tree. 	Journal of Biogeography, 48(4), 974-989. 
+
 Wright, S. (1921). Systems of mating. I. The biometric relations between parent and 		offspring. Genetics, 6(2), 111. 
 Wright, S. (1943). Isolation by distance. Genetics, 28(2), 114. 
 Wright, S. (1978). The relation of livestock breeding to theories of evolution. Journal of Animal Science, 46(5), 1192-1200. 
