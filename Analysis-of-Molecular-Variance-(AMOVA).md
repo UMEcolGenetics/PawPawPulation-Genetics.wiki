@@ -167,19 +167,19 @@ Generally speaking, an AMOVA is tell us whether genetic diversity within two poo
 
 # **References**
 
-<a name="myfootnote1">[1]</a>: Excoffier L, Smouse PE, Quattro JM. Analysis of molecular variance inferred from metric distances among DNA haplotypes: application to human mitochondrial DNA restriction data. Genetics. 1992 Jun;131(2):479-91. doi: 10.1093/genetics/131.2.479. PMID: 1644282; PMCID: PMC1205020.
+<a name="myfootnote1">[1]</a>: Excoffier L, Smouse PE, Quattro JM. Analysis of molecular variance inferred from metric distances among DNA haplotypes: application to human mitochondrial DNA restriction data. Genetics. 1992 Jun;131(2):479-91. https://doi.org/10.1093/genetics/131.2.479.
 
-<a name="myfootnote2">[2]</a>: Pritchard JK, Stephens M, Donnelly P. Inference of population structure using multilocus genotype data. Genetics. 2000 Jun;155(2):945-59. doi: 10.1093/genetics/155.2.945. PMID: 10835412; PMCID: PMC1461096.
+<a name="myfootnote2">[2]</a>: Pritchard JK, Stephens M, Donnelly P. Inference of population structure using multilocus genotype data. Genetics. 2000 Jun;155(2):945-59. https://doi.org/10.1093/genetics/155.2.945. 
 
-<a name="myfootnote3">[3]</a>: Dupanloup I, Schneider S, Excoffier L. A simulated annealing approach to define the genetic structure of populations. Mol Ecol. 2002 Dec;11(12):2571-81. doi: 10.1046/j.1365-294x.2002.01650.x. PMID: 12453240.
+<a name="myfootnote3">[3]</a>: Dupanloup I, Schneider S, Excoffier L. A simulated annealing approach to define the genetic structure of populations. Mol Ecol. 2002 Dec;11(12):2571-81. https://doi.org/10.1046/j.1365-294x.2002.01650.x.
 
 <a name="myfootnote4">[4]</a>: Li C 1976 Population Genetics Pacific Grove (CA): Boxwood Press
 
-<a name="myfootnote5">[5]</a>: Michalakis Y, Excoffier L. A generic estimation of population subdivision using distances between alleles with special reference for microsatellite loci. Genetics. 1996 Mar;142(3):1061-4. doi: 10.1093/genetics/142.3.1061. PMID: 8849912; PMCID: PMC1207006.
+<a name="myfootnote5">[5]</a>: Michalakis Y, Excoffier L. A generic estimation of population subdivision using distances between alleles with special reference for microsatellite loci. Genetics. 1996 Mar;142(3):1061-4. https://doi.org/10.1093/genetics/142.3.1061.
 
 <a name="myfootnote6">[6]</a>: Peakall, R. and Smouse P.E. (2006) GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes. 6, 288-295.
 
 <a name="myfootnote7">[7]</a>: Peakall, R., & Smouse, P. E. (2012). GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research--an update. Bioinformatics (Oxford, England), 28(19), 2537–2539. https://doi.org/10.1093/bioinformatics/bts460
 
-<a name="myfootnote8">[8]</a>: Mengoni, A., & Bazzicalupo, M. (2002). The statistical treatment of data and the Analysis of MOlecular Variance (AMOVA) in molecular microbial ecology. Annals of Microbiology, 52, 95-101.
+<a name="myfootnote8">[8]</a>: Mengoni, A., & Bazzicalupo, M. (2002). The statistical treatment of data and the Analysis of MOlecular Variance (AMOVA) in molecular microbial ecology. Annals of Microbiology, 52, 95-101. https://www.semanticscholar.org/paper/The-statistical-treatment-of-data-and-the-Analysis-Mengoni-Bazzicalupo/eb2c43dc6e2bb7b05ca6b171f0592421a5db7ea1
 
