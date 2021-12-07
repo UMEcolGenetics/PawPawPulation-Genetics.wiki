@@ -35,13 +35,13 @@ In this tutorial, we will focus on how to calculate multi-locus LD in both sexua
 
 ## **Step 1: Ensure correct file format before importing data**
 
-R should be installed prior to starting this tutorial. We recommend using [R Studio](https://www.rstudio.com/) for a more integrated experience for image viewing.
+R should be installed prior to starting this tutorial. We recommend using [R Studio](https://www.rstudio.com/) for a more integrated experience for image viewing. If you’re unfamiliar with R, you may want to start with some beginner [R tutorials](https://www.statmethods.net/r-tutorial/index.html).
 
 First, we need to import our data correctly. I uploaded my input file as a data frame with the locus ID in the first row and individual ID in the first column using Microsoft Excel. Allele counts for each individual, dependent on locus, can be found in designated row with Alleles 1 and 2 separated by ‘/’ (shown below).
 
 ![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/wiki_images/Figure1_Excel_FileFormat.png)
 
-I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me.
+I believe there are other ways you can format your Excel file, so feel free to import data as you would prefer, this method just worked best for me. This file ('pawpaw_LD.csv') can be found [here](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/LD/pawpaw_LD.csv).
 
 Once your file format is correct, you should then read in the data. I prefer to read in data frames as a ‘.csv’ file; however, you can import the data in whichever way you prefer. Below is an example of uploading the data as a ‘.csv’ script:
 
