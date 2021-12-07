@@ -17,7 +17,9 @@ This principle has become an instrumental part of population genetics and is use
 
 The Fixation Index (F), also known as the inbreeding coefficient, is a value that ranges from -1 to +1. Values close to zero are expected in systems were random mating is occurring, positive values are indicative of inbreeding or undetected null alleles, and negative values are indicative of selection for heterozygotes (i.e., negative assortative mating)<sup>[5](#myfootnote1)</sup>. 
 
-![(Figure 1)](https://github.com/UMEcolGenetics/.....png)
+![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture10.png)
+
+
 
 ## **F-statistics (FIS, FST, and FIT)**
 
@@ -26,16 +28,16 @@ The Fixation Index (F), also known as the inbreeding coefficient, is a value tha
 
 * FIS  is the inbreeding coefficient within individuals in a subpopulation. This statistic is useful for identifying reductions in heterozygosity in individuals as a result of inbreeding occurring within a subpopulation<sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. 
 
-![(Figure 2)](https://github.com/UMEcolGenetics/.....png)
+![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture11.png)
 
 * FST is the inbreeding coefficient within subpopulations relative to the total metapopulation. FST ranges from 0 to 1, with values of zero indicating that subpopulations are identical and likely freely breeding amongst one another <sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. Values of one indicate that subpopulations share no alleles and there is likely some sort of barrier to geneflow. 
 
-![(Figure 3)](https://github.com/UMEcolGenetics/.....png)
+![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture12.png)
 
 
 * FIT is the inbreeding coefficient within individuals relative to the total metapopulation. This statistic takes into account patterns of nonrandom mating that my be occurring within subpopulations along with the genetic differentiation among subpopulations<sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. 
 
-![(Figure 4)](https://github.com/UMEcolGenetics/.....png)
+![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture13.png)
 
 
 
