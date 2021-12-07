@@ -115,7 +115,7 @@ To run DISTRUCT in Unix or MacOS, the program is executed by typing
 ```
 ./distruct
 ```
-In Windows, you can double-click on distructWindows1.1.exe to run DISTRUCT. The output of DISTRUCT will be a PostScript file containing the final figure showing the results of the STRUCTURE analysis. The PostScript output file may not be recognized by your cmoputer, but it is readable by some programs such as Adobe Illustrator or Photoshop. Alternatively, there are web-based tools that can convert it to other formats. You can use these tools to convert it to an .svg file, which is then readable by vector image editing software like Adobe Illustrator or Inkscape (which is free).
+In Windows, you can double-click on distructWindows1.1.exe to run DISTRUCT. The output of DISTRUCT will be a PostScript file containing the final figure showing the results of the STRUCTURE analysis. The PostScript output file may not be recognized by your computer, but it is readable by some programs such as Adobe Illustrator or Photoshop. Alternatively, there are web-based tools that can convert it to other formats. You can use these tools to convert it to an .svg file, which is then readable by vector image editing software like Adobe Illustrator or Inkscape (which is free).
 
 ![(Figure 10)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Figures/structure_final_result.svg)
 
