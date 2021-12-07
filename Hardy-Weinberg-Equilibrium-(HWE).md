@@ -1,6 +1,6 @@
 # **What is Hardy-Weinberg Equilibrium?**
 
-The Hardy-Weinberg Equilibrium (HWE) is fundamental to populations genetics, and states that in the absence of influence by outside forces, genotype frequencies in a population will remain unchanged between generations<sup>[1](#myfootnote1)</sup>. HWE is best explained in the context of a biallelic locus where the frequencies of two alleles 'A' and 'a' correspond to p and q. In the case of this locus, there are three possible genotypes AA, Aa, and aa <sup>[2](#myfootnote1)</sup>. According to the HWE, the frequencies of AA, Aa, and aa (represented as p2+2pq+q2=1) should not change in a population without the influence of outside factors. Specifically, HWE makes 5 assumptions about a population <sup>[3](#myfootnote1)</sup><sup>[4](#myfootnote1)</sup>: 
+The Hardy-Weinberg Equilibrium (HWE) is fundamental to populations genetics, and states that in the absence of influence by outside forces, genotype frequencies in a population will remain unchanged between generations<sup>[1](#myfootnote1)</sup>. HWE is best explained in the context of a biallelic locus where the frequencies of two alleles 'A' and 'a' correspond to p and q. In the case of this locus, there are three possible genotypes AA, Aa, and aa <sup>[2](#myfootnote1)</sup>. According to the HWE, the frequencies of AA, Aa, and aa (represented as p2+2pq+q2=1) should not change in a population without the influence of outside factors. Specifically, HWE makes 5 assumptions about a population: <sup>[3](#myfootnote1)</sup><sup>[4](#myfootnote1)</sup>
 1. no mutation
 2. no migration
 3. no selection
@@ -13,7 +13,7 @@ This principle has become an instrumental part of population genetics and is use
 
 # **Heterozygosity and the Fixation Index**
 
-**reference the tutorial for expected heterozygosity for information on expected vs. observed heterozygosity.**
+_Information on expected vs. observed heterozygosity will not be discussed in this section but is discussed in the Expected Heterozygosity tutorial._
 
 The Fixation Index (F), also known as the inbreeding coefficient, is a value that ranges from -1 to +1. Values close to zero are expected in systems were random mating is occurring, positive values are indicative of inbreeding or undetected null alleles, and negative values are indicative of selection for heterozygotes (i.e., negative assortative mating)<sup>[5](#myfootnote1)</sup>. 
 
@@ -55,7 +55,7 @@ If these measures are not correctly specified, your results will be inaccurate, 
 
 The second line of your file should start with a title for your dataframe. After two empty spaces, you can list the population names here, however this is not necessary for this file since there is a column for Population. 
 
-Next, you will create a column for Individuals, Populations, and each of your loci. Since these data were generated using codominant markers, you will leave a space between your loci names to indicate that there are two columns corresponding to each locus. 
+Next, you will create a column for Individuals, Populations, and each of your loci. Since these data were generated using codominant markers, you will leave a space between your loci names to indicate that there are two columns corresponding to each locus. An example of correct Excel file format can be found [here](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/combinedATRILOBAGenalex.xlsx) and is named 'combinedATRILOBAGenalex.xlsx'.
 
 
 ## **Step 2: Frequency Based Analyses**
