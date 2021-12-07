@@ -9,9 +9,9 @@ We will be using R and the following packages:
 * [_hierfstat_](https://cran.r-project.org/web/packages/hierfstat/index.html)
 * [_vegan_](https://cran.r-project.org/web/packages/vegan/index.html)
 
-# **Background Information:**
+# **Background Information**
 
-## **Population Genetic Differentiation:**
+## **Population Genetic Differentiation**
 
 Genetic differentiation between populations can be evaluated using fixation indices. Commonly used in studies of population genetics and genetic structure, fixation indices arose as an effort to quantify the inbreeding effect of population subdivision (Wright, 1921; Hartl & Clark, 2007). 
 
@@ -29,13 +29,11 @@ IBD is often used as a null hypothesis in studies of population genetic structur
 
 We will evaluate the populations’ genetic data and sampling locations for patterns of isolation by distance using a Mantel test. Mantel tests analyze paired distance matrices for correlation and then use permutations to assess significance (Mantel, 1967).  
 
-# **How to:**
+# **Running the Analysis**
 
 We’ll be working in R with a handful of packages. If you’re unfamiliar with R, you may want to start with some beginner [R Tutorials](https://www.statmethods.net/r-tutorial/index.html). 
 
 R packages:
-	The packages we’ll be using are called _geosphere_, _hierfstat_, and _vegan_:
-
 1. _geosphere_ will allow us to calculate geographical distances between populations based on coordinate data and will output a matrix of these distances.
 2. _heirfstat_ will allow us to calculate genetic distances between populations using fixation indices and will output a matrix of these values.
 3. _vegan_, will allow us to run a Mantel test to assess for significant correlations between the two distance matrices we created with the previous packages. 
@@ -52,33 +50,42 @@ library(geosphere)
 library(hierfstat)
 library(vegan)
 ```
-## **Input data & formatting:**
-	For the steps we’ll be taking below, the pawpaw data has been formatted into a csv (comma-separated values) file. You could also use an Excel sheet. The first column contains population IDs and the subsequent columns contain the multi-locus genotypes. Here is a snapshot of what it looks like in Excel:
+## **Input Data & Formatting**
+
+For the steps below, the pawpaw data has been formatted into a csv (comma-separated values) file. You could also use an Excel sheet. The first column contains population IDs and the subsequent columns contain the multi-locus genotypes. Here is a snapshot of what it looks like in Excel:
+
+> ![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/IBD/wiki_images/fst_input.png)
 
 We’re also going to use the geographical coordinates for each population as provided in the main publication and the supplemental data. To start, the first row contains headers, the first column contains population IDs and the following columns contain the latitude and longitude values, respectively, for each population. Here’s a snapshot of what it looks like in Excel:
 
+> ![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/IBD/wiki_images/latlong.png)
 
-**It’s important for later steps that you have your data organized so that the populations are in the same sequence from the top to the bottom in both tables!!
+**Make sure your data is organized so populations are in the same sequence from top to bottom in both tables!!**
 
-	You can read in your data using R-Studio’s “Import Dataset” feature under the environment tab, or with the following: 
-	pawpaw_genoDat <- read.csv(“…”) 
-	latlong <- read_excel(“…”) 	#for a csv files
- or…
-	geno_dat <- read_excel(“…”) 
-	latlong <- read_excel(“…”) 	#for Excel files
+### **Read in your data** 
 
-**fill in your own directory paths and filenames in place of the ellipses (…)!!
+Use R-Studio’s “Import Dataset” feature under the environment tab or...
 
-Generating genetic distance matrices (using fixation indices):
-	Now that your files have been read in, we’ll start with calculating the genetic distances. First, we’ll quickly convert the data to a  data frame:
-	genoDat <- data.frame(pawpaw_genoDat)
+use the following code...: 
+```	
+pawpaw_genoDat <- read.csv(“…”) 
+latlong <- read_excel(“…”)
+```
+**Fill in your own directory paths and filenames!!**
 
-	The package, hierfstat, has the option to calculate both Nei’s estimator or Weir and Cockerham’s estimator. We’re going to work with Nei’s: 
-	fst.Nei <- pairwise.neifst(genoDat, diploid=TRUE)
+### **Generate Genetic Distance Matrices**
 
-	The arguments for the command “pairwise.neifst” are first your data (entered above as “genoDat”) and an option to specify whether or not your organism is diploid, which is the default for the command (hence we’ve used the argument “TRUE”). 
+Now that your files have been read in, we’ll calculate the genetic distances using fixation indices. First, we’ll convert the data to a  data frame:
+```	
+genoDat <- data.frame(pawpaw_genoDat)
+```
+The package _hierfstat_ can calculate both Nei’s estimator or Weir and Cockerham’s estimator. Here we show Nei’s estimator: 
+```	
+fst.Nei <- pairwise.neifst(genoDat, diploid=TRUE)
+```
+The arguments for the command “pairwise.neifst” include your data and an option to specify if your organism is diploid or not. 
 
-	The output will be a distance matrix of Nei’s FST, with each population pair arranged with their FST value at the intersecting cell. We can look at this matrix in R using the following: 
+The output will be a distance matrix of Nei’s FST, with each population pair arranged with their FST value at the intersecting cell. We can look at this matrix in R using the following: 
 	fst.Nei #displays in the console
 or 
 	View(fst.Nei) #displays as a separate table
