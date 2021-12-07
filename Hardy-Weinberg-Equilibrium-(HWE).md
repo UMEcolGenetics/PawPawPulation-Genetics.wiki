@@ -17,7 +17,7 @@ _Information on expected vs. observed heterozygosity will not be discussed in th
 
 The Fixation Index (F), also known as the inbreeding coefficient, is a value that ranges from -1 to +1. Values close to zero are expected in systems were random mating is occurring, positive values are indicative of inbreeding or undetected null alleles, and negative values are indicative of selection for heterozygotes (i.e., negative assortative mating)<sup>[5](#myfootnote1)</sup>. 
 
-![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture10.png)
+![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture10.png)
 
 
 
@@ -28,16 +28,16 @@ The Fixation Index (F), also known as the inbreeding coefficient, is a value tha
 
 * FIS  is the inbreeding coefficient within individuals in a subpopulation. This statistic is useful for identifying reductions in heterozygosity in individuals as a result of inbreeding occurring within a subpopulation<sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. 
 
-![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture11.png)
+![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture11.png)
 
 * FST is the inbreeding coefficient within subpopulations relative to the total metapopulation. FST ranges from 0 to 1, with values of zero indicating that subpopulations are identical and likely freely breeding amongst one another <sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. Values of one indicate that subpopulations share no alleles and there is likely some sort of barrier to geneflow. 
 
-![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture12.png)
+![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture12.png)
 
 
 * FIT is the inbreeding coefficient within individuals relative to the total metapopulation. This statistic takes into account patterns of nonrandom mating that my be occurring within subpopulations along with the genetic differentiation among subpopulations<sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. 
 
-![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture13.png)
+![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture13.png)
 
 
 
@@ -127,7 +127,7 @@ The above statistics are useful for identifying deviations from HWE and identify
 
 <a name="myfootnote1">[2]</a>: Graffelman, J., Jain, D., and Weir, B. 2017. A genome-wide study of Hardy–Weinberg equilibrium with next generation sequence data. Hum. Genet. 136, 727–741. https://doi.org/10.1007/s00439-017-1786-7
 
-<a name="myfootnote1">[3]</a>: Hardy, G. H. July 1908. Mendelian Proportions in a Mixed Population. Science. 28(706): 49–50. 
+<a name="myfootnote1">[3]</a>: Hardy, G. H. July 1908. Mendelian Proportions in a Mixed Population. Science. 28(706), 49–50. 
 
 <a name="myfootnote1">[4]</a>: Weinberg, W. 1908. "Über den Nachweis der Vererbung beim Menschen". Jahreshefte des Vereins für vaterländische Naturkunde in Württemberg. 64: 368–382.
 
