@@ -14,8 +14,8 @@ We have converted the original data into a format that is readable by the softwa
 
 One of the benefits of using GenAlEx is it ability to easily export data that is correctly formatted for input into other programs, such as STRUCTURE. This can be done by pressing the _Import-Export_ option within GenAlEx / Microsoft Excel, followed by _Export_, then _Structure_. In the Option section of the resulting pop-up window, select _Use Pop_, then press OK.
 
-![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_1.png)
-![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_2.png)
+![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_1.png)
+![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_2.png)
 
 We have provided the resulting STRUCTURE input file for this tutorial (see **_Asimina_triloba_STRUCTURE_input.txt_** in example files).
 
@@ -25,20 +25,20 @@ There are two ways to run STRUCTURE – via a graphical user interface (GUI) or 
 
 Once you have downloaded and opened STRUCTURE, the first thing you will need to do is start a new project by selecting _File_, then _New Project_. The program will then ask you to name your project and specify where to put output files, and where to find the input file. In the next pop-up window, STRUCTURE will ask for more information about the input dataset. For our example pawpaw data, there are 732 individuals, ploidy is 2, there are 9 loci, and missing data is coded as -9.
 
-![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_3.png)
+![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_3.png)
 
 In the third and fourth pop-up windows, there are further questions about the format of the input file. For the example data, there is a row of marker names, data is stored in a single line for each individual, there is an ID for each individual, and the putative population of original for each individual is included. You should also select the option for _USEPOPINFO selection flag_ (this is because we welected the _Use Pop_ option when exporting from GenAlEx).
 
-![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_4.png)
-![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_5.png)
+![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_4.png)
+![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_5.png)
 
 The next step is to create a new parameter set by selecting _Parameter Set_ then _New_. Because STRUCTURE uses a Markov Chain Monte Carlo (MCMC) approach, we need to tell STRUCTURE how many iterations of the run we want to discard as burn-in, and how may iterations we want to use after this burn-in period. For this tutorial, we will set the length of burn-in to 20,000 iterations, and the number of iterations after this burn-in to 1,000,000. Generally, using a long burn-in and then many subsequent iterations is good, but bear in mind that the greater the number of iterations, the longer STRUCTURE will take to run.
 
-![(Figure 6)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_6.png)
+![(Figure 6)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_6.png)
 
 Now that the input data is loaded and the parameter set has been constructed, we are ready to run STRUCTURE. This can be done by selecting _Project_, then _Start a Job_. In the pop-up window, select the parameter set you just made. Then choose the range of clusters (K) that you want STRUCTURE to fit to your data. For the tutorial, we will run STRUCTURE through Ks 1 to 10. The next step is to choose the number of times that STRUCTURE will run for each K. To reduce runtime, we will use 5 iterations for each K, but you may prefer to choose 10 or more for your own analyses.
 
-![(Figure 7)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_7.png)
+![(Figure 7)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_7.png)
 
 Click Start, and STRUCTURE will begin running the analyses. When running STRUCTURE with the options we selected (5 iterations for Ks from 1 to 10, with a burn-in of 20,000 iterations followed by another 1,000,000 iterations), it will take almost 24 hours for STRUCTURE to finish running.
 
@@ -52,11 +52,11 @@ Interpreting the results of STRUCTURE to identify the correct value for K is not
 
 STRUCTURE HARVESTER plots ΔK, allowing us to choose the K that maximizes this values. In our example, K=2 fits the data best.
 
-![(Figure 8)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_8.png)
+![(Figure 8)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_8.png)
 
 Now that we have identified K=2 as the value that best fits our data, we can download the results pertaining to K=2 from the STRUCTURE HARVESTER webpage.
 
-![(Figure 9)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Screenshots/Screenshot_9.png)
+![(Figure 9)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_9.png)
 
 We have provided example outputs from STRUCTURE HARVESTER for this tutorial (see **_K2.indfile_** and **_K2.popfile_** in example files).
 
@@ -117,7 +117,7 @@ To run DISTRUCT in Unix or MacOS, the program is executed by typing
 ```
 In Windows, you can double-click on distructWindows1.1.exe to run DISTRUCT. The output of DISTRUCT will be a PostScript file containing the final figure showing the results of the STRUCTURE analysis. The PostScript output file may not be recognized by your cmoputer, but it is readable by some programs such as Adobe Illustrator or Photoshop. Alternatively, there are web-based tools that can convert it to other formats. You can use these tools to convert it to an .svg file, which is then readable by vector image editing software like Adobe Illustrator or Inkscape (which is free).
 
-![(Figure 10)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Figures/structure_final_result.svg)
+![(Figure 10)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Figures/structure_final_result.svg)
 
 # **Combining STRUCTURE results with geographic data**
 
@@ -144,7 +144,7 @@ plot_usmap(include = c("FL", "LA", "TN", "NC", "KY", "VA", "OH", "MD", "PA", "IN
                 cols=c("K1","K2")) + coord_equal() + scale_fill_manual(values=c("#FF9C52", "#0099E6"))
 ```
 
-![(Figure 11)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/STRUCTURE/Figures/STRUCTURE_map.svg)
+![(Figure 11)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Figures/STRUCTURE_map.svg)
 
 We can infer from this result that pawpaw populations in the United States form two distinct genetic clusters. One cluster (blue) has a southeastern distribution, and the other (orange) occupies the remainder of the range.
 
