@@ -88,10 +88,10 @@ This option will calculate Chi-squared values and significance values independen
 
 ![(Figure 10)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture6.png)
 
+This option also allows for graphs to be generated showing observed versus expected genotype counts. 
+
 ![(Figure 11)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture7.png)
 
-
-This option also allows for graphs to be generated showing observed versus expected genotype counts. 
 
 
 ### **F-statistics**
