@@ -270,4 +270,4 @@ Rousset, F. 2008. Genepop'007: a complete reimplementation of the Genepop softwa
 
 <a name="myfootnote14">[14]</a>: Peakall, R., and Smouse, P. E. 2006. GENALEX 6: Genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes 6(1):288–295. https://doi.org/10.1111/j.1471-8286.2005.01155.x 
 
-<a name="myfootnote15">[15]</a>:Peakall, R., and Smouse, P. E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research–an update. Bioinformatics 28(19):2537.
+<a name="myfootnote15">[15]</a>:Peakall, R., and Smouse, P. E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research–an update. Bioinformatics 28(19):2537-2539.
