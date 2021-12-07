@@ -1,6 +1,6 @@
 # **What is Hardy-Weinberg Equilibrium?**
 
-The Hardy-Weinberg Equilibrium (HWE) is fundamental to populations genetics, and states that in the absence of influence by outside forces, genotype frequencies in a population will remain unchanged between generations<sup>[1](#myfootnote1)</sup>. HWE is best explained in the context of a biallelic locus where the frequencies of two alleles 'A' and 'a' correspond to p and q. In the case of this locus, there are three possible genotypes AA, Aa, and aa <sup>[2](#myfootnote1)</sup>. According to the HWE, the frequencies of AA, Aa, and aa (represented as p2+2pq+q2=1) should not change in a population without the influence of outside factors. Specifically, HWE makes 5 assumptions about a population: <sup>[3](#myfootnote1)</sup><sup>[4](#myfootnote1)</sup>
+The Hardy-Weinberg Equilibrium (HWE) is fundamental to populations genetics, and states that in the absence of influence by outside forces, genotype frequencies in a population will remain unchanged between generations<sup>[1](#myfootnote1)</sup>. HWE is best explained in the context of a biallelic locus where the frequencies of two alleles 'A' and 'a' correspond to p and q. In the case of this locus, there are three possible genotypes AA, Aa, and aa <sup>[2](#myfootnote1)</sup>. According to the HWE, the frequencies of AA, Aa, and aa (represented as p<sup>2</sup>+2pq+q<sup>2</sup>=1) should not change in a population without the influence of outside factors. Specifically, HWE makes five assumptions about a population: <sup>[3](#myfootnote1)</sup><sup>[4](#myfootnote1)</sup>
 1. no mutation
 2. no migration
 3. no selection
@@ -13,7 +13,7 @@ This principle has become an instrumental part of population genetics and is use
 
 # **Heterozygosity and the Fixation Index**
 
-_Information on expected vs. observed heterozygosity will not be discussed in this section but is discussed in the Expected Heterozygosity tutorial._
+_Information on expected vs. observed heterozygosity will not be discussed in this section but is discussed in the [Expected Heterozygosity (He) tutorial](https://github.com/UMEcolGenetics/PawPawPulation/wiki/Expected-heterozygosity-(He))._
 
 The Fixation Index (F), also known as the inbreeding coefficient, is a value that ranges from -1 to +1. Values close to zero are expected in systems were random mating is occurring, positive values are indicative of inbreeding or undetected null alleles, and negative values are indicative of selection for heterozygotes (i.e., negative assortative mating)<sup>[5](#myfootnote1)</sup>. 
 
@@ -21,21 +21,21 @@ The Fixation Index (F), also known as the inbreeding coefficient, is a value tha
 
 
 
-## **F-statistics (FIS, FST, and FIT)**
+## **F-statistics (F<sub>IS</sub>, F<sub>ST</sub>, and F<sub>IT</sub>)**
 
-**Note:** when calculating F-statistics, you will be using mean values for Ho and He: _**Ho**_ = Observed heterozygosity averaged across subpopulations; _**He**_ = Expected heterozygosity averaged across subpopulations; _**HT**_ = Total expected heterozygosity (calculated as if all the subpopulations were pooled)
+**Note:** when calculating F-statistics, you will be using mean values for H<sub>o</sub> and H<sub>e</sub>: _**H<sub>o</sub>**_ = Observed heterozygosity averaged across subpopulations; _**H<sub>e</sub>**_ = Expected heterozygosity averaged across subpopulations; _**H<sub>T</sub>**_ = Total expected heterozygosity (calculated as if all the subpopulations were pooled)
 
 
-* FIS  is the inbreeding coefficient within individuals in a subpopulation. This statistic is useful for identifying reductions in heterozygosity in individuals as a result of inbreeding occurring within a subpopulation<sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. 
+* F<sub>IS</sub>  is the inbreeding coefficient within individuals in a subpopulation. This statistic is useful for identifying reductions in heterozygosity in individuals as a result of inbreeding occurring within a subpopulation<sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. 
 
 ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture11.png)
 
-* FST is the inbreeding coefficient within subpopulations relative to the total metapopulation. FST ranges from 0 to 1, with values of zero indicating that subpopulations are identical and likely freely breeding amongst one another <sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. Values of one indicate that subpopulations share no alleles and there is likely some sort of barrier to geneflow. 
+* F<sub>ST</sub> is the inbreeding coefficient within subpopulations relative to the total metapopulation. F<sub>ST</sub> ranges from 0 to 1, with values of zero indicating that subpopulations are identical and likely freely breeding amongst one another <sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. Values of one indicate that subpopulations share no alleles and there is likely some sort of barrier to geneflow. 
 
 ![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture12.png)
 
 
-* FIT is the inbreeding coefficient within individuals relative to the total metapopulation. This statistic takes into account patterns of nonrandom mating that my be occurring within subpopulations along with the genetic differentiation among subpopulations<sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. 
+* F<sub>IT</sub> is the inbreeding coefficient within individuals relative to the total metapopulation. This statistic takes into account patterns of nonrandom mating that my be occurring within subpopulations along with the genetic differentiation among subpopulations<sup>[5](#myfootnote1)</sup><sup>[6](#myfootnote1)</sup>. 
 
 ![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture13.png)
 
@@ -68,7 +68,7 @@ Under the tab at the top of Excel under the GenAlEx tab, there will be an option
 
 Verify that the number of alleles, sample size, and number of populations are specified correctly before proceeding. 
 
-Since we are working with codominant markers, be sure that option is selected. Next, select frequency by population, frequency by locus, Nei’s genetic distance, and pairwise Fst. 
+Since we are working with codominant markers, be sure that option is selected. Next, select frequency by population, frequency by locus, Nei’s genetic distance, and pairwise F<sub>ST</sub>. 
 
 ![(Figure 7)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture3.png)
 
