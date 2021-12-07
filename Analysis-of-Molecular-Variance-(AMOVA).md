@@ -133,7 +133,7 @@ Next you will have the option to select how you want your results and the number
 
 Below is the output for our analyses which shows that for these data, 70% of the molecular variance is within individuals, 19% is among populations, and 11% is among individuals. The vast majority of the molecular variance in this dataset is seen to be within individuals, which indicates that individuals are harboring diverse genetic variation. 
 
-![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenAlExAMOVA%25MolVar.png)
+![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenAlExAMOVAMolVar.png)
 
 GenAlEx also provides a summary table for the information shown in the above pie chart. Here, Df stands for degrees of freedom and SS is the sum of squared differences of each observation from the mean.
 
@@ -149,12 +149,16 @@ The software GenoDive can be used to calculate AMOVAs, and works with a few diff
 
 Once you have selected and imported your file into GenoDive, select the tab at the top of the screen that says Analysis. The last option under this tab should be for AMOVA, so you should select this option.  
 
+![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenoDiveAMOVA1.png)
+
 Here, I ran a standard AMOVA using Infinite Allele Model. I left the number of permutations set to 999 as per the default for this analysis as well. 
 
 ## **Step 3: Output**
 
 After selecting Calculate, a new file will be created in GenoDive with your results. 
- 
+
+![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenoDiveAMOVAresults.png)
+
 This analysis showed that 73.2% of genetic variation is Within Individual, 7.4% Among Individual, and 19.4% Among Population. 
 
 # **Interpreting Results**
