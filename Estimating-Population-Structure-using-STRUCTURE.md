@@ -1,6 +1,6 @@
 # **Introduction**
 
-Population structure (or genetic structure) refers to differences in allele frequencies between populations, due to non-random mating between individuals. This non-random mating may be caused by inbreeding, assortative mating, and separation due to distance and geographic barriers. In these circumstances, genetic and phenotypic differences can accumulate between populations. Another consequences of population structure is reduced heterozygosity, as alleles have a higher chance to reach fixation within smaller subpopulations.
+Population structure (or genetic structure) refers to differences in allele frequencies between populations due to non-random mating between individuals. Non-random mating may be caused by inbreeding, assortative mating, and separation due to distance and geographic barriers. In these circumstances, genetic and phenotypic differences can accumulate between populations. Another consequence of population structure is reduced heterozygosity, as alleles have a higher chance to reach fixation within smaller subpopulations.
 
 Studying population structure is important for understanding patterns of gene flow and inferring the demographic histories of populations. Once population structure for a species is known, it is possible to deduce the origins of unknown individuals and infer the presence of migration and admixture between subpopulations.
 
@@ -8,7 +8,7 @@ STRUCTURE is a freely available program used to investigate population structure
 
 # **Input Data**
 
-We will be performing our STRUCTURE analysis using a dataset of microsatellite genotypes obtained from multiple pawpaw (_Asimina triloba_) populations found across the United States. The original study that produced and analyzed this dataset can be found [here](https://doi.org/10.1002/ece3.7944)<sup>[2](#myfootnote2)</sup>. The microsatellite data is available on Dryad (https://doi.org/10.5061/dryad.5x69p8d3g).
+We will perform our STRUCTURE analysis using a dataset of microsatellite genotypes obtained from multiple pawpaw (_Asimina triloba_) populations found across the United States. The original study that produced and analyzed this dataset can be found [here](https://doi.org/10.1002/ece3.7944)<sup>[2](#myfootnote2)</sup>. The microsatellite data is available on Dryad (https://doi.org/10.5061/dryad.5x69p8d3g).
 
 We have converted the original data into a format that is readable by the software package GenAlEx, which provides options for population genetic analyses within Microsoft Excel. The original paper describing the latest version of GenAlEx (v6.5) can be found [here](https://doi.org/10.1093/bioinformatics/bts460)<sup>[3](#myfootnote3)</sup>. We have made this reformatted data file available for this tutorial (see **_Asimina_triloba_GenAlEx.xlsx_** in example files).
 
@@ -64,7 +64,7 @@ We have provided example outputs from STRUCTURE HARVESTER for this tutorial (see
 
 Before we can visualize the genetic clustering using the best-fitting K value, there is an additional step of processing. Between different iterations of a given K value in STRUCTURE, the clusters may be labeled differently. For example, with K=2, one cluster may be labeled as Cluster 1 in the first iteration, but then be considered as Cluster 2 in the next run.
 
-CLUMPP is a program used to align multiple replicate analyses of the same data. It then assigns a membership coefficient to each individual based on the results of each replicate analysis. This membership coefficient can be interpreted as the probability of membership to a given cluster, or as the fraction of the genome with membership to a cluster. The original paper describing CLUMPP can be found [here](https://doi.org/10.1093/bioinformatics/btm233)<sup>[6](#myfootnote6)</sup>).
+CLUMPP is a program used to align multiple replicate analyses of the same data. It then assigns a membership coefficient to each individual based on the results of each replicate analysis. This membership coefficient can be interpreted as the probability of membership to a given cluster, or as the fraction of the genome with membership to a cluster. The original paper describing CLUMPP can be found [here](https://doi.org/10.1093/bioinformatics/btm233)<sup>[6](#myfootnote6)</sup>.
 
 From STRUCTURE HARVESTER, you downloaded an indfile and popfile for the best-fitting K value. The indfile contains membership coefficients for each individual in each run (remember that we ran STRUCTURE five times for each value of K, so there should be five different membership coefficients for each individual throughout this file). The popfile contains membership coefficients for each population in each run. These are input files for CLUMPP.
 
