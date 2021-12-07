@@ -18,6 +18,8 @@ Lastly, upload the data file that was exported from GenAlEx (we have provided an
 
 # **The Results**
 
+The results of our analyses are summarized in the **_BOTTLENECK_Results_Table.xlsx_** file.
+
 The sign test revealed significant values (p < 0.05) for the CKW, MWR, PWP, and WES populations under the SMM mutation model and revealed significant values for the CKW, MWR, and SHO populations under the TPM mutation model, which indicates a heterozygosity excess in these populations.
 
 The one-tailed Wilcoxon sign rank test (Wilcoxon-1T) revealed significant values for the BLU and LL2 populations under both the SMM and TPM mutation models, indicating heterozygosity excess. The two-tailed Wilcoxon sign rank test (Wilcoxon-2T) revealed significant values for the BLU, CKW, and MWR populations under both the SMM and the TPM mutation models.
