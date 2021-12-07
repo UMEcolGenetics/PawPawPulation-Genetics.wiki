@@ -9,86 +9,53 @@ We will be using R and the following packages:
 * [_hierfstat_](https://cran.r-project.org/web/packages/hierfstat/index.html)
 * [_vegan_](https://cran.r-project.org/web/packages/vegan/index.html)
 
-### **Format Data For:**
-* Multi-locus genotype data representing various populations 
-* Geographic data (e.g. latitude and longitude values) for populations 
-* Generating genetic distance matrices (using fixation indices)
-* Generating geographic distance matrices
-* Assessing correlation between distance matrices using a Mantel test 
-* Interpretation & alternatives
+# **Background Information:**
 
-# **Background information:**
-
-## **Population genetic differentiation:**
+## **Population Genetic Differentiation:**
 
 Genetic differentiation between populations can be evaluated using fixation indices. Commonly used in studies of population genetics and genetic structure, fixation indices arose as an effort to quantify the inbreeding effect of population subdivision (Wright, 1921; Hartl & Clark, 2007). 
+
 Wright’s original FST index assessed differentiation at a single genetic locus, based on the formula (HT – HS)/HT, where HT is the average heterozygosity across the whole population of interest and HS is the average heterozygosity within the subpopulation of interest. 
 Fixation index values range from 0, indicating groups have no genetic divergence, to 1, indicating that groups are completely dissimilar, with fixed alternative alleles in either subpopulation (Hartl & Clark, 2007). Though meaningful interpretation of FST values vary by taxa, values between 0-0.05 may be interpreted indicating as non-negligible but little differentiation, values between 0.05-0.15 may indicate moderate genetic differentiation, 0.15-0.25 great genetic differentiation, and values above 0.25 very great differentiation (Wright, 1978). Negative FST values would then arise if average heterozygosity within a subpopulation is higher than within the population as a whole, which are generally advised to be treated as 0 values (Hedrick, 2005; Meirmans & Hedrick, 2011).  
 Nei’s analog, referred to as either Nei’s 1973 FST or GST, or Nei’s genetic distance, d, extended Wright’s single-locus index to an analysis across multiple loci by using the weighted average diversity of all loci under consideration. As such, Nei’s genetic distance measures the proportion of genetic diversity across a population that can be found within subpopulations. Later modifications in Nei’s 1987 pairwise FST also allowed for comparisons between subpopulations within a larger population.  
  
-Isolation by distance (IBD):  
-As first proposed by Wright in 1943, isolation by distance (or IBD) is a pattern of genetic subdivision that results from limited dispersal across a landscape without selection. Under IBD, the allele frequencies of individuals genotyped at neutral alleles will vary across space, effectively creating population genetic subdivision. However, the differences will be spatially autocorrelated, i.e. the pattern created by IBD is a continuous gradient of genetic difference directly correlated to geographical distance. 	
+## **Isolation by Distance (IBD):**
+
+As first proposed by Wright in 1943, isolation by distance (or IBD) is a pattern of genetic subdivision that results from limited dispersal across a landscape without selection. Under IBD, the allele frequencies of individuals genotyped at neutral alleles will vary across space, effectively creating population genetic subdivision. However, the differences will be spatially autocorrelated, i.e. the pattern created by IBD is a continuous gradient of genetic difference directly correlated to geographical distance.
+
 IBD is often used as a null hypothesis in studies of population genetic structure and landscape genetics when interested in the ecological causes of genetic subdivision (Storfer et al., 2007). Genetic structure patterned by IBD is the result of neutral processes across both the genome and the landscape, which is in contrast to genetic differences among groups caused by adaptation or discrete landscape barriers (Manel et al, 2003). However, both IBD and non-neutral processes can produce population genetic structure simultaneously. In cases when population genetic structure and IBD are both detected, additional data are required to interpret whether neutral or adaptive mechanisms are driving differentiation among groups. 
 
-Mantel tests:  
+# **Mantel Tests:**
+
 We will evaluate the populations’ genetic data and sampling locations for patterns of isolation by distance using a Mantel test. Mantel tests analyze paired distance matrices for correlation and then use permutations to assess significance (Mantel, 1967).  
 
+# **How to:**
 
-How to:
-	We’ll be working in R with a handful of packages. If you’re unfamiliar with R, you may want to start with some beginner R tutorials (e.g. https://www.statmethods.net/r-tutorial/index.html). 
+We’ll be working in R with a handful of packages. If you’re unfamiliar with R, you may want to start with some beginner [R Tutorials](https://www.statmethods.net/r-tutorial/index.html). 
 
 R packages:
-	The packages we’ll be using are called “geosphere”, “hierfstat”, and “vegan”. The first, geosphere, will allow us to calculate geographical distances between populations based on coordinate data and will output a matrix of these distances. The second, heirfstat, will allow us to calculate genetic distances between populations using fixation indices and will output a matrix of these values. The final package, vegan, will allow us to run a Mantel test to assess for significant correlations between the two distance matrices we created with the previous packages. 
+	The packages we’ll be using are called _geosphere_, _hierfstat_, and _vegan_:
+
+1. _geosphere_ will allow us to calculate geographical distances between populations based on coordinate data and will output a matrix of these distances.
+2. _heirfstat_ will allow us to calculate genetic distances between populations using fixation indices and will output a matrix of these values.
+3. _vegan_, will allow us to run a Mantel test to assess for significant correlations between the two distance matrices we created with the previous packages. 
 
 To install these packages, you’ll use the following code:
-	install.packages("geosphere")
-	install.packages("hierfstat")
-	install.packages("vegan")
-
+```
+install.packages("geosphere")
+install.packages("hierfstat")
+install.packages("vegan")
+```
 And to call the packages:
-	library(geosphere)
-	library(hierfstat)
-	library(vegan)
-
-Input data & formatting:
+```
+library(geosphere)
+library(hierfstat)
+library(vegan)
+```
+## **Input data & formatting:**
 	For the steps we’ll be taking below, the pawpaw data has been formatted into a csv (comma-separated values) file. You could also use an Excel sheet. The first column contains population IDs and the subsequent columns contain the multi-locus genotypes. Here is a snapshot of what it looks like in Excel:
 
-
-
-
-
-
-
-	We’re also going to use the geographical coordinates for each population as provided in the main publication and the supplemental data. To start, the first row contains headers, the first column contains population IDs and the following columns contain the latitude and longitude values, respectively, for each population. Here’s a snapshot of what it looks like in Excel:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+We’re also going to use the geographical coordinates for each population as provided in the main publication and the supplemental data. To start, the first row contains headers, the first column contains population IDs and the following columns contain the latitude and longitude values, respectively, for each population. Here’s a snapshot of what it looks like in Excel:
 
 
 **It’s important for later steps that you have your data organized so that the populations are in the same sequence from the top to the bottom in both tables!!
@@ -156,8 +123,10 @@ Interpretation & alternatives
 	Another method to test for IBD was demonstrated in the paper, where the authors estimated IBD using a linear regression analysis of GST / (1 − GST) against the log geographic distance (Rousset, 1997). In this case, the authors used a Mantel test as a test of significance.
 	
 # **References** 
-[[1]](#myfootnote1) Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
 
+[[1]](#myfootnote1): Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
+
+[[1]](#myfootnote1): 
 
 Hartl, D. L., & Clark, A. G. (2007). Principles of Population Genetics (Sinauer, Sunderland, MA).
 Hedrick, P.W. (2005), A Standardized Genetic Differentiation Measure. Evolution 59: 1633-1638.
