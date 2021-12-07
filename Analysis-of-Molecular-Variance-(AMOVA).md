@@ -36,8 +36,12 @@ To use _poppr_ your data needs to be a genind or genclone object, or any fstat, 
 #install.packages("dplyr")
 library(adegenet)
 library(dplyr)
-Atriloba <- df2genind(pawpawpartial, ploidy = 2, sep = ",")	# the 'ploidy' argument is set to 2 since this is a diploid species; the 'sep' argument is '","' since alleles are separated by a comma in each column of the dataset. Adjust according to your study system.
 
+# the 'ploidy' argument is set to 2 since this is a diploid species
+# the 'sep' argument is '","' since alleles are separated by a comma in each column of the dataset.
+
+Atriloba <- df2genind(pawpawpartial, ploidy = 2, sep = ",")	
+```
 
 **Note:** ensure at this step that your data properly loaded in information for strata as this will be necessary for running the AMOVA. 
 
