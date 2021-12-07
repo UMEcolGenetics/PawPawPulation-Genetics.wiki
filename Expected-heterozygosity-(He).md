@@ -60,17 +60,17 @@ Once you have submitted your data, Genepop will return a file with results calcu
 
 <a name="myfootnote1">[1]</a>: Nei M. 1973. Analysis of gene diversity in subdivided populations. Proc. Natl. Acad. Sci. USA 70: 3321–3323.
 
-<a name="myfootnote1">[2]</a>: Hardy, G. H. July 1908. Mendelian Proportions in a Mixed Population. Science. 28(706), 49–50. 
+<a name="myfootnote2">[2]</a>: Hardy, G. H. July 1908. Mendelian Proportions in a Mixed Population. Science. 28(706), 49–50. 
 
-<a name="myfootnote1">[3]</a>: Weinberg, W. 1908. "Über den Nachweis der Vererbung beim Menschen". Jahreshefte des Vereins für vaterländische Naturkunde in Württemberg. 64: 368–382.
+<a name="myfootnote3">[3]</a>: Weinberg, W. 1908. "Über den Nachweis der Vererbung beim Menschen". Jahreshefte des Vereins für vaterländische Naturkunde in Württemberg. 64: 368–382.
 
-<a name="myfootnote1">[4]</a>: Raymond M. & Rousset F, 1995. GENEPOP (version 1.2): population genetics software for exact tests and ecumenicism. J. Heredity 86, 248-249.
+<a name="myfootnote4">[4]</a>: Raymond M. & Rousset F, 1995. GENEPOP (version 1.2): population genetics software for exact tests and ecumenicism. J. Heredity 86, 248-249.
 
-<a name="myfootnote1">[5]</a>: Rousset, F., 2008. Genepop'007: a complete reimplementation of the Genepop software for Windows and Linux. Mol. Ecol. Resources 8, 103-106.
+<a name="myfootnote5">[5]</a>: Rousset, F., 2008. Genepop'007: a complete reimplementation of the Genepop software for Windows and Linux. Mol. Ecol. Resources 8, 103-106.
 
-<a name="myfootnote1">[6]</a>: Peakall, R. and Smouse P.E. 2006. GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes. 6(1), 288-295. https://doi.org/10.1111/j.1471-8286.2005.01155.x
+<a name="myfootnote6">[6]</a>: Peakall, R. and Smouse P.E. 2006. GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes. 6(1), 288-295. https://doi.org/10.1111/j.1471-8286.2005.01155.x
 
-<a name="myfootnote1">[7]</a>: Peakall, R. and Smouse P.E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research-an update. Bioinformatics 28(19), 2537-2539.
+<a name="myfootnote7">[7]</a>: Peakall, R. and Smouse P.E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research-an update. Bioinformatics 28(19), 2537-2539.
 
 
 
