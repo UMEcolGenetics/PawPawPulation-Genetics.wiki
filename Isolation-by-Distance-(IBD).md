@@ -135,17 +135,29 @@ Another method to test for IBD was demonstrated in the paper, where the authors 
 # **References** 
 
 [[1]](#myfootnote1): Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
-[[2]](#myfootnote2): Wright, S. (1921). Systems of mating. I. The biometric relations between parent and offspring. Genetics, 6(2), 111. 
+
+[[2]](#myfootnote2): Wright, S. (1921). Systems of mating. I. The biometric relations between parent and offspring. Genetics, 6(2), 111.
+
 [[3]](#myfootnote3): Hartl, D. L., & Clark, A. G. (2007). Principles of Population Genetics (Sinauer, Sunderland, MA).
+
 [[4]](#myfootnote4): Wright, S. (1978). The relation of livestock breeding to theories of evolution. Journal of Animal Science, 46(5), 1192-1200. 
+
 [[5]](#myfootnote5): Hedrick, P.W. (2005), A Standardized Genetic Differentiation Measure. Evolution 59: 1633-1638.
+
 [[6]](#myfootnote6): Meirmans P.G., Hedrick P.W. (2011), Assessing population structure: FST and related 		measures. Molecular Ecology Resources, 11:5-18
+
 [[7]](#myfootnote7): Nei, M. (1973). Analysis of gene diversity in subdivided populations. Proceedings of the National Academy of Sciences of the United States of America, 70, 3321– 3323. 
+
 [[8]](#myfootnote8): Nei, M. (1987). Molecular evolutionary genetics. Columbia university press.
+
 [[9]](#myfootnote9): Storfer, A., Murphy, M. A., Evans, J. S., Goldberg, C. S., Robinson, S., Spear, S. F., Dezzani, R., Delmelle, E., Vierling, L., & Waits, L. P. (2007). Putting the ‘landscape’in landscape genetics. Heredity, 98(3), 128-142.
+
 [[10]](#myfootnote10): Manel, S., Schwartz, M. K., Luikart, G., & Taberlet, P. (2003). Landscape genetics: combining landscape ecology and population genetics. Trends in ecology & evolution, 18(4), 189-197.
+
 [[11]](#myfootnote11): Mantel, N. (1967). "The detection of disease clustering and a generalized regression approach". Cancer Research. 27 (2): 209–220.
+
 [[13]](#myfootnote13): 
+
 [[14]](#myfootnote14): 
 
 Wright, S. (1943). Isolation by distance. Genetics, 28(2), 114. 
