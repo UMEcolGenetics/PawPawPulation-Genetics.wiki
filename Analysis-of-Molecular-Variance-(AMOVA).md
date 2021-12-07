@@ -14,13 +14,15 @@ The R package _poppr_ can be used to generate an AMOVA, and requires that a dist
 
 ## **Step 1: Data formatting/loading required packages**
 
-To begin, your data must be properly formatted and saved as a .csv file for import into R (Figure 1). 
+To begin, your data must be properly formatted and saved as a .csv file for import into R
+
+![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/pawpawpartialimage.png)
 
 ```
 pawpawpartial <- read.csv("pawpaw.csv")
 ```
  
-Next, you need to install and load _poppr_ into your R environment. 
+And you need to install and load _poppr_ into your R environment. 
 
 ```
 install.packages('poppr') 
@@ -119,13 +121,23 @@ Next you will create a column for Individuals, Populations, and each of your loc
 
 Once your data is properly formatted in Excel, you are ready to calculate the AMOVA. First select the option for Distance-Based and then select AMOVA. Ensure that the values for loci, individuals, and population number are correctly specified at this point. If these values do not match your data, check over your file for any typos or missing specifications. 
 
+![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenAlExAMOVAParameters.png)
+
 Next you will select options for running your AMOVA. For our dataset, we have codominant-allelic data, so this option should be selected under For-AMOVA-Fst. We are interested in calculating an AMOVA for the total of all of our populations, not for each locus, so Analysis for Total Only is selected. You may need to alter these settings for different data types and if you are interested in different metrics. 
+
+![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenAlExAMOVAgeneticDistanceOptions.png)
 
 Next you will have the option to select how you want your results and the number of permutations. Here I set this to 999 as is the default, but you may want to change this depending on your data. 
 
+![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenAlExAMOVAPermutationsOptions.png)
+
 Below is the output for our analyses which shows that for these data, 70% of the molecular variance is within individuals, 19% is among populations, and 11% is among individuals. The vast majority of the molecular variance in this dataset is seen to be within individuals, which indicates that individuals are harboring diverse genetic variation. 
 
+![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenAlExAMOVA%25MolVar.png)
+
 GenAlEx also provides a summary table for the information shown in the above pie chart. Here, Df stands for degrees of freedom and SS is the sum of squared differences of each observation from the mean.
+
+![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/GenAlExAMOVASummaryTable.png)
 
 # **AMOVA in GenoDive**
 
