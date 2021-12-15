@@ -18,7 +18,9 @@ On the left side of the interface, there are several different options to choose
 
 Lastly, upload the data file that was exported from GenAlEx (we have provided an example file - see **_Pawpaw_Data_**), and click _GO!_.
 
-When the software has finished running, you can save the results as a text file 
+When the software has finished running, you can save the results as a text file or you can view a summary table of the results by selecting _summary_.
+
+![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Bottleneck/Screenshots/Screenshot_2.png)
 
 # **The Results**
 
