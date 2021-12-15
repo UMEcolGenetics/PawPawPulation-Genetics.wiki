@@ -14,6 +14,8 @@ The BOTTLENECK software is available for download [here](http://www1.montpellier
 
 On the left side of the interface, there are several different options to choose from. Since we are working with microsatellite data, we need to deseect the _I.A.M._ mutation model and selection the _T.P.M._ mutation model. Keep the _S.M.M._ mutation model selected. We also need to set the _variance for TPM_ to 12 and set the _proportion of SMM in TPM (%)_ to 95. Keep the _iterations_ at 1000. Deselect the _standardized differences test_ because we are working with only 9 loci, and keep the _signs test_, the _Wilcoxon sign rank test_, and the _mode-shift_ selected.
 
+![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Bottleneck/Screenshots/Screenshot_1.png)
+
 Lastly, upload the data file that was exported from GenAlEx (we have provided an example file - see **_Pawpaw_Data_**), and click _GO!_.
 
 # **The Results**
