@@ -6,7 +6,7 @@ This tutorial covers the use of the Barrier 2.2<sup>[1](#myfootnote1)</sup> soft
 # **Input Data**
 
 
-This tutorial will be using raw microsatellite data<sup>[3](#myfootnote3)</sup> downloaded from Dryad<sup>[4](#myfootnote4)</sup> to predict where potential geographic barriers are between populations of pawpaws (_Asimina triloba_). This dataset includes two population types: **wild** [62 populations] and **anthropogenic** [20 populations]. This tutorial will only be using the **wild** populations since anthropogenic may ___. The dataset containing only the **wild** populations is called '[pawpaw_WildData.xlsx](https://github.com/UMEcolGenetics/PawPawPulation/tree/main/Analyses/Barrier)'. 
+This tutorial will be using raw microsatellite data<sup>[3](#myfootnote3)</sup> downloaded from Dryad<sup>[4](#myfootnote4)</sup> to predict where potential geographic barriers are between populations of pawpaws (_Asimina triloba_). This dataset includes two population types: **wild** [62 populations] and **anthropogenic** [20 populations]. This tutorial will only be using the **anthropogenic** populations since no locality data was provided for the **wild** populations. The dataset containing only the **anthropogenic** populations is called '[pawpaw_AnthroData.xlsx](https://github.com/UMEcolGenetics/PawPawPulation/tree/main/Analyses/Barrier)'. 
 
 For this tutorial, we will be using a **Nei’s unbiased genetic distance matrix** as the genetic distance matrix input. That matrix was generated using GenAlEx 6.5 <sup>[5,](#myfootnote5)</sup><sup>[6](#myfootnote6)</sup> in Microsoft Excel (2012). Click on the "Frequency-Based" tab then click "Frequency...". A pop up window should appear asking for "Allele Frequency Data Parameters":
 
@@ -21,39 +21,48 @@ From there, a new tab should appear called "uNeiP" which contains the genetic di
 
 ![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Barrier/Screenshots/Screenshot3.png)
 
-The **geographic data** was obtained from Dryad<sup>[4](#myfootnote4)</sup>. 
+The **geographic data** was obtained from Table 1 in Wyatt et al. (2021)<sup>[3](#myfootnote3)</sup>. 
 
-calculated using a custom script in R-Studio<sup>[7](#myfootnote7)</sup> that can be found [here](https://github.com/UMEcolGenetics/PawPawPulation/tree/main/Analyses/Barrier) called "Geographic_distance_matrix_pawpaw.R".
-The distances were calculated in kilometers (km), although it can easily be changed to miles if desired. You can use latitude/longitude or x/y data for you geographic coordinates. We will be using x/y data to accommodate the curvature of the Earth since the populations are a little more widespread.
 
-Both resulting matrixes will need to be changed to .txt files as input to Barrier. An example of the input data files used in this tutorial, named ‘___’ and ‘___’, can be found [here](https://github.com/UMEcolGenetics/PawPawPulation/tree/main/Analyses/LD).
+Both resulting matrixes will need to be changed to .txt files as input to Barrier. An example of the input data files used in this tutorial, named ‘Asimina_triloba_geo_dist.txt’ and ‘Asimina_triloba_Neis_dist.txt’, can be found [here](https://github.com/UMEcolGenetics/PawPawPulation/tree/main/Analyses/Barrier).
 
 
 
 
 # **Running Barrier**
 
-The Barrier software used to be available for download [here](https://ecoanthropologie.mnhn.fr/software/barrier.html); however, it doesn't appear to work from that site anymore anymore. Therefore, I have uploaded the software and manual for you to use [here](https://ecoanthropologie.mnhn.fr/software/barrier.html).
+The Barrier software used to be available for download [here](https://ecoanthropologie.mnhn.fr/software/barrier.html); however, it doesn't appear to work from that site anymore anymore. Therefore, I have uploaded the software and manual for you to use [here](https://ecoanthropologie.mnhn.fr/software/barrier.html). 
 
-On the left side of the interface, there are several different options to choose from. Since we are working with microsatellite data, we need to deseect the _I.A.M._ mutation model and selection the _T.P.M._ mutation model. Keep the _S.M.M._ mutation model selected. We also need to set the _variance for TPM_ to 12 and set the _proportion of SMM in TPM (%)_ to 95. Keep the _iterations_ at 1000. Deselect the _standardized differences test_ because we are working with only 9 loci, and keep the _signs test_, the _Wilcoxon sign rank test_, and the _mode-shift_ selected.
+**NOTE:** Some people have had issues with file format on their computers when not on others. If that is the case, please send your files to Erika Moore (ermoore3@memphis.edu) and she can test it using her version and operating system (Windows 10). It may be a relict of not downloading from the source.
 
-![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Bottleneck/Screenshots/Screenshot_1.png)
+Once Barrier is downloaded, you can open the GUI software. From my own experience, I have always had to "Run as Administrator". If you have issues opening the software, give that a try.
 
-Lastly, upload the data file that was exported from GenAlEx (we have provided an example file - see **_Pawpaw_Data_**), and click _GO!_.
+Next, you need to start a new analysis. To do that, you will you go to File -> New... -> /User/BarrierFolder/Asimina_triloba_geo_dist.txt.
+The software may not show a preview of your file/data. If that happens, click around in the "Data Setup" section to find the data. Once it's found, it will look something like this:
 
-When the software has finished running, you can save the results as a text file or you can view a summary table of the results by selecting _summary_.
+![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Barrier/Screenshots/Screenshot4.png)
 
-![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Bottleneck/Screenshots/Screenshot_2.png)
+The result will show different points that are connected by lines:
+
+![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Barrier/Screenshots/Screenshot5.png)
+
+Next, click on Barriers -> New...-> Load matrix data... -> /User/BarrierFolder/Asimina_triloba_Neis_dist.txt.
+You may have to find your data again. Once you do though, the screen will look something like this:
+
+![(Figure 6)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Barrier/Screenshots/Screenshot6.png)
+
+Click ok.
+
+Then you can designate the number of barriers and get a summary report. I did 10 possible barriers. This was my result:
+
+![(Figure 7)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Barrier/Screenshots/Screenshot7.png)
+
+The summary report ("Asimina_triloba_SummaryReport10.TXT") can be found [here](https://github.com/UMEcolGenetics/PawPawPulation/tree/main/Analyses/Barrier). The other barriers can be tested and different levels to see the order of which Barriers were found.
+
 
 # **The Results**
 
-The results of our analyses are summarized in the **_BOTTLENECK_Results_Table.xlsx_** file.
-
-The sign test revealed significant values (p < 0.05) for the CKW, MWR, PWP, and WES populations under the SMM mutation model and revealed significant values for the CKW, MWR, and SHO populations under the TPM mutation model, which indicates a heterozygosity excess in these populations.
-
-The one-tailed Wilcoxon sign rank test (Wilcoxon-1T) revealed significant values for the BLU and LL2 populations under both the SMM and TPM mutation models, indicating heterozygosity excess. The two-tailed Wilcoxon sign rank test (Wilcoxon-2T) revealed significant values for the BLU, CKW, and MWR populations under both the SMM and the TPM mutation models.
-
-Finally, the software identified a mode-shift in the BCB, BLU, CCC, DRP, KAN, LL2, RL, SUS, WSL, FHM, LM1, and MC1 populations. These mode-shifts are deviation from mutation-drift equilibrium and indicate recent bottlenecks.
+The results of our Barrier analysis shows that the first Barrier present in the analysis is between population 6(LCN) with populations 3(CON), 10(MC1), 12(MC3), 7(LM1), 8(LM2), and 5(FHM). If placed on a map, we may be able to find natural or artificial barriers to gene flow such as mountains, rivers, cities, etc.
 
 # **References**
 
@@ -70,7 +79,3 @@ Finally, the software identified a mode-shift in the BCB, BLU, CCC, DRP, KAN, LL
 <a name="myfootnote4">[6]</a>: Peakall, R. and P.E. Smouse. 2012. GenAlEx 6.5: Genetic analysis in Excel. Population genetic software for teaching and research–an update. Bioinformatics 28:2537.
 
 <a name="myfootnote5">[7]</a>: RStudio Team. 2020. RStudio: Integrated Development for R. RStudio, PBC, Boston, MA URL http://www.rstudio.com/.
-
-
-<a name="myfootnote6">[8]</a>:
-<a name="myfootnote7">[9]</a>:
