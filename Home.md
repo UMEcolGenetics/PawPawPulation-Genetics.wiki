@@ -21,9 +21,9 @@ If you spot any issues please raise an issue in the GitHub repository of the ana
 
 ***
 
-[[1]](#myfootnote1) Wyatt, G. E., Hamrick, J. L., & Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and evolution, 11(16), 11515–11532. https://doi.org/10.1002/ece3.7944
+[[1]](#myfootnote1) Wyatt, G.E., Hamrick, J.L., and Trapnell, D.W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. _Ecology and Evolution_, 11(16): 11515–11532. https://doi.org/10.1002/ece3.7944.
 
-[[2]](#myfootnote2) Trapnell, D. W., Wyatt, G. E., and Hamrick, J. L. (2021). Asimina triloba genetic data. Dryad. https://doi.org/https://doi.org/10.5061/dryad.5x69p8d3g 
+[[2]](#myfootnote2) Trapnell, D. W., Wyatt, G. E., and Hamrick, J. L. (2021). _Asimina triloba_ genetic data. _Dryad_. https://doi.org/10.5061/dryad.5x69p8d3g.
 ***
 
 ![](https://gotigersgo.com/images/2020/5/19/MS2_2984.jpeg)
