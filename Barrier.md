@@ -66,16 +66,16 @@ The results of our Barrier analysis shows that the first Barrier present in the 
 
 # **References**
 
-<a name="myfootnote1">[1]</a>: Manni, F., E. Guérard, and E. Heyer. 2004. Geographic patterns of (genetic, morphologic, linguistic) variation: How barriers can be detected by using Monmonier’s algorithm. Human Biol. 76: 173–190.
+<a name="myfootnote1">[1]</a>: Manni, F., Guérard, E., and Heyer, E. (2004). Geographic patterns of (genetic, morphologic, linguistic) variation: How barriers can be detected by using Monmonier’s algorithm. _Human Biol_, 76: 173–190.
 
-<a name="myfootnote2">[2]</a>: Monmonier, M.S. 1973. Maximum-Difference barriers: An alternative numerical regionalization method. Geogr. Analysis 5:245–261.
+<a name="myfootnote2">[2]</a>: Monmonier, M.S. (1973). Maximum-Difference barriers: An alternative numerical regionalization method. _Geogr. Analysis_, 5: 245–261.
 
-<a name="myfootnote3">[3]</a>: Wyatt, G. E., Hamrick, J. L., and Trapnell, D. W. 2021. The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and Evolution 11(16):11515–11532. https://doi.org/10.1002/ece3.7944
+<a name="myfootnote3">[3]</a>: Wyatt, G.E., Hamrick, J.L., and Trapnell, D.W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. _Ecology and Evolution_, 11(16): 11515–11532. https://doi.org/10.1002/ece3.7944.
 
-<a name="myfootnote4">[4]</a>: https://doi.org/10.5061/dryad.5x69p8d3g
+<a name="myfootnote4">[4]</a>: https://doi.org/10.5061/dryad.5x69p8d3g.
 
-<a name="myfootnote4">[5]</a>: Peakall, R. and P.E. Smouse. 2006. GenAlEx 6: Genetic analysis in Excel. Population genetic software for teaching and research. Molec. Ecol. Notes 6:288–295.
+<a name="myfootnote4">[5]</a>: Peakall, R. & Smouse, P.E. (2006). GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. _Molecular Ecology Notes_, 6: 288-295. https://doi.org/10.1111/j.1471-8286.2005.01155.x.
 
-<a name="myfootnote4">[6]</a>: Peakall, R. and P.E. Smouse. 2012. GenAlEx 6.5: Genetic analysis in Excel. Population genetic software for teaching and research–an update. Bioinformatics 28:2537.
+<a name="myfootnote4">[6]</a>: Peakall, R. & Smouse, P.E. (2012). GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research--an update. _Bioinformatics_ (Oxford, England), 28(19), 2537–2539. https://doi.org/10.1093/bioinformatics/bts460.
 
-<a name="myfootnote5">[7]</a>: RStudio Team. 2020. RStudio: Integrated Development for R. RStudio, PBC, Boston, MA URL http://www.rstudio.com/.
+<a name="myfootnote5">[7]</a>: RStudio Team. (2020). RStudio: Integrated Development for R. RStudio, PBC, Boston, MA. http://www.rstudio.com/.
