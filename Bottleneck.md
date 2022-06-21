@@ -34,16 +34,16 @@ Finally, the software identified a mode-shift in the BCB, BLU, CCC, DRP, KAN, LL
 
 # **References**
 
-<a name="myfootnote1">[1]</a>: Piry, S., Luikart, G., and Cornuet, J. -M. 1999. BOTTLENECK: a computer program for detecting recent reductions in the effective population size using allele frequency data. _Journal of Heredity_ 90(4): 502-503. https://doi.org/10.1093/jhered/90.4.502
+<a name="myfootnote1">[1]</a>: Piry, S., Luikart, G., and Cornuet, J.-M. (1999). BOTTLENECK: a computer program for detecting recent reductions in the effective population size using allele frequency data. _Journal of Heredity_, 90(4): 502-503. https://doi.org/10.1093/jhered/90.4.502.
 
-<a name="myfootnote2">[2]</a>: Luikart, G., and Cornuet, J. -M. 1998. Empirical evaluation of a test for identifying recently bottlenecked populations from allele frequency data. _Conservation Biology_ 12(1): 228-237. https://www.jstor.org/stable/2387479
+<a name="myfootnote2">[2]</a>: Luikart, G., & Cornuet, J.-M. (1998). Empirical evaluation of a test for identifying recently bottlenecked populations from allele frequency data. _Conservation Biology_, 12(1): 228-237. https://www.jstor.org/stable/2387479.
 
-<a name="myfootnote3">[3]</a>: Putman, A. I., and Carbone, I. 2014. Challenges in analysis and interpretation of microsatellite data for population genetic studies. _Ecology and Evolution_ 4(22): 4399-4428. https://doi.org/10.1002/ece3.1305
+<a name="myfootnote3">[3]</a>: Putman, A. I., & Carbone, I. (2014). Challenges in analysis and interpretation of microsatellite data for population genetic studies. _Ecology and Evolution_, 4(22): 4399-4428. https://doi.org/10.1002/ece3.1305.
 
-<a name="myfootnote4">[4]</a>: Cornuet, J. -M, and Luikart, G. 1996. Description and power analysis of two tests for detecting recent population bottlenecks from allele frequency data. _Genetics_ 144(4): 2001-2014. https://doi.org/10.1093/genetics/144.4.2001
+<a name="myfootnote4">[4]</a>: Cornuet, J.-M, & Luikart, G. (1996). Description and power analysis of two tests for detecting recent population bottlenecks from allele frequency data. _Genetics_, 144(4): 2001-2014. https://doi.org/10.1093/genetics/144.4.2001.
 
-<a name="myfootnote5">[5]</a>: Luikart, G., Allendorf, F. W., Cornuet, J. -M., and Sherwin, W. B. 1998. Distortion of allele frequency distributions provides a test for recent population bottlenecks. _Journal of Heredity_ 89(3): 238-247. https://doi.org/10.1093/jhered/89.3.238
+<a name="myfootnote5">[5]</a>: Luikart, G., Allendorf, F. W., Cornuet, J.-M., and Sherwin, W. B. (1998). Distortion of allele frequency distributions provides a test for recent population bottlenecks. _Journal of Heredity_, 89(3): 238-247. https://doi.org/10.1093/jhered/89.3.238.
 
-<a name="myfootnote6">[6]</a>: Wyatt, G. E., Hamrick, J. L., and Trapnell, D. W. 2021. The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. _Ecology and Evolution_ 11(16): 11515-11532. https://doi.org/10.1002/ece3.7944
+<a name="myfootnote6">[6]</a>: Wyatt, G. E., Hamrick, J. L., and Trapnell, D. W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. _Ecology and Evolution_, 11(16): 11515-11532. https://doi.org/10.1002/ece3.7944.
 
-<a name="myfootnote7">[7]</a>: Peakall, R., and Smouse, P. E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research—an update. _Bioinformatics_ 28(19): 2537-2539. https://doi.org/10.1093/bioinformatics/bts460
+<a name="myfootnote7">[7]</a>: Peakall, R. & Smouse, P.E. (2012). GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research--an update. _Bioinformatics_ (Oxford, England), 28(19), 2537–2539. https://doi.org/10.1093/bioinformatics/bts460.
