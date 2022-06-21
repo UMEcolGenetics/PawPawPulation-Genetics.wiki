@@ -80,4 +80,4 @@ Once you have submitted your data, Genepop will return a file with results calcu
 
 # **Additional Resources**
 
-Nei M., Roychoudhury A. K. 1974. Sampling variances of heterozygosity and genetic distance. Genetics 76: 379–390.
+Nei M. & Roychoudhury A.K. (1974). Sampling variances of heterozygosity and genetic distance. _Genetics_, 76: 379–390.
