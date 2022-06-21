@@ -242,32 +242,32 @@ Rousset, F. 2008. Genepop'007: a complete reimplementation of the Genepop softwa
 
 
 # **References**
-<a name="myfootnote1">[1]</a>: Slatkin M. Linkage disequilibrium--understanding the evolutionary past and mapping the medical future. Nat Rev Genet. 2008 Jun;9(6):477-85. doi: 10.1038/nrg2361. PMID: 18427557; PMCID: PMC5124487.
+<a name="myfootnote1">[1]</a>: Slatkin M. (2008). Linkage disequilibrium--understanding the evolutionary past and mapping the medical future. _Nat Rev Genet_, 9(6):477-85. https://doi.org/10.1038/nrg2361.
 
-<a name="myfootnote2">[2]</a>: Mueller, J. C. 2004. Linkage disequilibrium for different scales and applications. Briefings in Bioinformatics 5(4):355–364. https://doi.org/10.1093/bib/5.4.355 
+<a name="myfootnote1">[2]</a>: Mueller, J.C. (2004). Linkage disequilibrium for different scales and applications. _Briefings in Bioinformatics_, 5(4): 355–364. https://doi.org/10.1093/bib/5.4.355.
 
-<a name="myfootnote3">[3]</a>: de Meeûs, T., and Balloux, F. 2004. Clonal reproduction and linkage disequilibrium in diploids: A simulation study. Infection, Genetics and Evolution 4(4):345–351. https://doi.org/10.1016/j.meegid.2004.05.002 
+<a name="myfootnote1">[3]</a>: de Meeûs, T., and Balloux, F. (2004). Clonal reproduction and linkage disequilibrium in diploids: A simulation study. _Infection, Genetics and Evolution_, 4(4): 345–351. https://doi.org/10.1016/j.meegid.2004.05.002.
 
-<a name="myfootnote4">[4]</a>: Kamvar, Z. N., Brooks, J. C., and Grünwald, N. J. 2015. Novel R tools for analysis of genome-wide population genetic data with emphasis on clonality. Frontiers in Genetics 6:208. https://doi.org/10.3389/fgene.2015.00208 
+<a name="myfootnote1">[4]</a>: Kamvar, Z.N., Brooks, J.C., and Grünwald, N.J. (2015). Novel R tools for analysis of genome-wide population genetic data with emphasis on clonality. _Frontiers in Genetics_, 6: 208. https://doi.org/10.3389/fgene.2015.00208.
 
-<a name="myfootnote5">[5]</a>: Kamvar, Z. N., Tabima, J. F., and Grünwald, N. J. 2014. _Poppr_: An R package for genetic analysis of populations with clonal, partially clonal, and/or sexual reproduction. PeerJ 2:e281. https://doi.org/10.7717/peerj.281 
+<a name="myfootnote1">[5]</a>: Kamvar, Z.N., Tabima, J.F., and Grünwald, N.J. (2014). Poppr: An R package for genetic analysis of populations with clonal, partially clonal, and/or sexual reproduction. _PeerJ_, 2:e281. https://doi.org/10.7717/peerj.281.
 
-<a name="myfootnote6">[6]</a>: Raymond, M., and Rousset, F. 1995. An Exact Test for Population Differentiation. Evolution 49(6):1280–1283.
+<a name="myfootnote1">[6]</a>: Raymond, M., & Rousset, F. (1995). An Exact Test for Population Differentiation. _Evolution_, 49(6): 1280–1283.
 
-<a name="myfootnote7">[7]</a>: Rousset, F. 2008. GENEPOP’007: A complete re-implementation of the GENEPOP software for Windows and Linux. Molecular Ecology Resources 8:103–106. https://doi.org/10.1111/j.1471-8286.2007.01931.x 
+<a name="myfootnote1">[7]</a>: Rousset, F. (2008). GENEPOP’007: A complete re-implementation of the GENEPOP software for Windows and Linux. _Molecular Ecology Resources_, 8: 103–106. https://doi.org/10.1111/j.1471-8286.2007.01931.x.
 
-<a name="myfootnote8">[8]</a>: Wyatt, G. E., Hamrick, J. L., and Trapnell, D. W. 2021. The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. Ecology and Evolution 11(16):11515–11532. https://doi.org/10.1002/ece3.7944
+<a name="myfootnote1">[8]</a>: Wyatt, G.E., Hamrick, J.L., and Trapnell, D.W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. _Ecology and Evolution_, 11(16): 11515–11532. https://doi.org/10.1002/ece3.7944.
 
-<a name="myfootnote9">[9]</a>: Brown, A. H. D., Feldman, M. W., and Nevo, E. 1980. Multilocus Structure of Natural Populations of Hordeum spontaneum. Genetics 96(2):523–536. https://doi.org/10.1093/genetics/96.2.523 
+<a name="myfootnote1">[9]</a>: Brown, A.H.D., Feldman, M.W., and Nevo, E. (1980). Multilocus Structure of Natural Populations of Hordeum spontaneum. _Genetics_, 96(2): 523–536. https://doi.org/10.1093/genetics/96.2.523.
 
-<a name="myfootnote10">[10]</a>: Agapow, P.-M., and Burt, A. 2001. Indices of multilocus linkage disequilibrium. Molecular Ecology Notes 1(1–2):101–102. https://doi.org/10.1046/j.1471-8278.2000.00014.x 
+<a name="myfootnote1">[10]</a>: Agapow, P.-M., & Burt, A. (2001). Indices of multilocus linkage disequilibrium. _Molecular Ecology Notes_, 1(1–2): 101–102. https://doi.org/10.1046/j.1471-8278.2000.00014.x.
 
-<a name="myfootnote11">[11]</a>: Lott, T. J., Frade, J. P., and Lockhart, S. R. 2010. Multilocus sequence type analysis reveals both clonality and recombination in populations of _Candida glabrata_ bloodstream isolates from U.S. surveillance studies. Eukaryotic Cell 9(4):619–625. https://doi.org/10.1128/EC.00002-10 
+<a name="myfootnote1">[11]</a>: Lott, T.J., Frade, J.P., and Lockhart, S.R. (2010). Multilocus sequence type analysis reveals both clonality and recombination in populations of _Candida glabrata_ bloodstream isolates from U.S. surveillance studies. _Eukaryotic Cell_, 9(4): 619–625. https://doi.org/10.1128/EC.00002-10.
 
-<a name="myfootnote12">[12]</a>: Moore, E. R., Siniscalchi, C. M., and Mandel, J. R. 2021. Reevaluating Genetic Diversity and Structure of _Helianthus verticillatus_ (Asteraceae) after the Discovery of New Populations. Castanea 86(2):196–213.
+<a name="myfootnote1">[12]</a>: Moore, E.R., Siniscalchi, C.M., and Mandel, J.R. (2021). Reevaluating Genetic Diversity and Structure of _Helianthus verticillatus_ (Asteraceae) after the Discovery of New Populations. _Castanea_, 86(2): 196–213.
 
-<a name="myfootnote13">[13]</a>: Bentley, K. E., and Mauricio, R. 2016. High degree of clonal reproduction and lack of large-scale geographic patterning mark the introduced range of the invasive vine, kudzu (_Pueraria montana_ var. _lobata_), in North America. American Journal of Botany 103(8):1499–1507. https://doi.org/10.3732/ajb.1500434 
+<a name="myfootnote1">[13]</a>: Bentley, K.E., & Mauricio, R. (2016). High degree of clonal reproduction and lack of large-scale geographic patterning mark the introduced range of the invasive vine, kudzu (_Pueraria montana_ var. _lobata_), in North America. _American Journal of Botany_, 103(8): 1499–1507. https://doi.org/10.3732/ajb.1500434.
 
-<a name="myfootnote14">[14]</a>: Peakall, R., and Smouse, P. E. 2006. GENALEX 6: Genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes 6(1):288–295. https://doi.org/10.1111/j.1471-8286.2005.01155.x 
+<a name="myfootnote1">[14]</a>: Peakall, R. & Smouse, P.E. (2006). GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. _Molecular Ecology Notes_, 6: 288-295. https://doi.org/10.1111/j.1471-8286.2005.01155.x.
 
-<a name="myfootnote15">[15]</a>:Peakall, R., and Smouse, P. E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research–an update. Bioinformatics 28(19):2537-2539.
+<a name="myfootnote1">[15]</a>: Peakall, R. & Smouse, P.E. (2012). GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research--an update. _Bioinformatics_ (Oxford, England), 28(19), 2537–2539. https://doi.org/10.1093/bioinformatics/bts460.
