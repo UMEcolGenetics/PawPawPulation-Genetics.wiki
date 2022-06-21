@@ -123,26 +123,27 @@ The above statistics are useful for identifying deviations from HWE and identify
 
 # **References**
 
-<a name="myfootnote1">[1]</a>: Edwards, A. W. F. 2008. G. H. Hardy (1908) and hardy–weinberg equilibrium. Genetics 179, 1143–1150. https://doi.org/10.1534/genetics.104.92940
+<a name="myfootnote1">[1]</a>: Edwards, A.W.F. (2008). G. H. Hardy (1908) and Hardy–Weinberg Equilibrium. _Genetics_, 179: 1143–1150. https://doi.org/10.1534/genetics.104.92940.
 
-<a name="myfootnote2">[2]</a>: Graffelman, J., Jain, D., and Weir, B. 2017. A genome-wide study of Hardy–Weinberg equilibrium with next generation sequence data. Hum. Genet. 136, 727–741. https://doi.org/10.1007/s00439-017-1786-7
+<a name="myfootnote2">[2]</a>: Graffelman, J., Jain, D., and Weir, B. (2017). A genome-wide study of Hardy–Weinberg equilibrium with next generation sequence data. _Hum. Genet._, 136: 727–741. https://doi.org/10.1007/s00439-017-1786-7.
 
-<a name="myfootnote3">[3]</a>: Hardy, G. H. July 1908. Mendelian Proportions in a Mixed Population. Science. 28(706), 49–50. 
+<a name="myfootnote3">[3]</a>: Hardy, G.H. (1908). Mendelian Proportions in a Mixed Population. _Science_, 28(706): 49–50.
 
-<a name="myfootnote4">[4]</a>: Weinberg, W. 1908. "Über den Nachweis der Vererbung beim Menschen". Jahreshefte des Vereins für vaterländische Naturkunde in Württemberg. 64: 368–382.
+<a name="myfootnote4">[4]</a>: Weinberg, W. (1908). Über den Nachweis der Vererbung beim Menschen. _Jahreshefte des Vereins für vaterländische Naturkunde in Württemberg_, 64: 368–382.
 
-<a name="myfootnote5">[5]</a>: Peakall, R. and Smouse P.E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research-an update. Bioinformatics 28(19), 2537-2539.
+<a name="myfootnote5">[5]</a>: Peakall, R. & Smouse, P.E. (2012). GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research--an update. _Bioinformatics_ (Oxford, England), 28(19), 2537–2539. https://doi.org/10.1093/bioinformatics/bts460.
 
-<a name="myfootnote6">[6]</a>: Wright, S. 1965. The Interpretation of Population Structure by F-Statistics with Special Regard to Systems of Mating. Evolution, 19(3), 395–420. https://doi.org/10.2307/2406450
+<a name="myfootnote6">[6]</a>: Wright, S. (1965). The Interpretation of Population Structure by F-Statistics with Special Regard to Systems of Mating. _Evolution_, 19(3): 395–420. https://doi.org/10.2307/2406450.
 
-<a name="myfootnote7">[7]</a>: Peakall, R. and Smouse P.E. 2006. GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. Molecular Ecology Notes. 6(1), 288-295. https://doi.org/10.1111/j.1471-8286.2005.01155.x
+<a name="myfootnote7">[7]</a>: Peakall, R. & Smouse, P.E. (2006). GENALEX 6: genetic analysis in Excel. Population genetic software for teaching and research. _Molecular Ecology Notes_, 6: 288-295. https://doi.org/10.1111/j.1471-8286.2005.01155.x.
 
 
 
 
 # **Additional Resources**
 
-Nei M. 1973. Analysis of gene diversity in subdivided populations. Proc. Natl. Acad. Sci. USA 70: 3321–3323. 
+Nei M. (1973). Analysis of gene diversity in subdivided populations. _Proc. Natl. Acad. Sci. USA_, 70: 3321–3323.
 
-Nei M., Roychoudhury A. K. 1974. Sampling variances of heterozygosity and genetic distance. Genetics 76: 379–390.
+
+Nei M., Roychoudhury, A.K. (1974). Sampling variances of heterozygosity and genetic distance. _Genetics_, 76: 379–390.
 
