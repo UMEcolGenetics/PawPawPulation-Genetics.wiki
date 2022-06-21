@@ -150,16 +150,16 @@ We can infer from this result that pawpaw populations in the United States form 
 
 # **References**
 
-<a name="myfootnote1">[1]</a>: Pritchard, J. K., Stephens, M., and Donnelly, P. 2000. Inference of population structure using multilocus genotype data. _Genetics_ 155(2): 945-959. https://doi.org/10.1093/genetics/155.2.945
+<a name="myfootnote1">[1]</a>: Pritchard, J.K., Stephens, M., and Donnelly, P. (2000). Inference of population structure using multilocus genotype data. _Genetics_, 155(2): 945-959. https://doi.org/10.1093/genetics/155.2.945.
 
-<a name="myfootnote2">[2]</a>: Wyatt, G. E., Hamrick, J. L., and Trapnell, D. W. 2021. The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. _Ecology and Evolution_ 11(16): 11515-11532. https://doi.org/10.1002/ece3.7944
+<a name="myfootnote2">[2]</a>: Wyatt, G.E., Hamrick, J.L., and Trapnell, D.W. (2021). The role of anthropogenic dispersal in shaping the distribution and genetic composition of a widespread North American tree species. _Ecology and Evolution_, 11(16): 11515-11532. https://doi.org/10.1002/ece3.7944.
 
-<a name="myfootnote3">[3]</a>: Peakall, R., and Smouse, P. E. 2012. GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research—an update. _Bioinformatics_ 28(19): 2537-2539. https://doi.org/10.1093/bioinformatics/bts460
+<a name="myfootnote3">[3]</a>: Peakall, R. & Smouse, P.E. (2012). GenAlEx 6.5: genetic analysis in Excel. Population genetic software for teaching and research--an update. _Bioinformatics_ (Oxford, England), 28(19), 2537–2539. https://doi.org/10.1093/bioinformatics/bts460.
 
-<a name="myfootnote4">[4]</a>: Earl, D. A., and vonHoldt, B. M. 2012. STRUCTURE HARVESTER: a website and program for visualizing STRUCTURE output and implementing the Evanno method. _Conservation Genetics Resources_ 4: 359-361. https://doi.org/10.1007/s12686-011-9548-7
+<a name="myfootnote4">[4]</a>: Earl, D.A., & vonHoldt, B.M. (2012). STRUCTURE HARVESTER: a website and program for visualizing STRUCTURE output and implementing the Evanno method. _Conservation Genetics Resources_, 4: 359-361. https://doi.org/10.1007/s12686-011-9548-7.
 
-<a name="myfootnote5">[5]</a>: Evanno, G., Regnaut, S., and Goudet, J. 2005. Detecting the number of clusters of individuals using the software STRUCTURE: a simulation study. _Molecular Ecology_ 14(8): 2611-2620. https://doi.org/10.1111/j.1365-294X.2005.02553.x
+<a name="myfootnote5">[5]</a>: Evanno, G., Regnaut, S., and Goudet, J. (2005). Detecting the number of clusters of individuals using the software STRUCTURE: a simulation study. _Molecular Ecology_, 14(8): 2611-2620. https://doi.org/10.1111/j.1365-294X.2005.02553.x.
 
-<a name="myfootnote6">[6]</a>: Jakobsson, M., and Rosenberg, N. A. 2007. CLUMPP: a cluster matching and permutation program for dealing with label switching and multimodality in analysis of population structure. _Bioinformatics_ 14(8): 2611-2620. https://doi.org/10.1093/bioinformatics/btm233
+<a name="myfootnote6">[6]</a>: Jakobsson, M., & Rosenberg, N.A. (2007). CLUMPP: a cluster matching and permutation program for dealing with label switching and multimodality in analysis of population structure. _Bioinformatics_, 14(8): 2611-2620. https://doi.org/10.1093/bioinformatics/btm233.
 
-<a name="myfootnote7">[7]</a>: Rosenberg, N. A. 2004. DISTRUCT: a program for the graphical display of population structure. _Molecular Ecology Notes_ 4(1): 137-138. https://doi.org/10.1046/j.1471-8286.2003.00566.x
+<a name="myfootnote7">[7]</a>: Rosenberg, N.A. (2004). DISTRUCT: a program for the graphical display of population structure. _Molecular Ecology Notes_, 4(1): 137-138. https://doi.org/10.1046/j.1471-8286.2003.00566.x.
