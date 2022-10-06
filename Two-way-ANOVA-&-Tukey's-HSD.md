@@ -1,3 +1,5 @@
+_Created by: Erika R. Moore_
+
 # **Introduction to ANOVA**
 
 ANOVA (**AN**alysis **O**f **VA**riance) is a method used to test for significant differences between dependent variables (i.e., genetic diversity measures). The two-way ANOVA model allows both dependent and independent effects to be included as factors, meaning there is an increased chance of detecting differences<sup>[1,](#myfootnote1)</sup><sup>[2](#myfootnote2)</sup>. The results of a two-way ANOVA analysis are used as input for Tukey's honestly significant difference (HSD) test, which is why these analyses are both included in this wiki. 
