@@ -1,6 +1,6 @@
 # **Introduction to AMOVA**
 
-AMOVA (Analysis of MOlecular VAriance) is a method used to describe population differentiation using data generated via molecular markers<sup>[1](#myfootnote1)</sup>. This tutorial will focus on microsatellite data, however a number of different marker types can be used.
+AMOVA (**A**nalysis of **MO**lecular **VA**riance) is a method used to describe population differentiation using data generated via molecular markers<sup>[1](#myfootnote1)</sup>. This tutorial will focus on microsatellite data, however a number of different marker types can be used.
 
 AMOVA is a popular method to use for calculating F-statistics as it makes it possible to test for the presence of hierarchical population structure when your dataset has three or more populations<sup>[1](#myfootnote1)</sup>. Population and subpopulation hierarchy must be known previously, so if populations/other strata are not known before, then a clustering analysis (e.g., STRUCTURE) must be run prior to running the AMOVA<sup>[2](#myfootnote2)</sup>. This is not necessary if running a spatial AMOVA<sup>[3](#myfootnote3)</sup>, however for the analyses run in this tutorial, strata must be set before running. 
 
