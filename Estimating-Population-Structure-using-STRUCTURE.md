@@ -10,14 +10,14 @@ STRUCTURE is a freely available program used to investigate population structure
 
 We will perform our STRUCTURE analysis using a dataset of microsatellite genotypes obtained from multiple pawpaw (_Asimina triloba_) populations found across the United States. The original study that produced and analyzed this dataset can be found [here](https://doi.org/10.1002/ece3.7944)<sup>[2](#myfootnote2)</sup>. The microsatellite data is available on Dryad (https://doi.org/10.5061/dryad.5x69p8d3g).
 
-We have converted the original data into a format that is readable by the software package GenAlEx, which provides options for population genetic analyses within Microsoft Excel. The original paper describing the latest version of GenAlEx (v6.5) can be found [here](https://doi.org/10.1093/bioinformatics/bts460)<sup>[3](#myfootnote3)</sup>. We have made this reformatted data file available for this tutorial (see **_Asimina_triloba_GenAlEx.xlsx_** in example files).
+We have converted the original data into a format that is readable by the software package GenAlEx, which provides options for population genetic analyses within Microsoft Excel. The original paper describing the latest version of GenAlEx (v6.5) can be found [here](https://doi.org/10.1093/bioinformatics/bts460)<sup>[3](#myfootnote3)</sup>. We have made this reformatted data file available for this tutorial (see [Asimina_triloba_GenAlEx.xlsx](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/Asimina_triloba_GenAlEx.xlsx) in example files).
 
 One of the benefits of using GenAlEx is it ability to easily export data that is correctly formatted for input into other programs, such as STRUCTURE. This can be done by pressing the _Import-Export_ option within GenAlEx / Microsoft Excel, followed by _Export_, then _Structure_. In the Option section of the resulting pop-up window, select _Use Pop_, then press OK.
 
 ![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_1.png)
 ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_2.png)
 
-We have provided the resulting STRUCTURE input file for this tutorial (see **_Asimina_triloba_STRUCTURE_input.txt_** in example files).
+We have provided the resulting STRUCTURE input file for this tutorial (see [Asimina_triloba_STRUCTURE_input.txt](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/Asimina_triloba_STRUCTURE_input.txt) in example files).
 
 # **Running STRUCTURE**
 
@@ -27,7 +27,7 @@ Once you have downloaded and opened STRUCTURE, the first thing you will need to 
 
 ![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_3.png)
 
-In the third and fourth pop-up windows, there are further questions about the format of the input file. For the example data, there is a row of marker names, data is stored in a single line for each individual, there is an ID for each individual, and the putative population of original for each individual is included. You should also select the option for _USEPOPINFO selection flag_ (this is because we welected the _Use Pop_ option when exporting from GenAlEx).
+In the third and fourth pop-up windows, there are further questions about the format of the input file. For the example data, there is a row of marker names, data is stored in a single line for each individual, there is an ID for each individual, and the putative population of original for each individual is included. You should also select the option for _USEPOPINFO selection flag_ (this is because we selected the _Use Pop_ option when exporting from GenAlEx).
 
 ![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_4.png)
 ![(Figure 5)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_5.png)
@@ -44,7 +44,7 @@ Click Start, and STRUCTURE will begin running the analyses. When running STRUCTU
 
 # **Determining the true K**
 
-Once STRUCTURE has finished, we need to identify which degree of clustering (the value of K) that best fits our data. You will find a Results folder in the directory you specific for STRUCTURE output files. Compress this Results folder into a .zip file. We have provided a compressed Results file for you (see **_Asimina_triloba_STRUCTURE_Results.zip_** in example files). This .zip file will be used as input for a web-based program known as STRUCTURE HARVESTER.
+Once STRUCTURE has finished, we need to identify which degree of clustering (the value of K) that best fits our data. You will find a Results folder in the directory you specific for STRUCTURE output files. Compress this Results folder into a .zip file. We have provided a compressed Results file for you (see [Asimina_triloba_STRUCTURE_Results.zip](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/Asimina_triloba_STRUCTURE_Results.zip) in example files). This .zip file will be used as input for a web-based program known as STRUCTURE HARVESTER.
 
 STRUCTURE HARVESTER provides an easy way to visualize likelihood values across multiple values of K to find the number of genetic groups that best fit the data. The original paper describing STRUCTURE HARVESTER can be found [here](https://doi.org/10.1007/s12686-011-9548-7)<sup>[4](#myfootnote4)</sup>.
 
@@ -58,7 +58,7 @@ Now that we have identified K=2 as the value that best fits our data, we can dow
 
 ![(Figure 9)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/STRUCTURE/Screenshots/Screenshot_9.png)
 
-We have provided example outputs from STRUCTURE HARVESTER for this tutorial (see **_K2.indfile_** and **_K2.popfile_** in example files).
+We have provided example outputs from STRUCTURE HARVESTER for this tutorial (see [K2.indfile](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/K2.indfile) and [K2.popfile](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/K2.popfile) in example files).
 
 # **Cluster matching using CLUMPP**
 
@@ -78,19 +78,19 @@ Once you have downloaded CLUMPP, you will find a paramfile and a CLUMPP.exe with
 * C (int): Number of individuals/populations. This value has to refer to individuals is DATATYPE = 0, and to popualtions is DATATYPE = 1. In our pawpaw example, the number of individuals was 732 and the number of populations was 82.
 * R (int): Number of runs. In our tutorial, we used 5 runs for each K.
 
-An example paramfile has been provided for this tutorial (see **_paramfile_** in example files).
+An example paramfile has been provided for this tutorial (see [paramfile](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/paramfile) in example files).
 
 To run CLUMPP in Unix or MacOS, the program is executed by typing:
 ```
 ./CLUMPP paramfile
 ```
-In Windows, you can double-click the CLUMPP.exe file to run the program. The CLUMPP.exe must be in the same folder as the paramfile, indfile, and popfile. You will need to run CLUMPP twice, first for the indfile (DATATYPE = 0), and then for the popfile (DATATYPE = 1). We have provided example output files from CLUMPP for this tutorial (see **_K2_ind.outfile_** and **_K2_pop.outfile_** in example files).
+In Windows, you can double-click the CLUMPP.exe file to run the program. The CLUMPP.exe must be in the same folder as the paramfile, indfile, and popfile. You will need to run CLUMPP twice, first for the indfile (DATATYPE = 0), and then for the popfile (DATATYPE = 1). We have provided example output files from CLUMPP for this tutorial (see [K2_ind.outfile](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/K2_ind.outfile) and [K2_pop.outfile](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/K2_pop.outfile) in example files).
 
 # **Graphical display of STRUCTURE results**
 
 After running CLUMPP, we are ready to visualize our results using DISTRUCT. The original paper describing DISTRUCT can be found [here](https://doi.org/10.1046/j.1471-8286.2003.00566.x)<sup>[7](#myfootnote7)</sup>.
 
-Once you have downloaded DISTRUCT, you will find a drawparams files and several files to run DISTRUCT on different operating systems (e.g., distructLinux1.1, distructWindows1.1.exe, etc.). The drawparams file sets the parameters for running DISTRUCT. Copt drawparams and the correct DISTRUCT file to the directory containining your CLUMPP results. Then, you will need to edit the copied drawparams file so that the parameters align with your data. The main parameters in the drawparams file are explained below:
+Once you have downloaded DISTRUCT, you will find a drawparams files and several files to run DISTRUCT on different operating systems (e.g., distructLinux1.1, distructWindows1.1.exe, etc.). The drawparams file sets the parameters for running DISTRUCT. Copt drawparams and the correct DISTRUCT file to the directory containing your CLUMPP results. Then, you will need to edit the copied drawparams file so that the parameters align with your data. The main parameters in the drawparams file are explained below:
 
 * INFILE POPQ (string): Name of population input file.
 * INFILE INDIVQ (string): Name of individual input file. This file is required if PRINT INDIVS=1.
@@ -105,9 +105,9 @@ Once you have downloaded DISTRUCT, you will find a drawparams files and several 
 * PRINT LABEL BELOW (Boolean): 1 to print labels below the figure. If INFILE LABEL BELOW cannot be found, the default is to print the population codes.
 * PRINT SEP (Boolean): 1 to print black vertical lines to separate the results for different populations.
 
-An example drawparams file is available for this tutorial (see **_drawparams_** in example files).
+An example drawparams file is available for this tutorial (see [drawparams](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/drawparams) in example files).
 
-In this tutorial, we are interested in printing the population names above the figure. A file containing an ordered list of population names is available for this tutorial (see **_K2_pop_names.txt_** in example files).
+In this tutorial, we are interested in printing the population names above the figure. A file containing an ordered list of population names is available for this tutorial (see [K2_pop_names.txt](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/K2_pop_names.txt) in example files).
 
 There are additional parameters that can be altered to change the appearance of the resulting figure. The best values for these parameters will differ between analyses as the number of individuals and populations will differ.
 
@@ -123,7 +123,7 @@ In Windows, you can double-click on distructWindows1.1.exe to run DISTRUCT. The 
 
 For many researchers, it is not enough to produce the final STRUCTURE bar chart. It is more useful to plot this data on a map to show the geographical patterns of popualtion structure. Below, we provide a method of plotting the STRUCTURE results for the example pawpaw data onto a partial map of the United States. This method requires the program [R](https://www.r-project.org/).
 
-To plot your results on a map, you will need geographic coordinates for each population. You will also need to extract the membership coefficients for each population from your CLUMPP output. Example files are included for this tutorial (see **_Asimina_triloba_coords.csv_** and **_Asimina_triloba_admix_proportions.csv_** in example files).
+To plot your results on a map, you will need geographic coordinates for each population. You will also need to extract the membership coefficients for each population from your CLUMPP output. Example files are included for this tutorial (see [Asimina_triloba_coords.csv](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/Asimina_triloba_coords.csv) and [Asimina_triloba_admix_proportions.csv](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/STRUCTURE/Example%20Files/Asimina_triloba_admix_proportions.csv) in example files).
 
 ```
 library(maps); library(usmap); library(plotrix); library(ggplot2); library(scatterpie); library(rgdal)
