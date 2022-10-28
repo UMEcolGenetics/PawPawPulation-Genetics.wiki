@@ -7,7 +7,7 @@ Tukey's HSD test determines which means among a set of means differ from the oth
 
 This tutorial will show you how to do a two-way ANOVA and Tukey's HSD analysis on the combined pawapaw data using GenAlEx<sup>[4,](#myfootnote4)</sup><sup>[5](#myfootnote5)</sup> in Excel and JMP Pro 15 (SAS Institute, Cary, North Carolina). Excel/GenAlEx are free softwares available to download ([_GenAlEx download_](https://biology-assets.anu.edu.au/GenAlEx/Download.html)). JMP Pro 15 is not free, though many universities and institutions have purchased access to it. If you are faculty, student, or staff at a university, ask someone in your department if they know about how to gain access.
 
-For the purposes of this tutorial, genetic diversity measures generated from microsatellite data will be used; however, a number of different marker types can be used.
+For the purposes of this tutorial, genetic diversity measures generated from microsatellite data will be used; however, a number of different marker types can be used. The excel sheet that was used for this study can be found [here](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/ANOVA-TukeysHSD/Asimina_triloba_GenAlEx_combined_Tukey.xlsx) and is called 'Asimina_triloba_GenAlEx_combined_Tukey.xlsx'.
  
 # **Transforming dataset**
 The input data for JMP contains columns for locus number, population, and any genetic diversity statistics that are of interest to you. Generating this data table will require some modifications from the output of GenAlEx to create a data table similar to this:
