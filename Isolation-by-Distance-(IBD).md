@@ -13,10 +13,10 @@ We will be using R and the following packages:
 
 ## **Population Genetic Differentiation**
 
-Genetic differentiation between populations can be evaluated using fixation indices. Commonly used in studies of population genetics and genetic structure, fixation indices arose as an effort to quantify the inbreeding effect of population subdivision<sup>[2](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>. 
+Genetic differentiation between populations can be evaluated using fixation indices. Commonly used in studies of population genetics and genetic structure, fixation indices arose as an effort to quantify the inbreeding effect of population subdivision<sup>[2,](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>. 
 
 Wright’s original FST index assessed differentiation at a single genetic locus, based on the formula (HT – HS)/HT, where HT is the average heterozygosity across the whole population of interest and HS is the average heterozygosity within the subpopulation of interest. 
-Fixation index values range from 0, indicating groups have no genetic divergence, to 1, indicating that groups are completely dissimilar, with fixed alternative alleles in either subpopulation<sup>[3](#myfootnote3)</sup>. Though meaningful interpretation of FST values vary by taxa, values between 0-0.05 may be interpreted indicating as non-negligible but little differentiation, values between 0.05-0.15 may indicate moderate genetic differentiation, 0.15-0.25 great genetic differentiation, and values above 0.25 very great differentiation<sup>[4](#myfootnote4)</sup>. Negative FST values would then arise if average heterozygosity within a subpopulation is higher than within the population as a whole, which are generally advised to be treated as 0 values<sup>[5](#myfootnote5)</sup><sup>[6](#myfootnote6)</sup>.  
+Fixation index values range from 0, indicating groups have no genetic divergence, to 1, indicating that groups are completely dissimilar, with fixed alternative alleles in either subpopulation<sup>[3](#myfootnote3)</sup>. Though meaningful interpretation of FST values vary by taxa, values between 0-0.05 may be interpreted indicating as non-negligible but little differentiation, values between 0.05-0.15 may indicate moderate genetic differentiation, 0.15-0.25 great genetic differentiation, and values above 0.25 very great differentiation<sup>[4](#myfootnote4)</sup>. Negative FST values would then arise if average heterozygosity within a subpopulation is higher than within the population as a whole, which are generally advised to be treated as 0 values<sup>[5,](#myfootnote5)</sup><sup>[6](#myfootnote6)</sup>.  
 Nei’s analog, referred to as either Nei’s 1973<sup>[7](#myfootnote7)</sup> FST or GST, or Nei’s genetic distance, d, extended Wright’s single-locus index to an analysis across multiple loci by using the weighted average diversity of all loci under consideration. As such, Nei’s genetic distance measures the proportion of genetic diversity across a population that can be found within subpopulations. Later modifications in Nei’s 1987<sup>[8](#myfootnote8)</sup> pairwise FST also allowed for comparisons between subpopulations within a larger population.  
  
 ## **Isolation by Distance (IBD)**
@@ -51,7 +51,7 @@ library(hierfstat)
 library(vegan)
 ```
 ## **Input Data & Formatting**
-For the steps below, the pawpaw data has been formatted into a csv (comma-separated values) file. You could also use an Excel sheet. The first column contains population IDs and the subsequent columns contain the multi-locus genotypes. Here is a snapshot of what it looks like in Excel:
+For the steps below, the pawpaw data has been formatted into a csv (comma-separated values) file. You could also use an Excel sheet, similar to [pawpaw_hierfstat.xlsx](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/IBD/pawpaw_hierfstat.xlsx). The first column contains population IDs and the subsequent columns contain the multi-locus genotypes. Here is a snapshot of what it looks like in Excel:
 
 > ![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/IBD/wiki_images/fst_input.png)
 
