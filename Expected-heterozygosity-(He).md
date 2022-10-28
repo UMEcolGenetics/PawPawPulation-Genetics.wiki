@@ -16,21 +16,21 @@ To calculated gene diversity over several loci, the following formula may be use
 where the first summation is for the _l<sup>th</sup>_ of _m_ loci<sup>[1](#myfootnote1)</sup>.
 
 
-When interpreting and comparing observed values for heterozygosity to calculated values for H<sub>e</sub>, it is important to recall that for a population to be in Hardy-Weinberg equilibrium, the following assumptions are made: <sup>[2](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>
+When interpreting and comparing observed values for heterozygosity to calculated values for H<sub>e</sub>, it is important to recall that for a population to be in Hardy-Weinberg equilibrium, the following assumptions are made: <sup>[2,](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>
 1. no mutation
 2. no migration
 3. no selection
 4. random mating
 5. infinite population size
 
-Genotype frequencies are expected to remain constant and the population is said to be at Hardy–Weinberg equilibrium when after a generation of random mating there is no change in the values of p<sup>2</sup>, 2pq, and q<sup>2</sup>. When one of the above assumptions is violated, deviations from Hardy–Weinberg equilibrium will be observed<sup>[2](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>. 
+Genotype frequencies are expected to remain constant and the population is said to be at Hardy–Weinberg equilibrium when after a generation of random mating there is no change in the values of p<sup>2</sup>, 2pq, and q<sup>2</sup>. When one of the above assumptions is violated, deviations from Hardy–Weinberg equilibrium will be observed<sup>[2,](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>. 
 
 
 # **Calculating H<sub>e</sub> using Genepop On The Web**
 
-One option for calculating H<sub>e</sub> is using the software Genepop On The Web<sup>[4](#myfootnote4)</sup><sup>[5](#myfootnote5)</sup>, which can be accessed at https://genepop.curtin.edu.au/.
+One option for calculating H<sub>e</sub> is using the software Genepop On The Web<sup>[4,](#myfootnote4)</sup><sup>[5](#myfootnote5)</sup>, which can be accessed at https://genepop.curtin.edu.au/.
 
-In order to utilize this software, your data must be in text file format (.txt), which can be done if needed via the GenAlEx plugin for excel<sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. GenAlEx offers the option to export your data in a number of different file formats, and selecting the option for Genepop will convert your data file to text file format. 
+In order to utilize this software, your data must be in text file format (.txt), which can be done if needed via the GenAlEx plugin for excel<sup>[6,](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. GenAlEx offers the option to export your data in a number of different file formats, and selecting the option for Genepop will convert your data file to text file format. 
 
 Once your data is properly formatted (e.g., [genepop.txt](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Expected%20Heterozygosity/genepop.txt)), follow the link above to the Genepop website. In order to calculate He, you will select option 5: Allele frequencies, etc. Be sure to select the appropriate ploidy level for your data set, which in the case of our sample dataset would be diploid. 
 
