@@ -14,7 +14,7 @@ The R package _poppr_ can be used to generate an AMOVA, and requires that a dist
 
 ## **Step 1: Data formatting/loading required packages**
 
-To begin, your data must be properly formatted and saved as a .csv file for import into R
+To begin, your data must be properly formatted and saved as a .csv file for import into R. The dataset we used can be found [here](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/AMOVA/pawpawpartial.csv) and is called 'pawpawpartial.csv'.
 
 ![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/AMOVA/wiki_images/pawpawpartialimage.png)
 
@@ -107,7 +107,7 @@ Here the cutoff is set for 5% of missing data, however this value may need adjus
 
 ## **Step 1: File Formatting**
 
-AMOVA can be performed in GenAlEx via Excel<sup>[6](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. In order to do this, your data must be properly formatted. The first line of your data frame should list (in this order) number of loci, number of individuals, number of populations, and then individual counts for each population. 
+AMOVA can be performed in GenAlEx via Excel<sup>[6,](#myfootnote6)</sup><sup>[7](#myfootnote7)</sup>. In order to do this, your data must be properly formatted. The first line of your data frame should list (in this order) number of loci, number of individuals, number of populations, and then individual counts for each population. 
 If these measures are not correctly specified, your results will be inaccurate, so it is important to take care when formatting your file for GenAlEx. 
 
 The second line of your file should start with a title for your dataframe. After two empty spaces, you can list the population names here, however this is not necessary for this file since there is a column for Population. 
