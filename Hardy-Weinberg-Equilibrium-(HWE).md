@@ -1,13 +1,13 @@
 # **What is Hardy-Weinberg Equilibrium?**
 
-The Hardy-Weinberg Equilibrium (HWE) is fundamental to populations genetics, and states that in the absence of influence by outside forces, genotype frequencies in a population will remain unchanged between generations<sup>[1](#myfootnote1)</sup>. HWE is best explained in the context of a biallelic locus where the frequencies of two alleles 'A' and 'a' correspond to p and q. In the case of this locus, there are three possible genotypes AA, Aa, and aa <sup>[2](#myfootnote2)</sup>. According to the HWE, the frequencies of AA, Aa, and aa (represented as p<sup>2</sup>+2pq+q<sup>2</sup>=1) should not change in a population without the influence of outside factors. Specifically, HWE makes five assumptions about a population: <sup>[3](#myfootnote3)</sup><sup>[4](#myfootnote4)</sup>
+The Hardy-Weinberg Equilibrium (HWE) is fundamental to populations genetics, and states that in the absence of influence by outside forces, genotype frequencies in a population will remain unchanged between generations<sup>[1](#myfootnote1)</sup>. HWE is best explained in the context of a biallelic locus where the frequencies of two alleles 'A' and 'a' correspond to p and q. In the case of this locus, there are three possible genotypes AA, Aa, and aa <sup>[2](#myfootnote2)</sup>. According to the HWE, the frequencies of AA, Aa, and aa (represented as p<sup>2</sup>+2pq+q<sup>2</sup>=1) should not change in a population without the influence of outside factors. Specifically, HWE makes five assumptions about a population: <sup>[3,](#myfootnote3)</sup><sup>[4](#myfootnote4)</sup>
 1. no mutation
 2. no migration
 3. no selection
 4. random mating
 5. infinite population size
 
-When one of the above assumptions is violated, deviations from Hardy–Weinberg equilibrium will be observed <sup>[3](#myfootnote3)</sup><sup>[4](#myfootnote4)</sup>.
+When one of the above assumptions is violated, deviations from Hardy–Weinberg equilibrium will be observed <sup>[3,](#myfootnote3)</sup><sup>[4](#myfootnote4)</sup>.
 
 This principle has become an instrumental part of population genetics and is used to identify genetic structure in populations and instances of non-random mating.
 
@@ -26,7 +26,7 @@ The Fixation Index (F), also known as the inbreeding coefficient, is a value tha
 **Note:** when calculating F-statistics, you will be using mean values for H<sub>o</sub> and H<sub>e</sub>: _**H<sub>o</sub>**_ = Observed heterozygosity averaged across subpopulations; _**H<sub>e</sub>**_ = Expected heterozygosity averaged across subpopulations; _**H<sub>T</sub>**_ = Total expected heterozygosity (calculated as if all the subpopulations were pooled)
 
 
-* F<sub>IS</sub>  is the inbreeding coefficient within individuals in a subpopulation. This statistic is useful for identifying reductions in heterozygosity in individuals as a result of inbreeding occurring within a subpopulation<sup>[5](#myfootnote5)</sup><sup>[6](#myfootnote6)</sup>. 
+* F<sub>IS</sub>  is the inbreeding coefficient within individuals in a subpopulation. This statistic is useful for identifying reductions in heterozygosity in individuals as a result of inbreeding occurring within a subpopulation<sup>[5,](#myfootnote5)</sup><sup>[6](#myfootnote6)</sup>. 
 
 ![(Figure 2)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture11.png)
 
@@ -35,7 +35,7 @@ The Fixation Index (F), also known as the inbreeding coefficient, is a value tha
 ![(Figure 3)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture12.png)
 
 
-* F<sub>IT</sub> is the inbreeding coefficient within individuals relative to the total metapopulation. This statistic takes into account patterns of nonrandom mating that my be occurring within subpopulations along with the genetic differentiation among subpopulations<sup>[5](#myfootnote5)</sup><sup>[6](#myfootnote6)</sup>. 
+* F<sub>IT</sub> is the inbreeding coefficient within individuals relative to the total metapopulation. This statistic takes into account patterns of nonrandom mating that my be occurring within subpopulations along with the genetic differentiation among subpopulations<sup>[5,](#myfootnote5)</sup><sup>[6](#myfootnote6)</sup>. 
 
 ![(Figure 4)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/HWE/wiki_images/Picture13.png)
 
@@ -47,7 +47,7 @@ The Fixation Index (F), also known as the inbreeding coefficient, is a value tha
 
 ## **Step 1: File Formatting**
 
-Hardy-Weinberg tests and F-statistics can be performed in GenAlEx via Excel <sup>[5](#myfootnote5)</sup><sup>[7](#myfootnote7)</sup>. In order to do this, your data must be properly formatted. The first line of your data frame should list (in this order): number of loci, number of individuals, number of populations, and then individual counts for each population. 
+Hardy-Weinberg tests and F-statistics can be performed in GenAlEx via Excel <sup>[5,](#myfootnote5)</sup><sup>[7](#myfootnote7)</sup>. In order to do this, your data must be properly formatted. The first line of your data frame should list (in this order): number of loci, number of individuals, number of populations, and then individual counts for each population. 
 
 If these measures are not correctly specified, your results will be inaccurate, so it is important to take care when formatting your file for GenAlEx. 
 
