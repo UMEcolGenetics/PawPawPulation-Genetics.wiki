@@ -1,6 +1,6 @@
 # **Introduction**
 
-This tutorial covers the use of the BOTTLENECK program. BOTTLENECK utilizes three mutation models, three statistical analyses, and a "mode-shift" function to identify recently bottlenecked populations<sup>[1](#myfootnote1)</sup>. Of the three mutation models, only the stepwise mutation model (SMM) and the two-phase mutation model (TPM) were run in this tutorial as they are best used with microsatellite data, while the infinite alleles model (IAM) is recommended for use with allozyme data<sup>[1](#myfootnote1)</sup><sup>[2](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>. Additionally, the sign test and the Wilcoxon sign rank test were the only two statistical analyses performed in this tutorial as they are better suited for analyzing fewer than 10 loci<sup>[1](#myfootnote1)</sup>. The other statistical analysis, the standardized differences test, was not performed as it is not recommended for use with fewer than 20 loci<sup>[1](#myfootnote1)</sup><sup>[4](#myfootnote4)</sup>. The "mode-shift" function indicates if there is deviation from the mutation-drift equilibrium, indicating a recently bottlenecked population<sup>[5](#myfootnote5)</sup>. Lastly, the software could not analyze all of the populations as populations with under 10 individuals can lead to errors in the program. As such, any population that contained less than 5 individuals, in addition to the POC population, were removed from the analysis.
+This tutorial covers the use of the BOTTLENECK program. BOTTLENECK utilizes three mutation models, three statistical analyses, and a "mode-shift" function to identify recently bottlenecked populations<sup>[1](#myfootnote1)</sup>. Of the three mutation models, only the stepwise mutation model (SMM) and the two-phase mutation model (TPM) were run in this tutorial as they are best used with microsatellite data, while the infinite alleles model (IAM) is recommended for use with allozyme data<sup>[1,](#myfootnote1)</sup><sup>[2,](#myfootnote2)</sup><sup>[3](#myfootnote3)</sup>. Additionally, the sign test and the Wilcoxon sign rank test were the only two statistical analyses performed in this tutorial as they are better suited for analyzing fewer than 10 loci<sup>[1](#myfootnote1)</sup>. The other statistical analysis, the standardized differences test, was not performed as it is not recommended for use with fewer than 20 loci<sup>[1,](#myfootnote1)</sup><sup>[4](#myfootnote4)</sup>. The "mode-shift" function indicates if there is deviation from the mutation-drift equilibrium, indicating a recently bottlenecked population<sup>[5](#myfootnote5)</sup>. Lastly, the software could not analyze all of the populations as populations with under 10 individuals can lead to errors in the program. As such, any population that contained less than 5 individuals, in addition to the POC population, were removed from the analysis.
 
 # **Input Data**
 
@@ -16,7 +16,7 @@ On the left side of the interface, there are several different options to choose
 
 ![(Figure 1)](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/Bottleneck/Screenshots/Screenshot_1.png)
 
-Lastly, upload the data file that was exported from GenAlEx (we have provided an example file - see **_Pawpaw_Data_**), and click _GO!_.
+Lastly, upload the data file that was exported from GenAlEx (we have provided an example file - see [Pawpaw_Data.xlsx](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/Bottleneck/Pawpaw_Data), and click _GO!_.
 
 When the software has finished running, you can save the results as a text file or you can view a summary table of the results by selecting _summary_.
 
@@ -24,7 +24,7 @@ When the software has finished running, you can save the results as a text file 
 
 # **The Results**
 
-The results of our analyses are summarized in the **_BOTTLENECK_Results_Table.xlsx_** file.
+The results of our analyses are summarized in the [BOTTLENECK_Results_Table.xlsx](https://github.com/UMEcolGenetics/PawPawPulation-Genetics/blob/main/Analyses/Bottleneck/Results/BOTTLENECK_Results_Table.xlsx) file.
 
 The sign test revealed significant values (p < 0.05) for the CKW, MWR, PWP, and WES populations under the SMM mutation model and revealed significant values for the CKW, MWR, and SHO populations under the TPM mutation model, which indicates a heterozygosity excess in these populations.
 
