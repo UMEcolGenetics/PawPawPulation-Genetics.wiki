@@ -1,6 +1,6 @@
 # **Introduction to ANOVA**
 
-ANOVA (**AN**alysis **O**f **VA**riance) is a method used to test for significant differences between dependent variables (i.e., genetic diversity measures). The two-way ANOVA model allows both dependent and independent effects to be included as factors, meaning there is an increased chance of detecting differences<sup>[1,](#myfootnote1)</sup><sup>[2](#myfootnote2)</sup>. The results of a two-way ANOVA analysis are used as input for Tukey's honestly significant difference (HSD) test, which is why these analyses are both included in this wiki. 
+ANOVA (**AN**alysis **O**f **VA**riance) is a method used to test for significant differences between dependent variables (i.e., genetic diversity measures). The two-way ANOVA model allows both dependent and independent effects to be included as factors, meaning there is an increased chance of detecting differences<sup>[1,](#myfootnote1)</sup><sup>[2](#myfootnote2)</sup>. The results of a two-way ANOVA analysis are used as input for Tukey's honestly significant difference (HSD) test, which is why these analyses are both included in this wiki page. 
 
 Tukey's HSD test determines which means among a set of means differ from the others, then groups them according to their least-squares means value<sup>[3](#myfootnote3)</sup>, allowing users to compare the different dependent variables tested. 
 
@@ -21,7 +21,7 @@ First, your data should be properly formatted in Excel.
 
 ![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/ANOVA-TukeysHSD/17.png)
 
-Then activate GenAlEx (if not done so already). From here, click on the "Frequency-based" option then "Frequency
+Then activate GenAlEx (if not done so already). From here, click on the "Frequency-based" option then "Frequency"
 
 ![](https://github.com/UMEcolGenetics/PawPawPulation/blob/main/Analyses/ANOVA-TukeysHSD/1.png)
 
