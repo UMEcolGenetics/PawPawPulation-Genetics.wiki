@@ -1,3 +1,5 @@
+By Heather Clendenin
+
 # **Introduction**
 
 So, you want to know if a population exhibits isolation by distance (IBD)?  
